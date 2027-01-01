@@ -85,7 +85,8 @@ export function useBackdropDismiss(onDismiss: () => void, enabled: boolean, cont
     (event: ReactMouseEvent<HTMLElement>) => {
       const startedOnBackdrop = pointerDownOnBackdrop.current;
       pointerDownOnBackdrop.current = false;
-      if (!startedOnBackdrop) return;
+      // A later click of a quick series was meant for a button that just went away, such as the last arrow.
+      if (!startedOnBackdrop || event.detail > 1) return;
       const nativeDialog = event.currentTarget instanceof HTMLDialogElement;
       if (
         shouldDismissOnBackdrop({

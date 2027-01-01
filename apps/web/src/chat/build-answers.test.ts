@@ -10,6 +10,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { answerChat } from "./answer.js";
 import type { ChatAnswer, ChatContext, ChatTableRow } from "./answer-types.js";
 import { answerWish, buildReply, nameReply } from "./build-answers.js";
+import { deckNames } from "./deck-names.js";
 import { readChatText } from "./read-text.js";
 
 const pending = vi.hoisted(() => ({ calls: [] as { deckId: string; request: DeckKitBuildRequest }[] }));
@@ -557,18 +558,25 @@ describe("build answers", () => {
     const calls = stubServer({ read: ready(readyRequest()) });
     expect(await send("Build a dragon deck", context())).toEqual({
       blocks: [
-        { kind: "text", text: "What should the deck be called?" },
+        {
+          kind: "text",
+          text: "What should the deck be called? Select a name below, or type your own in the chat box.",
+        },
         {
           kind: "choices",
           choices: [
-            {
-              label: "Atraxa, Grand Unifier deck",
-              intent: { kind: "build", request: "Build a dragon deck", title: "Atraxa, Grand Unifier deck" },
-            },
+            ...["Atraxa, Grand Unifier", "Atraxa's Hoard", "Fire and Wings"].map((name) => ({
+              label: name,
+              intent: { kind: "build", request: "Build a dragon deck", title: name },
+            })),
           ],
         },
       ],
-      nameQuestion: { request: "Build a dragon deck", suggested: "Atraxa, Grand Unifier deck" },
+      nameQuestion: {
+        request: "Build a dragon deck",
+        suggested: "Atraxa, Grand Unifier",
+        names: ["Atraxa, Grand Unifier", "Atraxa's Hoard", "Fire and Wings"],
+      },
     });
     expect(calls.map((call) => `${call.method} ${call.url}`)).toEqual(["POST /api/deck-kit/read-request"]);
     expect(pending.calls).toEqual([]);
@@ -583,27 +591,27 @@ describe("build answers", () => {
     const choices = naming.blocks[1];
     if (choices?.kind !== "choices") throw new Error("expected choices");
     const review = reviewOf(await answerChat(choices.choices[0]!.intent, context()));
-    expect(review.facts?.[0]).toEqual({ label: "Name", value: "Atraxa, Grand Unifier deck" });
+    expect(review.facts?.[0]).toEqual({ label: "Name", value: "Atraxa, Grand Unifier" });
     expect(factMap(review.facts)).toMatchObject({
-      Name: "Atraxa, Grand Unifier deck",
+      Name: "Atraxa, Grand Unifier",
       Commander: "Atraxa, Grand Unifier",
     });
     const result = await review.run();
     expect(result.blocks[0]).toEqual({
       kind: "text",
-      text: "Made “Atraxa, Grand Unifier deck”. I'm building it now. The new cards wait in Build mode until you press Save.",
+      text: "Made “Atraxa, Grand Unifier”. I'm building it now. The new cards wait in Build mode until you press Save.",
     });
     const create = calls.at(-1)!;
     expect(create.method).toBe("POST");
     expect(create.url).toBe("/api/decks");
-    expect(create.body).toMatchObject({ title: "Atraxa, Grand Unifier deck" });
+    expect(create.body).toMatchObject({ title: "Atraxa, Grand Unifier" });
   });
 
   it("reviews the collection pool, no limit, and two commanders with a title cut to the limit", async () => {
     const longA = `${"A".repeat(300)}`;
     const longB = `${"B".repeat(300)}`;
     const request = "Build a deck from my collection plus $30 of new cards";
-    const cutTitle = `${longA} and ${longB} deck`.slice(0, 500);
+    const cutTitle = `${longA} and ${longB}`.slice(0, 500);
     stubServer({
       read: ready(
         readyRequest({
@@ -623,13 +631,19 @@ describe("build answers", () => {
     const naming = await send(request, context());
     expect(naming).toEqual({
       blocks: [
-        { kind: "text", text: "What should the deck be called?" },
+        {
+          kind: "text",
+          text: "What should the deck be called? Select a name below, or type your own in the chat box.",
+        },
         {
           kind: "choices",
-          choices: [{ label: cutTitle, intent: { kind: "build", request, title: cutTitle } }],
+          choices: deckNames([{ name: longA }, { name: longB }], []).map((name) => ({
+            label: name,
+            intent: { kind: "build", request, title: name },
+          })),
         },
       ],
-      nameQuestion: { request, suggested: cutTitle },
+      nameQuestion: { request, suggested: cutTitle, names: deckNames([{ name: longA }, { name: longB }], []) },
     });
     const namingBlock = naming.blocks[1];
     if (namingBlock?.kind !== "choices") throw new Error("expected choices");
@@ -775,21 +789,25 @@ describe("wish answers without a build verb", () => {
       },
     ],
   });
-  const nameAnswer = {
+  const nameAnswer = (themes: string[]) => ({
     blocks: [
-      { kind: "text", text: "What should the deck be called?" },
+      { kind: "text", text: "What should the deck be called? Select a name below, or type your own in the chat box." },
       {
         kind: "choices",
         choices: [
-          {
-            label: "Atraxa, Grand Unifier deck",
-            intent: { kind: "build", request: text, title: "Atraxa, Grand Unifier deck" },
-          },
+          ...deckNames(bareRequest.commanders, themes).map((name) => ({
+            label: name,
+            intent: { kind: "build", request: text, title: name },
+          })),
         ],
       },
     ],
-    nameQuestion: { request: text, suggested: "Atraxa, Grand Unifier deck" },
-  };
+    nameQuestion: {
+      request: text,
+      suggested: "Atraxa, Grand Unifier",
+      names: deckNames(bareRequest.commanders, themes),
+    },
+  });
   const questionAnswer = {
     blocks: [
       { kind: "text", text: "Which commander should the deck have?" },
@@ -898,7 +916,7 @@ describe("wish answers without a build verb", () => {
 
   it.each(cases)(
     "$name",
-    async ({ reads = [], error, aborted, expected: outcome, calls: expectedCalls, text: entryText }) => {
+    async ({ name, reads = [], error, aborted, expected: outcome, calls: expectedCalls, text: entryText }) => {
       const bodies: unknown[] = [];
       vi.stubGlobal("window", { location: { hash: "" } });
       vi.stubGlobal(
@@ -925,7 +943,8 @@ describe("wish answers without a build verb", () => {
       } else {
         await expect(call).resolves.toEqual({
           intent: { kind: "build", request: input },
-          answer: outcome === "name" ? nameAnswer : questionAnswer,
+          answer:
+            outcome === "name" ? nameAnswer(name === "ready with only a theme" ? ["vampires"] : []) : questionAnswer,
         });
       }
       expect(bodies).toHaveLength(expectedCalls);
@@ -1052,7 +1071,11 @@ describe("commander follow-up replies", () => {
 });
 
 describe("deck name replies", () => {
-  const question = { request: "Build a dragon deck", suggested: "Atraxa, Grand Unifier deck" };
+  const question = {
+    request: "Build a dragon deck",
+    suggested: "Atraxa, Grand Unifier",
+    names: ["Atraxa, Grand Unifier", "Atraxa's Hoard", "Fire and Wings"],
+  };
   const known = { decks: [], wishlists: [], binders: [] };
   const ruled = (text: string) => readChatText(text, known);
 
@@ -1115,10 +1138,10 @@ describe("deck name replies", () => {
         {
           kind: "choices",
           choices: [
-            {
-              label: question.suggested,
-              intent: { kind: "build", request: question.request, title: question.suggested },
-            },
+            ...question.names.map((name) => ({
+              label: name,
+              intent: { kind: "build", request: question.request, title: name },
+            })),
           ],
         },
       ],

@@ -22,8 +22,8 @@
 Type "Build a dragon deck with Miirym for $150" in the chat. The app shows what it understood, then builds a full Commander deck you can edit.
 
 <p>
-  <img src=".github/images/chat.jpg" width="28.6%" alt="The chat shows the deck it is about to build">
-  <img src=".github/images/build.jpg" width="69.4%" alt="The finished dragon deck in Build mode, sorted into stacks">
+  <img src=".github/images/chat.jpg" width="27.4%" alt="The chat shows the deck it is about to build">
+  <img src=".github/images/build.jpg" width="70.6%" alt="The finished dragon deck in Build mode, sorted into stacks">
 </p>
 
 - **Build mode:** see your mana, curve, bracket and tokens while you work.

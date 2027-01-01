@@ -54,7 +54,7 @@ export type ChatAnswer = {
   /** Build questions awaiting a typed reply. Cleared by any newer answer or clear chat. */
   buildQuestions?: DeckKitReadRequestQuestion[];
   /** The new deck waits for its name; cleared by any newer answer or Clear chat. */
-  nameQuestion?: { request: string; suggested: string };
+  nameQuestion?: { request: string; suggested: string; names: string[] };
 };
 
 export type ChatPlace =

@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 
 export const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 export const SYMBOLOGY_URL = "https://api.scryfall.com/symbology";
-export const SYMBOL_USER_AGENT = "TheInfiniteArchive/0.5.3";
+export const SYMBOL_USER_AGENT = "TheInfiniteArchive/0.5.4";
 export const ASSET_DIRECTORY = "apps/web/public/assets/mana/symbols";
 export const MANIFEST_FILE = "manifest.json";
 export const GENERATED_MODULE = "apps/web/src/mana-symbol-bundle.ts";

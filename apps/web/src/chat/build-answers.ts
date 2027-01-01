@@ -12,6 +12,7 @@ import { buildConstructionEntry, type ConstructionCard } from "../decks/construc
 import { deckHash } from "../navigation.js";
 import { formatMoney } from "../shared/formatting.js";
 import type { ChatAnswer, ChatBlock, ChatCard, ChatContext, ChatTableRow } from "./answer-types.js";
+import { deckNames } from "./deck-names.js";
 import type { ChatIntent } from "./intent.js";
 import { searchCardMatches } from "./resolve-card.js";
 
@@ -44,10 +45,10 @@ const questionStart =
 
 const ordinals = ["first", "second", "third", "fourth", "fifth"];
 
-function nameChoices(request: string, suggested: string): ChatBlock {
+function nameChoices(request: string, names: string[]): ChatBlock {
   return {
     kind: "choices",
-    choices: [{ label: suggested, intent: { kind: "build", request, title: suggested } }],
+    choices: names.map((name) => ({ label: name, intent: { kind: "build", request, title: name } })),
   };
 }
 
@@ -85,7 +86,7 @@ export function nameReply(
     return {
       blocks: [
         { kind: "text", text: `That name is too long. Use up to ${DECK_TITLE_MAX_LENGTH} characters.` },
-        nameChoices(question.request, question.suggested),
+        nameChoices(question.request, question.names),
       ],
       nameQuestion: question,
     };
@@ -196,14 +197,6 @@ function requestFacts(request: DeckKitBuildRequest, commanders: ChatTableRow[]):
   return rows;
 }
 
-function newDeckTitle(commanders: readonly { name: string }[]): string {
-  const base =
-    commanders.length === 2
-      ? `${commanders[0]!.name} and ${commanders[1]!.name} deck`
-      : `${commanders[0]?.name ?? "Commander"} deck`;
-  return base.slice(0, DECK_TITLE_MAX_LENGTH).trimEnd();
-}
-
 async function commanderConstructionCard(
   commander: { name: string; oracleId: string },
   signal: AbortSignal,
@@ -223,10 +216,17 @@ function newDeckAnswer(
   context: ChatContext,
 ): ChatAnswer {
   if (!intent.title) {
-    const suggested = newDeckTitle(request.commanders);
+    const names = deckNames(request.commanders, request.themes);
+    const suggested = names[0]!;
     return {
-      blocks: [{ kind: "text", text: "What should the deck be called?" }, nameChoices(intent.request, suggested)],
-      nameQuestion: { request: intent.request, suggested },
+      blocks: [
+        {
+          kind: "text",
+          text: "What should the deck be called? Select a name below, or type your own in the chat box.",
+        },
+        nameChoices(intent.request, names),
+      ],
+      nameQuestion: { request: intent.request, suggested, names },
     };
   }
   const title = intent.title;

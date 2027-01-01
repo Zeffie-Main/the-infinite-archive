@@ -751,8 +751,20 @@ function App() {
           }}
         >
           <svg className="brand-mark" viewBox="0 0 34 34" aria-hidden="true" focusable="false">
-            <circle cx="17" cy="17" r="16" />
-            <path d="M11.5 12.8H14.7M13.1 12.8v8.4M11.5 21.2H14.7M18.6 21.2 20.6 12.8l1.9 8.4" />
+            {/* Same drawing as the desktop icon (apps/desktop/build/icon.svg); ring and letters take the accent. */}
+            <circle className="brand-mark-disc" cx="17" cy="17" r="17" />
+            <circle className="brand-mark-ring" cx="17" cy="17" r="13.6" />
+            <g className="brand-mark-gems">
+              <circle cx="17" cy="3.4" r="2.85" fill="#f4ecd2" />
+              <circle cx="29.934" cy="12.797" r="2.85" fill="#3f9be0" />
+              <circle cx="24.994" cy="28.003" r="2.85" fill="#77727d" />
+              <circle cx="9.006" cy="28.003" r="2.85" fill="#e2553b" />
+              <circle cx="4.066" cy="12.797" r="2.85" fill="#3fa564" />
+            </g>
+            <path
+              transform="translate(17 17) scale(1.16) translate(-17 -17)"
+              d="M11.5 12.8H14.7M13.1 12.8v8.4M11.5 21.2H14.7M18.6 21.2 20.6 12.8l1.9 8.4"
+            />
           </svg>
           <span>The Infinite Archive</span>
         </a>

@@ -424,12 +424,20 @@ dialog,
   width: 34px;
   height: 34px;
   flex: 0 0 auto;
-  color: var(--accent);
+  /* The disc stays dark in the light theme, so the mark keeps the dark theme's accent there. */
+  color: var(--dark-accent, var(--accent));
 }
-.brand-mark circle {
+.brand-mark-disc {
+  fill: var(--dark-grey-15, var(--grey-15));
+}
+.brand-mark-ring {
   fill: none;
   stroke: currentColor;
-  stroke-width: 1.8;
+  stroke-width: 1.7;
+}
+.brand-mark-gems {
+  stroke: var(--dark-grey-15, var(--grey-15));
+  stroke-width: 1.1;
 }
 .brand-mark path {
   fill: none;

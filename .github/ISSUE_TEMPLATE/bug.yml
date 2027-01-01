@@ -13,7 +13,7 @@ body:
     id: version
     attributes:
       label: App version and system
-      description: You find the version under Settings, About. For example "0.5.3, Windows 11".
+      description: You find the version under Settings, About. For example "0.5.4, Windows 11".
     validations:
       required: true
   - type: textarea

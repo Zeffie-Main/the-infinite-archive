@@ -8,7 +8,7 @@ import { z } from "zod";
 
 export const SCRYFALL_BULK_ENDPOINT = "https://api.scryfall.com/bulk-data";
 /** Scryfall asks for the app's real name and version; a test keeps it equal to package.json. */
-export const SCRYFALL_USER_AGENT = "TheInfiniteArchive/0.5.3";
+export const SCRYFALL_USER_AGENT = "TheInfiniteArchive/0.5.4";
 export const SCRYFALL_ACCEPT = "application/json";
 
 export const scryfallBulkItemSchema = z

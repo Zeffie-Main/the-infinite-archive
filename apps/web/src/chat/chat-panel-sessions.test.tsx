@@ -309,7 +309,7 @@ describe("chat threads", () => {
               ],
             },
           ],
-          nameQuestion: { request: intent.request, suggested: "Suggested deck" },
+          nameQuestion: { request: intent.request, suggested: "Suggested deck", names: ["Suggested deck"] },
         };
       }
       if (intent.kind === "build") {

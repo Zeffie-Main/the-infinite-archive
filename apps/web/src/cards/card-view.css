@@ -97,6 +97,8 @@
     76px / 1 system-ui,
     sans-serif;
   cursor: var(--cursor-pointer, pointer);
+  /* Quick clicks would count as a double click and select the whole card. */
+  user-select: none;
 }
 .card-view-step:hover {
   color: #ffffff;

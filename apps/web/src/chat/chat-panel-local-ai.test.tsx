@@ -746,8 +746,10 @@ describe("local AI in the chat panel", () => {
     expect(container.textContent).toContain("Which commander should the deck have?");
     await ask("Inspirit, flagship vessel");
     await flush();
-    expect(container.textContent).toContain("What should the deck be called?");
-    expect(button("Inspirit, Flagship Vessel deck")).toBeTruthy();
+    expect(container.textContent).toContain(
+      "What should the deck be called? Select a name below, or type your own in the chat box.",
+    );
+    expect(button("Inspirit, Flagship Vessel")).toBeTruthy();
     expect(readRequests()).toHaveLength(0);
     expect(dataWrites()).toHaveLength(0);
     await ask("Inspirit Party");
@@ -799,11 +801,13 @@ describe("local AI in the chat panel", () => {
     await flush();
     await ask("inspirit flagship vessel");
     await flush();
-    expect(container.textContent).toContain("What should the deck be called?");
-    await click("Inspirit, Flagship Vessel deck");
+    expect(container.textContent).toContain(
+      "What should the deck be called? Select a name below, or type your own in the chat box.",
+    );
+    await click("Inspirit's Hoard");
     await flush();
     expect(container.textContent).toContain("What I understood");
-    expect(container.textContent).toContain("Inspirit, Flagship Vessel deck");
+    expect(container.textContent).toContain("Inspirit's Hoard");
     expect(readRequestBodies()).toEqual([
       { text: "Make a commander deck with inspirit flagship vessel", openDeck: false },
       { text: choice, openDeck: false },
@@ -879,7 +883,9 @@ describe("local AI in the chat panel", () => {
     await flush();
     await ask("Build a dragon deck");
     await flush();
-    expect(container.textContent).toContain("What should the deck be called?");
+    expect(container.textContent).toContain(
+      "What should the deck be called? Select a name below, or type your own in the chat box.",
+    );
     await ask("Dragon deck");
     await flush();
     expect(container.textContent).toContain("What I understood");
@@ -904,8 +910,10 @@ describe("local AI in the chat panel", () => {
     await openPanel();
     await ask("Build a dragon deck");
     await flush();
-    expect(container.textContent).toContain("What should the deck be called?");
-    expect(button("Atraxa, Grand Unifier deck")).toBeTruthy();
+    expect(container.textContent).toContain(
+      "What should the deck be called? Select a name below, or type your own in the chat box.",
+    );
+    expect(button("Atraxa, Grand Unifier")).toBeTruthy();
     expect(readRequests()).toHaveLength(0);
     expect(dataWrites()).toHaveLength(0);
     await ask("Sol Ring");
@@ -932,7 +940,9 @@ describe("local AI in the chat panel", () => {
     await openPanel();
     await ask("Build a dragon deck");
     await flush();
-    expect(container.textContent).toContain("What should the deck be called?");
+    expect(container.textContent).toContain(
+      "What should the deck be called? Select a name below, or type your own in the chat box.",
+    );
     await ask("how much is Sol Ring");
     await flush();
     expect(container.textContent).toContain("$1.25");
@@ -974,8 +984,10 @@ describe("local AI in the chat panel", () => {
     expect(readRequests()).toHaveLength(0);
     await click("Edgar Markov");
     await flush();
-    expect(container.textContent).toContain("What should the deck be called?");
-    expect(button("Edgar Markov deck")).toBeTruthy();
+    expect(container.textContent).toContain(
+      "What should the deck be called? Select a name below, or type your own in the chat box.",
+    );
+    expect(button("Edgar Markov")).toBeTruthy();
     expect(readRequests()).toHaveLength(0);
     expect(readRequestBodies()).toEqual([
       { text: "lifegain vampires for $75", openDeck: false },

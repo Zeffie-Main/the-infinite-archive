@@ -360,7 +360,7 @@ test.describe("Top bar", () => {
 
     const brand = page.getByRole("link", { name: "The Infinite Archive home" });
     await expect(brand).toBeVisible();
-    await expect(brand.locator("svg.brand-mark circle")).toHaveCount(1);
+    await expect(brand.locator("svg.brand-mark .brand-mark-gems circle")).toHaveCount(5);
     await expect(brand.locator("svg.brand-mark path")).toHaveCount(1);
 
     const buttons = page.locator(".window-control-button");

@@ -290,16 +290,19 @@ test("chat builds a described new deck, opens Build mode and leaves the cards un
   expect(deckReadBodies).toHaveLength(2);
   await field.fill("the first one");
   await field.press("Enter");
-  await expect(panel.getByText("What should the deck be called?", { exact: true })).toBeVisible();
-  await expect(panel.getByRole("button", { name: "Fixture Art 01 deck", exact: true })).toBeVisible();
+  await expect(
+    panel.getByText("What should the deck be called? Select a name below, or type your own in the chat box.", {
+      exact: true,
+    }),
+  ).toBeVisible();
+  await expect(panel.getByRole("button", { name: "Fixture Art 01", exact: true }).last()).toBeVisible();
   expect(deckReadBodies).toEqual([
     { text: "Make a commander deck with Fixture Art 01", openDeck: false },
     { text: 'Make a commander deck with "Fixture Art 01"', openDeck: false },
     { text: 'Make a commander deck with "Fixture Art 01" for $50 total', openDeck: false },
   ]);
   await expect(panel.locator(".chat-me").last()).toHaveText("the first one");
-  await field.fill("Goblin Party");
-  await field.press("Enter");
+  await panel.getByRole("button", { name: "Fixture Art 01", exact: true }).last().click();
   await expect(panel.getByText("What I understood", { exact: true })).toBeVisible();
   expect(deckReadBodies).toEqual([
     { text: "Make a commander deck with Fixture Art 01", openDeck: false },
@@ -307,8 +310,10 @@ test("chat builds a described new deck, opens Build mode and leaves the cards un
     { text: 'Make a commander deck with "Fixture Art 01" for $50 total', openDeck: false },
     { text: 'Make a commander deck with "Fixture Art 01" for $50 total', openDeck: false },
   ]);
-  await expect(panel.locator(".chat-review").getByText("Goblin Party", { exact: true })).toBeVisible();
-  await expect(panel.getByRole("button", { name: commanderName, exact: true })).toBeVisible();
+  await expect(
+    panel.locator(".chat-review span.chat-table-value").getByText("Fixture Art 01", { exact: true }),
+  ).toBeVisible();
+  await expect(panel.locator(".chat-review").getByRole("button", { name: commanderName, exact: true })).toBeVisible();
   await expect(
     panel.getByText("This makes a new deck. The cards wait in Build mode until you press Save."),
   ).toBeVisible();
@@ -329,11 +334,11 @@ test("chat builds a described new deck, opens Build mode and leaves the cards un
   const path = `/api/decks/${deckId}`;
   await expect(
     panel.getByText(
-      "Made “Goblin Party”. I'm building it now. The new cards wait in Build mode until you press Save.",
+      "Made “Fixture Art 01”. I'm building it now. The new cards wait in Build mode until you press Save.",
       { exact: true },
     ),
   ).toBeVisible();
-  expect(created.document.version.title).toBe("Goblin Party");
+  expect(created.document.version.title).toBe("Fixture Art 01");
   expect(created.document.version.format).toBe("commander-paper-multiplayer");
   expect(created.document.version.entries).toHaveLength(1);
   expect(created.document.version.entries[0]).toMatchObject({ board: "commander", name: commanderName });

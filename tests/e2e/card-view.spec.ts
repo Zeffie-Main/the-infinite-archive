@@ -41,9 +41,18 @@ test("a card opens over the kept list, steps with arrows, and closes back to its
   await expect(view(page).getByRole("heading", { name: names[2]! })).toBeVisible();
   await view(page).getByRole("button", { name: "Next card" }).click();
   await expect(view(page).getByRole("heading", { name: names[3]! })).toBeVisible();
+  // Quick clicks step twice and never count as selecting text or the picture.
+  await view(page).getByRole("button", { name: "Previous card" }).dblclick({ delay: 60 });
+  await expect(view(page).getByRole("heading", { name: names[1]! })).toBeVisible();
+  expect(await page.evaluate(() => getSelection()?.type)).not.toBe("Range");
+  await view(page).getByRole("button", { name: "Next card" }).dblclick({ delay: 60 });
+  await expect(view(page).getByRole("heading", { name: names[3]! })).toBeVisible();
+  expect(await page.evaluate(() => getSelection()?.type)).not.toBe("Range");
   await page.keyboard.press("ArrowLeft");
   await view(page).getByRole("button", { name: "Previous card" }).click();
-  await page.keyboard.press("ArrowLeft");
+  await expect(view(page).getByRole("heading", { name: names[1]! })).toBeVisible();
+  // One quick click too many at the first card leaves the card open.
+  await view(page).getByRole("button", { name: "Previous card" }).dblclick({ delay: 60 });
   await expect(view(page).getByRole("heading", { name: names[0]! })).toBeVisible();
   await expect(view(page).getByRole("button", { name: "Previous card" })).toHaveCount(0);
   await page.keyboard.press("ArrowRight");
