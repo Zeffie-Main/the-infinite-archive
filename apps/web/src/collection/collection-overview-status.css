@@ -1,0 +1,96 @@
+.collection-overview-warning {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 10px 12px;
+  border: 1px solid rgb(199 156 88 / 30%);
+  border-radius: var(--radius-tile);
+  color: #c9b98f;
+  font-size: var(--text-small);
+  overflow-wrap: anywhere;
+}
+.collection-overview-warning p {
+  margin: 0;
+}
+.collection-overview-warning button {
+  min-height: 32px;
+  padding: 5px 12px;
+  border: 1px solid rgb(199 156 88 / 38%);
+  border-radius: var(--radius-control);
+  background: var(--grey-20);
+  color: #efd5a9;
+  font: inherit;
+  cursor: var(--cursor-pointer, pointer);
+}
+.collection-import-result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 6px 12px;
+  padding: 10px 12px;
+  border: 1px solid rgb(199 156 88 / 30%);
+  border-radius: var(--radius-tile);
+  color: #c9b98f;
+  font-size: var(--text-small);
+  overflow-wrap: anywhere;
+}
+.collection-import-result p {
+  display: grid;
+  flex: 1 1 260px;
+  gap: 2px;
+  margin: 0;
+}
+.collection-import-result strong {
+  color: var(--warm-e6);
+  font-weight: 600;
+}
+.collection-import-result__warnings {
+  flex: 1 1 100%;
+}
+.collection-import-result__warnings summary {
+  cursor: var(--cursor-pointer, pointer);
+  color: #efd5a9;
+}
+.collection-import-result__warnings ul {
+  display: grid;
+  gap: 4px;
+  max-height: 160px;
+  margin: 6px 0 0;
+  padding-left: 18px;
+  overflow-y: auto;
+}
+.collection-import-result__warnings p {
+  margin: 6px 0 0;
+}
+.collection-import-result__dismiss {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  min-width: 28px;
+  margin-left: auto;
+  border: 1px solid rgb(199 156 88 / 30%);
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: #efd5a9;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1;
+  cursor: var(--cursor-pointer, pointer);
+}
+.collection-import-result__dismiss:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.collection-overview-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

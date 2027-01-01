@@ -1,0 +1,132 @@
+[
+  {
+    "oracle_id": "9516c4c1-d72d-434f-97e1-6a862434a169",
+    "name": "Rootbound Crag",
+    "type_line": "Land",
+    "mana_cost": "",
+    "cmc": 0,
+    "oracle_text": "This land enters tapped unless you control a Mountain or a Forest.\n{T}: Add {R} or {G}.",
+    "produced_mana": [
+      "G",
+      "R"
+    ],
+    "faces": null
+  },
+  {
+    "oracle_id": "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+    "name": "Glacial Fortress",
+    "type_line": "Land",
+    "mana_cost": "",
+    "cmc": 0,
+    "oracle_text": "This land enters tapped unless you control a Plains or an Island.\n{T}: Add {W} or {U}.",
+    "produced_mana": [
+      "U",
+      "W"
+    ],
+    "faces": null
+  },
+  {
+    "oracle_id": "6a6c5e17-6465-4a1f-9d63-8a3ce2edc522",
+    "name": "Sulfur Falls",
+    "type_line": "Land",
+    "mana_cost": "",
+    "cmc": 0,
+    "oracle_text": "This land enters tapped unless you control an Island or a Mountain.\n{T}: Add {U} or {R}.",
+    "produced_mana": [
+      "R",
+      "U"
+    ],
+    "faces": null
+  },
+  {
+    "oracle_id": "d7faa3c8-46cf-46b2-bfa4-89000307cf18",
+    "name": "Clifftop Retreat",
+    "type_line": "Land",
+    "mana_cost": "",
+    "cmc": 0,
+    "oracle_text": "This land enters tapped unless you control a Mountain or a Plains.\n{T}: Add {R} or {W}.",
+    "produced_mana": [
+      "R",
+      "W"
+    ],
+    "faces": null
+  },
+  {
+    "oracle_id": "fb5a3403-7f0b-406c-8c4f-d693be010ca6",
+    "name": "Hinterland Harbor",
+    "type_line": "Land",
+    "mana_cost": "",
+    "cmc": 0,
+    "oracle_text": "This land enters tapped unless you control a Forest or an Island.\n{T}: Add {G} or {U}.",
+    "produced_mana": [
+      "G",
+      "U"
+    ],
+    "faces": null
+  },
+  {
+    "oracle_id": "402ec768-76fb-474e-ae74-babc90d833c4",
+    "name": "Sunpetal Grove",
+    "type_line": "Land",
+    "mana_cost": "",
+    "cmc": 0,
+    "oracle_text": "This land enters tapped unless you control a Forest or a Plains.\n{T}: Add {G} or {W}.",
+    "produced_mana": [
+      "G",
+      "W"
+    ],
+    "faces": null
+  },
+  {
+    "oracle_id": "c9fe1383-1331-4a58-a45a-3320250221a9",
+    "name": "Woodland Cemetery",
+    "type_line": "Land",
+    "mana_cost": "",
+    "cmc": 0,
+    "oracle_text": "This land enters tapped unless you control a Swamp or a Forest.\n{T}: Add {B} or {G}.",
+    "produced_mana": [
+      "B",
+      "G"
+    ],
+    "faces": null
+  },
+  {
+    "oracle_id": "819fc966-434e-470f-91e9-a38df974ad17",
+    "name": "Drowned Catacomb",
+    "type_line": "Land",
+    "mana_cost": "",
+    "cmc": 0,
+    "oracle_text": "This land enters tapped unless you control an Island or a Swamp.\n{T}: Add {U} or {B}.",
+    "produced_mana": [
+      "B",
+      "U"
+    ],
+    "faces": null
+  },
+  {
+    "oracle_id": "7e5d9efe-48a9-434b-bb09-056e0e09cc9a",
+    "name": "Isolated Chapel",
+    "type_line": "Land",
+    "mana_cost": "",
+    "cmc": 0,
+    "oracle_text": "This land enters tapped unless you control a Plains or a Swamp.\n{T}: Add {W} or {B}.",
+    "produced_mana": [
+      "B",
+      "W"
+    ],
+    "faces": null
+  },
+  {
+    "oracle_id": "63398c02-6fb1-481d-9d9f-81063532fbc0",
+    "name": "Dragonskull Summit",
+    "type_line": "Land",
+    "mana_cost": "",
+    "cmc": 0,
+    "oracle_text": "This land enters tapped unless you control a Swamp or a Mountain.\n{T}: Add {B} or {R}.",
+    "produced_mana": [
+      "B",
+      "R"
+    ],
+    "faces": null
+  }
+]

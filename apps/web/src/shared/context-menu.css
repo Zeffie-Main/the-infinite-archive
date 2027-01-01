@@ -1,0 +1,29 @@
+/* Delete/Disassemble keeps the tile menus' red last item. */
+.deck-context-menu button.deck-context-menu__danger:not([aria-disabled="true"]) {
+  color: var(--danger);
+}
+.deck-context-menu button.deck-context-menu__danger:not([aria-disabled="true"]):hover,
+.deck-context-menu button.deck-context-menu__danger:not([aria-disabled="true"]):focus-visible {
+  background: rgba(255, 138, 120, 0.12);
+}
+
+.deck-context-menu.deck-context-menu button {
+  min-height: 32px;
+  padding: 4px 8px;
+  font-size: var(--text-label);
+}
+.deck-context-submenu {
+  padding-left: 12px;
+}
+.deck-context-menu button:has(> .context-menu-hint) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.deck-context-menu button > .context-menu-hint {
+  color: inherit;
+  font: inherit;
+  font-size: var(--text-small);
+  opacity: 0.55;
+}

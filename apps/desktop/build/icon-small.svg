@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34" width="256" height="256">
+  <!-- icon.svg with larger gems and lighter letters, for the tray and icon sizes up to 24 px. -->
+  <circle cx="17" cy="17" r="17" fill="#141414"/>
+  <circle cx="17" cy="17" r="12.85" fill="none" stroke="#d7b272" stroke-width="1.7"/>
+  <!-- White, blue, black, red and green, clockwise from the top. -->
+  <g stroke="#141414" stroke-width="1.1">
+    <circle cx="17" cy="4.15" r="3.6" fill="#f4ecd2"/>
+    <circle cx="29.221" cy="13.029" r="3.6" fill="#3f9be0"/>
+    <circle cx="24.553" cy="27.396" r="3.6" fill="#77727d"/>
+    <circle cx="9.447" cy="27.396" r="3.6" fill="#e2553b"/>
+    <circle cx="4.779" cy="13.029" r="3.6" fill="#3fa564"/>
+  </g>
+  <path transform="translate(17 17) scale(1.1) translate(-17 -17)" d="M11.5 12.8H14.7M13.1 12.8v8.4M11.5 21.2H14.7M18.6 21.2 20.6 12.8l1.9 8.4" fill="none" stroke="#f3ead6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

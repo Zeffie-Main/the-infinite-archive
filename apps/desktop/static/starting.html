@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'"
+    />
+    <title>Starting The Infinite Archive</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: "Segoe UI", system-ui, sans-serif;
+      }
+      body {
+        align-items: center;
+        background: #f6f4ee;
+        color: #23211c;
+        display: flex;
+        height: 100vh;
+        justify-content: center;
+        margin: 0;
+      }
+      main {
+        text-align: center;
+      }
+      h1 {
+        font-size: 22px;
+        font-weight: 600;
+        letter-spacing: 0.01em;
+        margin: 0 0 8px;
+      }
+      p {
+        color: #5c574d;
+        font-size: 14px;
+        margin: 0;
+      }
+      .dots::after {
+        animation: dots 1.2s steps(1, end) infinite;
+        content: "";
+      }
+      @keyframes dots {
+        0% {
+          content: "";
+        }
+        33% {
+          content: ".";
+        }
+        66% {
+          content: "..";
+        }
+        100% {
+          content: "...";
+        }
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #16181d;
+          color: #e8e4da;
+        }
+        p {
+          color: #a6a196;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .dots::after {
+          animation: none;
+          content: "...";
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main role="status" aria-live="polite">
+      <h1>Starting The Infinite Archive<span class="dots" aria-hidden="true"></span></h1>
+      <p>The card engine is starting behind this window.</p>
+    </main>
+  </body>
+</html>

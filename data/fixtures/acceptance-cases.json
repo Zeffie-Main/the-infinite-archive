@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "provenance": "Synthetic acceptance specifications; not executed product tests in Phase 0.",
+  "cases": [
+    {
+      "id": "import-finish-lots",
+      "phase": 1,
+      "input": {
+        "samePrinting": [
+          {
+            "finish": "nonfoil",
+            "quantity": 2
+          },
+          {
+            "finish": "foil",
+            "quantity": 1
+          },
+          {
+            "finish": "etched",
+            "quantity": 1
+          }
+        ]
+      },
+      "expected": "Preserve 4 copies in distinct finish lots. A missing supported-finish lookup requires review, not coercion."
+    },
+    {
+      "id": "import-repeat-file",
+      "phase": 1,
+      "input": {
+        "source": "synthetic-source",
+        "quantity": 4,
+        "repeatSameHash": true
+      },
+      "expected": "Second snapshot import is a no-op; total remains 4."
+    },
+    {
+      "id": "import-replace-source",
+      "phase": 1,
+      "input": {
+        "sourceOld": 4,
+        "sourceNew": 3,
+        "manualLots": 2,
+        "otherSourceLots": 1
+      },
+      "expected": "Replacement total is 6, not 10; preserve manual/other-source quantities."
+    },
+    {
+      "id": "import-unknown-printing",
+      "phase": 1,
+      "input": {
+        "name": "Forest",
+        "quantity": 5,
+        "scryfallId": null
+      },
+      "expected": "Resolve Oracle identity if exact; preserve 5 copies with unknown printing, finish and condition."
+    },
+    {
+      "id": "import-id-conflict",
+      "phase": 1,
+      "input": {
+        "idResolvesTo": "Synthetic A",
+        "sourceName": "Synthetic B"
+      },
+      "expected": "Require review; do not silently relabel the holding."
+    },
+    {
+      "id": "import-csv-grammar",
+      "phase": 1,
+      "input": {
+        "rawCsv": "quantity,name\r\n2,\"Example, Quoted Name\"\r\n1,\"Example \"\"Quote\"\"\"\r\n"
+      },
+      "expected": "Parse two rows totaling 3. Preserve comma and escaped quote in names; unresolved names stay reviewable."
+    },
+    {
+      "id": "price-unknown",
+      "phase": 1,
+      "input": {
+        "amounts": [
+          "2.50",
+          null,
+          "0.75"
+        ],
+        "currency": "USD"
+      },
+      "expected": "Sort 0.75, 2.50, unknown; budget status stays unknown if the chosen missing card has no price."
+    },
+    {
+      "id": "allocation-contention",
+      "phase": 2,
+      "input": {
+        "owned": 1,
+        "reservedOtherDeck": 1,
+        "requested": 1
+      },
+      "expected": "Free 0 and missing 1 under preserve-assembled mode; suggest a transfer only if explicitly allowed."
+    },
+    {
+      "id": "commander-total",
+      "phase": 2,
+      "input": {
+        "commanders": 2,
+        "library": 98
+      },
+      "expected": "Size 100; pairing and color legality must be validated separately."
+    },
+    {
+      "id": "considering-board",
+      "phase": 2,
+      "input": {
+        "commanders": 1,
+        "library": 99,
+        "considering": 12
+      },
+      "expected": "Size 100, not 112. Considering cards neither draw nor reserve inventory by default."
+    },
+    {
+      "id": "unknown-legality",
+      "phase": 2,
+      "input": {
+        "cardRuleSupport": "unsupported"
+      },
+      "expected": "Return unverified finding; do not label the complete deck legal."
+    },
+    {
+      "id": "token-checklist-quantity-semantics",
+      "phase": 4,
+      "input": {
+        "producers": [
+          {
+            "card": "synthetic-fixed-producer",
+            "piece": "synthetic-1/1-white-soldier",
+            "quantityPerResolution": 2,
+            "repeatable": false
+          },
+          {
+            "card": "synthetic-variable-producer",
+            "piece": "synthetic-1/1-white-soldier",
+            "quantityPerResolution": "X",
+            "repeatable": true
+          },
+          {
+            "card": "synthetic-copy-producer",
+            "piece": "chosen-creature-copy",
+            "quantityPerResolution": 1,
+            "repeatable": false
+          }
+        ]
+      },
+      "expected": "Group the matching Soldier design and cite both producers; show the fixed two-per-resolution fact and variable/repeatable potential without inventing a finite carry count. List the copy-token need separately as a generic marker or choice, not as that Soldier token."
+    },
+    {
+      "id": "locked-card",
+      "phase": 6,
+      "input": {
+        "protectedCard": "synthetic-card-a",
+        "cutCandidate": "synthetic-card-a"
+      },
+      "expected": "Reject proposal before ranking regardless of score."
+    },
+    {
+      "id": "infeasible-budget",
+      "phase": 6,
+      "input": {
+        "budget": "10.00",
+        "knownCost": "9.00",
+        "unknownPriceCount": 1
+      },
+      "expected": "Budget compliance unknown, not passed."
+    }
+  ]
+}

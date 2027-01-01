@@ -1,0 +1,13 @@
+{
+  "name": "mtg-deck-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone Commander deck facts and math CLI for AI agents.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test --test-global-setup=test-support/data-guard.mjs"
+  }
+}

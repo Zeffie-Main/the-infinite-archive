@@ -1,0 +1,1686 @@
+{
+  "schema_version": 1,
+  "conventions": "Roles are producer, payoff, enabler and wincon. An entry counts only while facts_hash matches the card's current text; empty roles means reviewed, no role. Creature-type playbooks are written type:<Type> in a plan and need no entry here.",
+  "playbooks": [
+    {
+      "id": "tokens",
+      "kind": "text",
+      "label": "Tokens",
+      "targets": {
+        "producers_per_payoff": 1.5,
+        "wincons": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "landfall",
+      "kind": "text",
+      "label": "Landfall",
+      "targets": {
+        "producers_per_payoff": 1.5,
+        "wincons": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "lifegain",
+      "kind": "text",
+      "label": "Lifegain",
+      "targets": {
+        "producers_per_payoff": 1.5,
+        "wincons": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "spells",
+      "kind": "text",
+      "label": "Instants and sorceries",
+      "targets": {
+        "producers_per_payoff": 1.5,
+        "wincons": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "extra turns",
+      "kind": "text",
+      "label": "Extra turns",
+      "targets": {
+        "producers_per_payoff": 1.5,
+        "wincons": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "bounce",
+      "kind": "text",
+      "label": "Bounce",
+      "targets": {
+        "producers_per_payoff": 1.5,
+        "wincons": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "self-life-loss",
+      "kind": "text",
+      "label": "Paying and losing your own life",
+      "targets": {
+        "producers_per_payoff": 1.5,
+        "wincons": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "blink",
+      "kind": "text",
+      "label": "Blink",
+      "targets": {
+        "producers_per_payoff": 1.5,
+        "wincons": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "discard",
+      "kind": "text",
+      "label": "Discard",
+      "targets": {
+        "producers_per_payoff": 1.5,
+        "wincons": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "mill",
+      "kind": "text",
+      "label": "Mill",
+      "targets": {
+        "producers_per_payoff": 1.5,
+        "wincons": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "sacrifice",
+      "kind": "text",
+      "label": "Sacrifice",
+      "targets": {
+        "producers_per_payoff": 1.5,
+        "wincons": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "counters",
+      "kind": "text",
+      "label": "Counters",
+      "targets": {
+        "producers_per_payoff": 1.5,
+        "wincons": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "big creatures",
+      "kind": "text",
+      "label": "Big creatures",
+      "targets": {
+        "producers_per_payoff": 1.5,
+        "wincons": [
+          2,
+          4
+        ]
+      }
+    }
+  ],
+  "cards": [
+    {
+      "playbook": "big creatures",
+      "oracle_id": "454cbc6a-b7f0-445e-842c-5db267917a18",
+      "name": "Earthshaker Dreadmaw",
+      "facts_hash": "3d074e4ee569c3ff33ccfb11d62253b6a1ad5f30b07290070897f9421a1bcf8b",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Printed power 6 or more; count for power payoffs, no production text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "big creatures",
+      "oracle_id": "3127ae9b-a7a7-43ec-89d7-688f8445b33d",
+      "name": "Garruk's Uprising",
+      "facts_hash": "77b495949e90d097b62a006011d5dcaaa88070ee98c522eb2435725f7401857d",
+      "roles": [
+        "payoff"
+      ],
+      "reason": "Draws for power 4 or greater creatures; grants trample",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "big creatures",
+      "oracle_id": "8e5ea773-a60b-4502-9db5-ce93fa61cc89",
+      "name": "Ghalta the Unstoppable",
+      "facts_hash": "81b4cf2532ac81c5bcfeacaed3c9f765f02d1cba2ecdf64dcdbcbc1be599510f",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Printed power 6 or more; count for power payoffs, no production text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "big creatures",
+      "oracle_id": "b0b6be0c-41cf-4757-9f0e-87227b6ba6b3",
+      "name": "Ghalta, Primal Hunger",
+      "facts_hash": "08b8c52686b34e2af177c0f454a5435c492d483c08a1cb39dc57059a4632eee9",
+      "roles": [
+        "enabler",
+        "wincon"
+      ],
+      "reason": "Self-cost-reducing 12/12 trampler and the deck's main threat",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "big creatures",
+      "oracle_id": "e666bae7-dd51-4921-8b89-7e8d423caba0",
+      "name": "Gigantosaurus",
+      "facts_hash": "0d00ba82c293a208d4b928337ce28e8e2196843bc2bb230c3775410a0caeae84",
+      "roles": [
+        "enabler",
+        "wincon"
+      ],
+      "reason": "10/10 for five mana; huge threat",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "big creatures",
+      "oracle_id": "5f2be3c2-060a-43e1-b63b-9cd3c78ffcb0",
+      "name": "Ilysian Caryatid",
+      "facts_hash": "9009fb2cba16c4f58134df5d290055aa0d199923ea5dfac624b833d1ceb3e8e6",
+      "roles": [
+        "payoff"
+      ],
+      "reason": "Extra mana when you control a creature with power 4 or greater",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "big creatures",
+      "oracle_id": "e56629ba-82d4-470f-9a6b-40c29d835af2",
+      "name": "Quakestrider Ceratops",
+      "facts_hash": "f2bff584c72c6b8a8123c91dc23a672e94f972ae1f04e180dde0827ab40c81be",
+      "roles": [
+        "enabler",
+        "wincon"
+      ],
+      "reason": "12/8 body; huge threat",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "big creatures",
+      "oracle_id": "2d3e6549-6cc6-434f-a189-ba3b55e64c34",
+      "name": "Rampaging Baloths",
+      "facts_hash": "932f7041f4ac48d7e423bb14d535e2312a164c8f10d2de0fe7572d266a348b6e",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Printed power 6 or more; count for power payoffs, no production text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "big creatures",
+      "oracle_id": "2b76f9e9-cd28-4eaf-8674-215c34263f96",
+      "name": "Return of the Wildspeaker",
+      "facts_hash": "1c23349f12a47a8e187b9a56bbf89981f7b2def6f46ea42db2a0ec99c6b7a6f7",
+      "roles": [
+        "payoff",
+        "wincon"
+      ],
+      "reason": "Draws by greatest power and pumps the team +3/+3",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "big creatures",
+      "oracle_id": "fa56a5fa-ef96-404c-8fb6-d1f5fcebb52e",
+      "name": "Surrak, the Hunt Caller",
+      "facts_hash": "cf38ada6095c2e2e7294f4490231dc9eb7e3f23a8048a096d2f4b1f80f57e4fe",
+      "roles": [
+        "payoff"
+      ],
+      "reason": "Formidable haste when total power is 8 or greater",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "f5f4dd28-f4ae-4d39-b9b8-6ebfd63c93fe",
+      "name": "Basilisk Collar",
+      "facts_hash": "1917d77a7242069b9ae3b421de090c450653471e9eb6e04beb3e1986fd872beb",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Grants lifelink; makes life gain more frequent without gaining life itself",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "ae78b6f9-8334-479e-8111-8e3acb2b7ca7",
+      "name": "Bloodthirsty Aerialist",
+      "facts_hash": "72baf869bea6d47d158f7b368db24953031e9d768fbdedcdea56692b321837a6",
+      "roles": [
+        "payoff"
+      ],
+      "reason": "Adds +1/+1 counters whenever you gain life",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "c650a7bc-e350-44a0-a698-d4a233d66156",
+      "name": "Child of Night",
+      "facts_hash": "2ee3ef5276c91705b77ef1d6a41bbda4d285d200ed3a94a6d5ef43951e705ca9",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Lifelink gains life",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "0bdddaf9-579a-4588-b5b3-faa189d4bdcc",
+      "name": "Creeping Bloodsucker",
+      "facts_hash": "610a8f97cbbb10156447da4f7f204b79c57cf14c1e680ee27b95ebf24dbd641c",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Gains life from enters, dies, upkeep or attack triggers",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "1a362e4d-6c02-4b67-ab63-c6622e505195",
+      "name": "Crossway Troublemakers",
+      "facts_hash": "e1500b0be7575cdf26dba86d56e588b07540ca233136bdf683059cc3745482d8",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Grants lifelink; makes life gain more frequent without gaining life itself",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "7bf5196d-a16c-418f-943c-2128e40c55da",
+      "name": "Defiant Bloodlord",
+      "facts_hash": "8b161ebe47f96016cd4867d5015d9c0931d065a4d0d9a652c2fdb3b510636c9b",
+      "roles": [
+        "payoff",
+        "wincon"
+      ],
+      "reason": "Drains equal to life gained; finisher",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "de8d7cad-02c7-43f1-896e-eaa73f016ada",
+      "name": "Desperate Bloodseeker",
+      "facts_hash": "436c10a060479a370dacb9d61bd5f80d8437cbdcfa488f016971ace77ddc9492",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Lifelink gains life",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "5b4e1163-09aa-4597-9a41-e1e384975056",
+      "name": "Dreamdrinker Vampire",
+      "facts_hash": "7759e6872b73f13745e8b67328d70a19cb0d72f69ec169002d8ddfa3d9e8f9ff",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Lifelink gains life",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "bdb319a6-a1cd-44f5-999d-af1bb55b2fc4",
+      "name": "Epicure of Blood",
+      "facts_hash": "601ae20aa5cfcd1d3ee32cd90dcf204467347d3935c779e0f341be6bc0359871",
+      "roles": [
+        "payoff"
+      ],
+      "reason": "Each opponent loses 1 whenever you gain life",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "8164b1e8-3350-465e-8a17-75f57d326344",
+      "name": "Exsanguinate",
+      "facts_hash": "9badbcf2e688f99131b55857c2c98d0005422156e60450e07526baf0987a38d6",
+      "roles": [
+        "producer",
+        "wincon"
+      ],
+      "reason": "Drains all opponents and gains that much life; finisher",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "3739b179-bc81-4737-8376-66a57e16b942",
+      "name": "Falkenrath Noble",
+      "facts_hash": "6f56c5fd3f552743802a10f07afec7b319c4fb45e46336d248d7ffd856b1208e",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Gains life from enters, dies, upkeep or attack triggers",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "470a8ee9-1870-44d8-8ade-64ec8084b9f7",
+      "name": "Ichor Drinker",
+      "facts_hash": "92b90af0c9ca87bfc63ac9180dca924e238b65bf5867e4ded847d550fbcf954c",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Lifelink gains life",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "77e319da-d782-4258-bf0e-626755e5adc9",
+      "name": "Kalastria Highborn",
+      "facts_hash": "0b1873d2b04d2ae6c6514bc3fd41d79c90bb92ba502b7e710872b06d2cda1779",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Gains life from enters, dies, upkeep or attack triggers",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "814b87fe-2a75-4ff2-8637-7e69e3fb285b",
+      "name": "Marauding Blight-Priest",
+      "facts_hash": "36847c430c73f50adda23a896799c5d18871e60bc7629decdbd9b4ff7b6f344e",
+      "roles": [
+        "payoff"
+      ],
+      "reason": "Each opponent loses 1 whenever you gain life",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "1489551f-5714-471b-a0e6-f40bc3085afc",
+      "name": "Moment of Craving",
+      "facts_hash": "8b0825fcee579a94b72ef9af2af933b15f413f4e5d2fc76307846f64205b492b",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Gains life from enters, dies, upkeep or attack triggers",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "beeed1c5-2f51-4e40-87b9-9a6f810ee4cb",
+      "name": "Nazar, the Velvet Fang",
+      "facts_hash": "78ad6c6450b71c4069b9f347283e72e0ce2fea21da33383297609b0cba83b9c8",
+      "roles": [
+        "payoff"
+      ],
+      "reason": "Feeding counters and card draw whenever you gain life",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "c1111228-ef88-4b64-91e0-66ee32a1f5e4",
+      "name": "Nullpriest of Oblivion",
+      "facts_hash": "bfd9331a5ad29f012508f4007dde3b5bfabd6f693037361e5a85ea8b657407b9",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Lifelink gains life",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "e1fb696f-1df8-4571-9710-0d79001326d3",
+      "name": "Oathsworn Vampire",
+      "facts_hash": "1a5b4e87950a064928b44713df5238426dad06645c668db333b04563834983d1",
+      "roles": [
+        "payoff"
+      ],
+      "reason": "Castable from the graveyard if you gained life this turn",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "f3baef8c-f8d7-4cb2-b5cc-b889a991e4e8",
+      "name": "Rooftop Assassin",
+      "facts_hash": "f593ccadcf0f1ca391eee486496eeaf766164fd3fa9f7a0b789e90ce69da7c71",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Lifelink gains life",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "afb71560-0fc9-4ea5-9d52-d93c17d72519",
+      "name": "Sanctum Seeker",
+      "facts_hash": "fcba0b5e5a9ed5ff2f4fe3f05a3dd11f5c0ad3d0b570270ea6da62909d3509bd",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Gains life from enters, dies, upkeep or attack triggers",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "ccaeabe1-42fa-4f29-bf80-d9b73498eec6",
+      "name": "Scion of the Swarm",
+      "facts_hash": "044935300b5e3b1f33e6a27e4dedee7573c77f567c0a4fa0d272c2cc58a8b640",
+      "roles": [
+        "payoff"
+      ],
+      "reason": "Adds +1/+1 counters whenever you gain life",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "21a094d6-de3d-48d4-a35d-b99617da55db",
+      "name": "Sneering Shadewriter",
+      "facts_hash": "23d1dbd385da2fb1380a965766593bc540e861006504052ef7fe65b6b938ae47",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Gains life from enters, dies, upkeep or attack triggers",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "ff27ff37-96c0-41af-8881-a078e884e67b",
+      "name": "Sorin's Thirst",
+      "facts_hash": "e8714c7314aa56378f9491b5e32fe09d6fcdade770aaedd0368d88a6c5782726",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Gains life from enters, dies, upkeep or attack triggers",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "dc5a501c-e16c-4d4b-a510-70a14272473e",
+      "name": "Tribute to Hunger",
+      "facts_hash": "4c427f5b649dafe97c0f2ac4a9131223b051e68c9f83de55dc3ba525932ae89f",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Gains life from enters, dies, upkeep or attack triggers",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "feb244f8-bcb1-44cf-9940-2719221a7309",
+      "name": "Vampire Nighthawk",
+      "facts_hash": "a8ee1327aed356d64764cc0b2c7f7a9d4e00cbbf9a35dcf88152fac0dafe38d3",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Lifelink gains life",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "49c7b7c6-c8dc-4871-9103-b057d2034c3e",
+      "name": "Vampire Sovereign",
+      "facts_hash": "a72380eab6a397bce5a34d179fa36aa93c48876d8b5bb3d74f0ef4bcbc648ed8",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Gains life from enters, dies, upkeep or attack triggers",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "5a938371-8428-48e3-85ed-6a84a39b29c6",
+      "name": "Vampire of the Dire Moon",
+      "facts_hash": "3c7df451934e117402d242bc9592f7ae995789be4c583c2233717705300d8105",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Lifelink gains life",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "660de988-b6fb-4f36-8006-42af3e7f908d",
+      "name": "Vampiric Rites",
+      "facts_hash": "c47bd989fbde8c17951798a7235c1cacd8c39019592a3dbcf6c8e1827d1f21a6",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Gains life from enters, dies, upkeep or attack triggers",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "4cdbc466-42fc-471f-beab-397caec18101",
+      "name": "Vengeful Bloodwitch",
+      "facts_hash": "585f8edacf853c7258cdb23e03546dda32ae171ba060fe08a1f68cbfed4c5e96",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Gains life from enters, dies, upkeep or attack triggers",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "lifegain",
+      "oracle_id": "7336a541-3ae9-4ab2-acb8-f574c0a5b3a9",
+      "name": "Vito, Thorn of the Dusk Rose",
+      "facts_hash": "3c28c17c9fb70ce9b0eff9eb46b5015b07c9fcf75784b4f0bdeba636a5d015b7",
+      "roles": [
+        "payoff",
+        "enabler",
+        "wincon"
+      ],
+      "reason": "Drains on every life gain, grants lifelink, and is the deck's finisher",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "78a7bb30-fc60-410c-b086-862b5521c1aa",
+      "name": "Admonition Angel",
+      "facts_hash": "6ee988c404d36913768b343bd7fe0dad2df91d0056c34a6a1ca56e3e49f39d0e",
+      "roles": [
+        "enabler",
+        "wincon"
+      ],
+      "reason": "6/6 flying Angel and repeatable exile threat",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "48d14b5c-711a-4f8a-9de5-55415cb7a79a",
+      "name": "Angel of Finality",
+      "facts_hash": "d9ad9edd557a7a8c0fbd242d0a7dda159b88fe96e5baacec501e56cdd55426aa",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "a2daaf32-dbfe-4618-892e-0da24f63a44a",
+      "name": "Angel of Mercy",
+      "facts_hash": "5b17d307c30920efb58c1f10a62137571615d998e7dfd20ff1cc9bd5652997a6",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "635fe908-6f58-4c9e-ac55-0775a7c6f278",
+      "name": "Angel of Vitality",
+      "facts_hash": "25874a1db129cc976604ddce70b07991d2d5539998c6df532f55b651f8b0d3e6",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "14878a5f-7983-4133-a1a7-9d539531e092",
+      "name": "Angel of the Ruins",
+      "facts_hash": "a3c6b505d667d9f96b54943fd704a9bf05945233ebe9ca39061a81ed1f3a87df",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "4f452ce7-1166-4810-afed-ea5e156a6f52",
+      "name": "Aurelia's Vindicator",
+      "facts_hash": "17e932bd2f55f6beeedaa91b40c689cb93484566642dfd19aac3405ba97f9a20",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "93409d98-93c8-4742-a635-2a4408e66c32",
+      "name": "Changeling Wayfinder",
+      "facts_hash": "4e59e983d0bfc6f48832e3e1572fb63136644a302dc2799ce5c90e3cb942569b",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "7de464e3-fae3-44cc-8233-776fc727c00a",
+      "name": "Dazzling Angel",
+      "facts_hash": "9df864d1c8b8e2a70fcd260060763e4b2500bf8126352364146c40666b8ef83d",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "ea6616e4-db8d-4905-80f8-cb0162906850",
+      "name": "Emeria Angel",
+      "facts_hash": "f3a7093ae51ff2d0dd55aa796d26e95b90e5217f86b03b0dec2ed8735eaa0be5",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "473da1b6-232b-4428-a66d-30262246b47a",
+      "name": "Emeria Shepherd",
+      "facts_hash": "21808bca034807e82410086246b633181eee78ee7e2c6285c0d2f34a1c68ed7a",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "6ec2a242-9068-4ee2-8ac8-8341cc570f56",
+      "name": "Emeria's Call // Emeria, Shattered Skyclave",
+      "facts_hash": "77af64b272075ed3e84e5e4fdabd05649017de7435f01ce97942e1d5ae26c2ac",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Creates two 4/4 Angel tokens",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "126c75c0-414b-4e55-8747-2b5566ce716f",
+      "name": "Firdoch Core",
+      "facts_hash": "04d7e9cc95508f7701a6447271ed66f405b1259d31609b38fa5bf13079acd79f",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "6522070b-7002-44fd-8deb-832fe67ef9a9",
+      "name": "Flock Impostor",
+      "facts_hash": "39d5168ddf7c783eb2230c3f07c846ceefc6545cd39cc0e89cea3fd0c3c997d3",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "48e6d3d8-2f27-4017-acdd-40bce8cdbc02",
+      "name": "Giada, Font of Hope",
+      "facts_hash": "3c68b4717361bb5c7f603e3d81f1f08b932a596fb3c4248943de1ac375b0f23f",
+      "roles": [
+        "producer",
+        "payoff",
+        "enabler",
+        "wincon"
+      ],
+      "reason": "Mana for Angel spells, extra counters per Angel, and the deck's main pump engine",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "1228bd6f-565d-4ad5-bd24-e5aa1ead5dee",
+      "name": "Herald of War",
+      "facts_hash": "613bf094afc7d6720ff8cffd4626571148d31df6b671b04956e5fbb98113784f",
+      "roles": [
+        "producer",
+        "enabler"
+      ],
+      "reason": "Angel cost reduction plus an Angel body",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "8331fcd2-b91d-45eb-8361-74aa73e4ff69",
+      "name": "Herald of the Sun",
+      "facts_hash": "43b70e82ae91cacd291ded32a74bf473eecaaf6201099137263a840518f74cdd",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "748003fd-84c5-4c99-b146-d7d382eef64d",
+      "name": "Holy Cow",
+      "facts_hash": "e1717cc2beff6d851255de526ff2d17714241111d4bc4cbbe129e5314853fa65",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "d646e42b-5635-4798-b633-29c093b66a55",
+      "name": "Inspiring Overseer",
+      "facts_hash": "64e56bf20d28e28b3392a3ac0072b51c3c15b4584a49f9aa34dcf7bce324bac0",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "592c91fc-6430-4c76-9460-65f047350f67",
+      "name": "Lyra Dawnbringer",
+      "facts_hash": "b1a4a13cad2c049399e55352878e064b6d67f793cefb5290106d3949b01f8c84",
+      "roles": [
+        "payoff",
+        "enabler",
+        "wincon"
+      ],
+      "reason": "Lord pumping other Angels; mass-pump finisher",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "4a8227ff-0ae4-4405-8e44-1f5187a7f9f5",
+      "name": "Radiant, Serra Archangel",
+      "facts_hash": "f5128963b50ea145024cbd9acf2d2ee1ed9af1a4244739b94588f3508561ced9",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "3dc73517-0767-46ae-bc8d-ee378237a509",
+      "name": "Rooftop Percher",
+      "facts_hash": "b30eee35823b25ead5c286242df43f786801dffa1f1f03632d9d3e8358054488",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "4b7ac066-e5c7-43e6-9e7e-2739b24a905d",
+      "name": "Serra Angel",
+      "facts_hash": "5ed0d67abb7a530859dc170255a0561109dd6f91e12cd99da6b3c9f1d4def78c",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "2c5aa155-646c-47f6-ba5c-6e1b41fd4bb2",
+      "name": "Shepherd of the Cosmos",
+      "facts_hash": "2957d7db58cc3e65e6954bf8108ae52bb0ee65fd157c7c77d7fcc05bb97e4965",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "b6b4c459-9c8b-4b95-8706-05d972b8daea",
+      "name": "Stalwart Valkyrie",
+      "facts_hash": "1c8636fcfc471d5b9ea20651fdda4d215fc9ae40775953224331387bddbaeb65",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "be37ef9d-955a-417e-bde8-bb9e0bdf3612",
+      "name": "Sunblade Angel",
+      "facts_hash": "1e56953bc357d1afc12b811f4f6a9bf8a8f3651bcb20a9382da97121724b68ae",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Angel or changeling body for Angel payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Angel",
+      "oracle_id": "6d37ba4b-ff56-4eec-9dc2-2d7f357dc9c9",
+      "name": "Youthful Valkyrie",
+      "facts_hash": "552f743d501eeccaa12593ed98cb8aa64e54eab6e44cbfadc8814a5ef21e95a4",
+      "roles": [
+        "payoff",
+        "enabler"
+      ],
+      "reason": "Grows when another Angel enters",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "93409d98-93c8-4742-a635-2a4408e66c32",
+      "name": "Changeling Wayfinder",
+      "facts_hash": "4e59e983d0bfc6f48832e3e1572fb63136644a302dc2799ce5c90e3cb942569b",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Dragon or changeling body for Dragon payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "c9634afc-4a5b-4cf6-b63d-0ff9909dd5a7",
+      "name": "Desolation of Smaug",
+      "facts_hash": "922d0fcce8f3f2dee25829f17baf881817c6e26e07c7214e93662a7b837151ae",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Four mana usable only on Dragon spells",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "6745e850-68f6-480b-a1e0-e06180dde169",
+      "name": "Draconic Visitor",
+      "facts_hash": "c6bf3eb7a35ec7e9b140b1c52694839fba4d6bc1fbd459f29e0710ad1c9c9ec8",
+      "roles": [
+        "producer",
+        "enabler"
+      ],
+      "reason": "Turns artifact tokens into Dragon tokens; Dragon body",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "457e3218-b2ef-4280-931a-5320987b9657",
+      "name": "Dracosaur Auxiliary",
+      "facts_hash": "0112e8018c4cb5fc56a955fac9d53fa9bd6d6e54c3f95c701a9a1430dd6d0e31",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Dragon or changeling body for Dragon payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "8f561498-66e7-4cbf-8cb9-e6fd4717993d",
+      "name": "Dragon Egg",
+      "facts_hash": "79768c73c46a6bbf686a15067a3edc77055280ca67c4f2fc2dda1b85bdcf0438",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Death trigger creates a Dragon token",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "eab71e4e-27c3-4c41-b95f-259c1d14b97a",
+      "name": "Dragon Mage",
+      "facts_hash": "d8fd213d7e7858cccfb25bd979e21906a7b436ff4a5c85c7a341a16acfb9eff3",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Dragon or changeling body for Dragon payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "7237d607-2613-4786-96d6-55792c2e02b9",
+      "name": "Dragon's Fire",
+      "facts_hash": "87980a17e54d74f3f476110b98e52edd9755cc59f7a846a26f0a1ede6f9627c2",
+      "roles": [],
+      "reason": "Dragon text is utility or hand-only tutoring, not a battlefield producer or payoff",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "b6fb79c3-cd32-4045-8177-e52841eea65b",
+      "name": "Dragonmaster Outcast",
+      "facts_hash": "4056d444b6e018c6974b5e889730b38b4f385c3333947bbdc8c91d60d2b97910",
+      "roles": [
+        "producer"
+      ],
+      "reason": "Upkeep creates a 5/5 Dragon token",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "f6de5bd7-7704-4a0c-a27a-9e565e49f5e9",
+      "name": "Dragonstorm Globe",
+      "facts_hash": "93904c085a71f2518ed20ffe471c5e8a5bd1fe8f3e601b40349e9d2c33d2abe8",
+      "roles": [
+        "payoff"
+      ],
+      "reason": "Dragons enter with extra +1/+1 counters",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "060deaff-44d6-4f03-9568-bcb7add80255",
+      "name": "Drakuseth, Maw of Flames",
+      "facts_hash": "bb2aa4a3bbd6b8ec9b585144d1ebb22c3d8bb51172eee906a73153ba7018cc36",
+      "roles": [
+        "enabler",
+        "wincon"
+      ],
+      "reason": "7/7 flying Dragon with repeatable 4-damage attack trigger",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "d36d3c93-ed24-4447-9d15-3071f5c0989b",
+      "name": "Hoarding Dragon",
+      "facts_hash": "b3f4bd299c8883acd7dd7474b7f8a1da3d30c76703cd15a916ae3b62dcc042ce",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Dragon or changeling body for Dragon payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "4c7e6520-d179-4590-afdc-92eb2c0740a6",
+      "name": "Kolaghan Warmonger",
+      "facts_hash": "10a2a0964475c9533020a40fc9fba1e19baed42b9b1983ac5c309cdc549c0d58",
+      "roles": [],
+      "reason": "Dragon text is utility or hand-only tutoring, not a battlefield producer or payoff",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "15fef45d-f1a9-49b2-abaa-fe77bb9d1afd",
+      "name": "Lathliss, Dragon Queen",
+      "facts_hash": "235d8256537339d34c663a3d5c6b9e9d20221ca66ad909256070c7cf0f29bfab",
+      "roles": [
+        "producer",
+        "payoff",
+        "enabler",
+        "wincon"
+      ],
+      "reason": "Makes 5/5 Dragons, pumps the team, and is a 6/6 flier",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "9ea14a03-c6a2-49ec-953d-4249a2c27e1d",
+      "name": "Mirrorwing Dragon",
+      "facts_hash": "ce4e45fece9239f79aab41b578829aea515f0108c1523866443263eb17331f56",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Dragon or changeling body for Dragon payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "82aa1402-4b1c-4343-aba5-dd3271cc1ac5",
+      "name": "Molten Exhale",
+      "facts_hash": "623c20bf5a962e573f7a8084fa12775997b9d9186e84a6d943d3eafaeb117ab9",
+      "roles": [],
+      "reason": "Dragon text is utility or hand-only tutoring, not a battlefield producer or payoff",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "a728685f-8670-4db2-ae02-3cf74eb3c402",
+      "name": "Ran and Shaw",
+      "facts_hash": "98fd3a2e558044f9d636825876fadf17ae2773962f4a96c16fc70a14202cad7e",
+      "roles": [
+        "producer",
+        "payoff",
+        "enabler",
+        "wincon"
+      ],
+      "reason": "Copies itself as a Dragon token and pumps Dragons; 4/4 flier",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "60ad7aaa-8ce6-4449-8e8d-4ccf925010db",
+      "name": "Sizzling Changeling",
+      "facts_hash": "1e65473029d017dd94ee7563fc734d93055bb74bd30cfb24bb25ec66957d6e48",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Dragon or changeling body for Dragon payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "fc75cfec-e1f6-4cb5-8a3c-2f7b2c39c03f",
+      "name": "Smaug, the Great Calamity // Spew Flame",
+      "facts_hash": "0c4ddd55def852621c4c453d3b9efe5d9e9fc9679c21bdefef4a2ec30f16d4ff",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Dragon or changeling body for Dragon payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "52289774-d292-4028-91fb-8826fa004dc8",
+      "name": "Spawn of Thraxes",
+      "facts_hash": "59b6fe594e2c303c1b81bbe70a73377bf2b730dec13bce7c183cf34d78868bde",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Dragon or changeling body for Dragon payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "6e64f1e0-ddd6-4ee7-8797-086e234b02e8",
+      "name": "Steel Hellkite",
+      "facts_hash": "09340565f9872e5c2d1bc4f606244591a6a163a6e6f714dc025496496f7f2131",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Dragon or changeling body for Dragon payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "e24916ff-7566-4f27-8e31-732311a4a88c",
+      "name": "Stormshriek Feral // Flush Out",
+      "facts_hash": "37c39413076e1b914c5c4c694c04f080991e192744e311e576391080b9166c06",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Dragon or changeling body for Dragon payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "fd5ee26c-cc54-4dc0-b611-5cda14354a5e",
+      "name": "Taurean Mauler",
+      "facts_hash": "2c5b65d23eab46f537334ccc07a1ba8c2e516b8bf10be4a0fd8347d0b783e37c",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Dragon or changeling body for Dragon payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "169a26d2-7bc9-4403-9c92-98d4bd5ca4f3",
+      "name": "Temple of the Dragon Queen",
+      "facts_hash": "b2b59e1367f2e7bb64b84a2493d9f7e9d224c6c29358c8371a3b860430dcc1f0",
+      "roles": [],
+      "reason": "Dragon text is utility or hand-only tutoring, not a battlefield producer or payoff",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Dragon",
+      "oracle_id": "6cb9d153-4eaa-4f32-8930-bd68cd99c128",
+      "name": "Three Tree Mascot",
+      "facts_hash": "ca1db10ed249f2db4ed29395aa9b1a2a9923ce1d29f29d4fdeca674224269404",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Dragon or changeling body for Dragon payoffs; no production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "ae78b6f9-8334-479e-8111-8e3acb2b7ca7",
+      "name": "Bloodthirsty Aerialist",
+      "facts_hash": "72baf869bea6d47d158f7b368db24953031e9d768fbdedcdea56692b321837a6",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "b3e0b8a6-5de4-4988-b042-2641b1ed3e32",
+      "name": "Carrier Thrall",
+      "facts_hash": "0caf43e7c009dcacb3b817a99a0404dd387e7459679112490f3aae66ca20fbe8",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "93409d98-93c8-4742-a635-2a4408e66c32",
+      "name": "Changeling Wayfinder",
+      "facts_hash": "4e59e983d0bfc6f48832e3e1572fb63136644a302dc2799ce5c90e3cb942569b",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "c650a7bc-e350-44a0-a698-d4a233d66156",
+      "name": "Child of Night",
+      "facts_hash": "2ee3ef5276c91705b77ef1d6a41bbda4d285d200ed3a94a6d5ef43951e705ca9",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "0bdddaf9-579a-4588-b5b3-faa189d4bdcc",
+      "name": "Creeping Bloodsucker",
+      "facts_hash": "610a8f97cbbb10156447da4f7f204b79c57cf14c1e680ee27b95ebf24dbd641c",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "1a362e4d-6c02-4b67-ab63-c6622e505195",
+      "name": "Crossway Troublemakers",
+      "facts_hash": "e1500b0be7575cdf26dba86d56e588b07540ca233136bdf683059cc3745482d8",
+      "roles": [
+        "payoff",
+        "enabler"
+      ],
+      "reason": "Lords attacking Vampires and pays off Vampire deaths",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "7bf5196d-a16c-418f-943c-2128e40c55da",
+      "name": "Defiant Bloodlord",
+      "facts_hash": "8b161ebe47f96016cd4867d5015d9c0931d065a4d0d9a652c2fdb3b510636c9b",
+      "roles": [
+        "enabler",
+        "wincon"
+      ],
+      "reason": "Vampire body; life-gain drain finisher",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "de8d7cad-02c7-43f1-896e-eaa73f016ada",
+      "name": "Desperate Bloodseeker",
+      "facts_hash": "436c10a060479a370dacb9d61bd5f80d8437cbdcfa488f016971ace77ddc9492",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "5b4e1163-09aa-4597-9a41-e1e384975056",
+      "name": "Dreamdrinker Vampire",
+      "facts_hash": "7759e6872b73f13745e8b67328d70a19cb0d72f69ec169002d8ddfa3d9e8f9ff",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "ea2dce18-195e-4681-a687-f9819edaf9fc",
+      "name": "Dusk Legion Zealot",
+      "facts_hash": "0801d63418db97ff7a0ae65330d75ac66f133730e7b8ab8fece64d482ec7b82c",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "bdb319a6-a1cd-44f5-999d-af1bb55b2fc4",
+      "name": "Epicure of Blood",
+      "facts_hash": "601ae20aa5cfcd1d3ee32cd90dcf204467347d3935c779e0f341be6bc0359871",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "3739b179-bc81-4737-8376-66a57e16b942",
+      "name": "Falkenrath Noble",
+      "facts_hash": "6f56c5fd3f552743802a10f07afec7b319c4fb45e46336d248d7ffd856b1208e",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "126c75c0-414b-4e55-8747-2b5566ce716f",
+      "name": "Firdoch Core",
+      "facts_hash": "04d7e9cc95508f7701a6447271ed66f405b1259d31609b38fa5bf13079acd79f",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "6781f8ae-2a86-4e3d-bc43-48809c9d6c26",
+      "name": "Gatekeeper of Malakir",
+      "facts_hash": "e87a2bd7d1068681c5913f71b1cf8201ca4b854b1d054b3539212bc2d5e54f5c",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "470a8ee9-1870-44d8-8ade-64ec8084b9f7",
+      "name": "Ichor Drinker",
+      "facts_hash": "92b90af0c9ca87bfc63ac9180dca924e238b65bf5867e4ded847d550fbcf954c",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "77e319da-d782-4258-bf0e-626755e5adc9",
+      "name": "Kalastria Highborn",
+      "facts_hash": "0b1873d2b04d2ae6c6514bc3fd41d79c90bb92ba502b7e710872b06d2cda1779",
+      "roles": [
+        "payoff",
+        "enabler"
+      ],
+      "reason": "Pays off Vampire deaths with drain and life",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "06a37f16-c929-4b89-bf18-1b3f8f472eef",
+      "name": "Leering Onlooker",
+      "facts_hash": "da2ac6a75d88831d33c54b4908cb555d313e28fba25263bf1e70843b406ea219",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "b162ccf8-e0c2-46ae-84e7-dff2b6fceec1",
+      "name": "Lightless Evangel",
+      "facts_hash": "615c32019f92e6e03c92d93f0604306693c3b9fefe6fbc4e25e4c11d69cd1a4d",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "814b87fe-2a75-4ff2-8637-7e69e3fb285b",
+      "name": "Marauding Blight-Priest",
+      "facts_hash": "36847c430c73f50adda23a896799c5d18871e60bc7629decdbd9b4ff7b6f344e",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "beeed1c5-2f51-4e40-87b9-9a6f810ee4cb",
+      "name": "Nazar, the Velvet Fang",
+      "facts_hash": "78ad6c6450b71c4069b9f347283e72e0ce2fea21da33383297609b0cba83b9c8",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "c1111228-ef88-4b64-91e0-66ee32a1f5e4",
+      "name": "Nullpriest of Oblivion",
+      "facts_hash": "bfd9331a5ad29f012508f4007dde3b5bfabd6f693037361e5a85ea8b657407b9",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "e1fb696f-1df8-4571-9710-0d79001326d3",
+      "name": "Oathsworn Vampire",
+      "facts_hash": "1a5b4e87950a064928b44713df5238426dad06645c668db333b04563834983d1",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "f916f689-a314-4952-8107-41c4c2f2e811",
+      "name": "Pulse Tracker",
+      "facts_hash": "13519d97b84767e31f0615190f56bd3b83207f9de3be10ffb71591c42dbd3cf3",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "f3baef8c-f8d7-4cb2-b5cc-b889a991e4e8",
+      "name": "Rooftop Assassin",
+      "facts_hash": "f593ccadcf0f1ca391eee486496eeaf766164fd3fa9f7a0b789e90ce69da7c71",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "afb71560-0fc9-4ea5-9d52-d93c17d72519",
+      "name": "Sanctum Seeker",
+      "facts_hash": "fcba0b5e5a9ed5ff2f4fe3f05a3dd11f5c0ad3d0b570270ea6da62909d3509bd",
+      "roles": [
+        "payoff",
+        "enabler"
+      ],
+      "reason": "Drains whenever a Vampire attacks",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "ccaeabe1-42fa-4f29-bf80-d9b73498eec6",
+      "name": "Scion of the Swarm",
+      "facts_hash": "044935300b5e3b1f33e6a27e4dedee7573c77f567c0a4fa0d272c2cc58a8b640",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "21a094d6-de3d-48d4-a35d-b99617da55db",
+      "name": "Sneering Shadewriter",
+      "facts_hash": "23d1dbd385da2fb1380a965766593bc540e861006504052ef7fe65b6b938ae47",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "c85987b4-090e-472e-b9af-1114cce56ffb",
+      "name": "Stromkirk Bloodthief",
+      "facts_hash": "54ed8ed1ed3ae54dde06adc3fc440d9df9151f0515ab4b853d70883c39ca774f",
+      "roles": [
+        "payoff",
+        "enabler"
+      ],
+      "reason": "Puts counters on a Vampire when an opponent lost life",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "c9f2f0ae-5869-43dc-a225-4dfe3d37c166",
+      "name": "Urge to Feed",
+      "facts_hash": "efb93c9885379d9245360fc8dc2a16adca7507b58cf311d740c156e0996d5f3d",
+      "roles": [
+        "payoff"
+      ],
+      "reason": "Pumps Vampires you tap; rewards having Vampires",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "feb244f8-bcb1-44cf-9940-2719221a7309",
+      "name": "Vampire Nighthawk",
+      "facts_hash": "a8ee1327aed356d64764cc0b2c7f7a9d4e00cbbf9a35dcf88152fac0dafe38d3",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "bbea8ade-a641-4132-b306-f39fe2f14311",
+      "name": "Vampire Soulcaller",
+      "facts_hash": "935d2baa3026af00055af05add877788fa84f5a52da2e36cdf18a5f40d10abbe",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "49c7b7c6-c8dc-4871-9103-b057d2034c3e",
+      "name": "Vampire Sovereign",
+      "facts_hash": "a72380eab6a397bce5a34d179fa36aa93c48876d8b5bb3d74f0ef4bcbc648ed8",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "5a938371-8428-48e3-85ed-6a84a39b29c6",
+      "name": "Vampire of the Dire Moon",
+      "facts_hash": "3c7df451934e117402d242bc9592f7ae995789be4c583c2233717705300d8105",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "4cdbc466-42fc-471f-beab-397caec18101",
+      "name": "Vengeful Bloodwitch",
+      "facts_hash": "585f8edacf853c7258cdb23e03546dda32ae171ba060fe08a1f68cbfed4c5e96",
+      "roles": [
+        "enabler"
+      ],
+      "reason": "Vampire or changeling body for Vampire payoffs; no Vampire production or payoff text",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    },
+    {
+      "playbook": "type:Vampire",
+      "oracle_id": "7336a541-3ae9-4ab2-acb8-f574c0a5b3a9",
+      "name": "Vito, Thorn of the Dusk Rose",
+      "facts_hash": "3c28c17c9fb70ce9b0eff9eb46b5015b07c9fcf75784b4f0bdeba636a5d015b7",
+      "roles": [
+        "enabler",
+        "wincon"
+      ],
+      "reason": "Vampire body; life-gain drain finisher",
+      "reviewer": "DeepSeek V4.1 Flash (AI agent, #1023)",
+      "date": "2026-11-27"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+name: Design change
+description: Something should look or feel different. Describe it in plain words.
+labels: ["idea", "design"]
+body:
+  - type: textarea
+    id: doing
+    attributes:
+      label: What I was doing
+      description: Where you were in the app when this came to mind.
+    validations:
+      required: false
+  - type: textarea
+    id: want
+    attributes:
+      label: What I'd change
+      description: Say it plainly, as if telling a friend.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the app
+      description: The screen or tab name, for example "Collection" or "Deck editor".
+  - type: textarea
+    id: shot
+    attributes:
+      label: Screenshot (welcome)
+      description: Paste or drag a screenshot here.

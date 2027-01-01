@@ -1,0 +1,61 @@
+{
+  "name": "@mtg-tool/data",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#catalog-user-writes": {
+      "types": "./src/catalog-user-writes.ts",
+      "default": "./dist/catalog-user-writes.js"
+    }
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "node ../../scripts/build-catalog-file-guard.mjs --if-needed && tsc -b",
+    "catalog:benchmark": "tsx scripts/catalog-benchmark.ts",
+    "catalog:refresh-benchmark": "tsx scripts/catalog-refresh-performance-benchmark.ts",
+    "catalog:generation-benchmark": "tsx scripts/catalog-generation-benchmark.ts",
+    "catalog:migration-rehearsal": "tsx scripts/catalog-migration-rehearsal.ts",
+    "catalog:migration-split-rehearsal": "tsx scripts/catalog-migration-split-rehearsal.ts",
+    "catalog:migration-split-bundle-rehearsal": "tsx scripts/catalog-migration-split-bundle-rehearsal.ts",
+    "catalog:dependency-inventory-rehearsal": "tsx scripts/catalog-dependency-inventory-rehearsal.ts",
+    "catalog:dependency-mapping-rehearsal": "tsx scripts/catalog-dependency-mapping-rehearsal.ts",
+    "catalog:reference-epochs-rehearsal": "tsx scripts/catalog-reference-epochs-rehearsal.ts",
+    "catalog:activation-rehearsal": "tsx scripts/catalog-activation-coordinator-rehearsal.ts",
+    "catalog:candidate-rehearsal": "tsx scripts/catalog-candidate-builder-rehearsal.ts",
+    "catalog:convert": "tsx scripts/catalog-production-conversion-cli.ts",
+    "catalog:store": "tsx scripts/catalog-production-store-cli.ts",
+    "catalog:full-acceptance-benchmark": "tsx scripts/catalog-full-acceptance-benchmark.ts",
+    "deck:benchmark": "tsx scripts/deck-import-benchmark.ts",
+    "catalog:refresh": "tsx scripts/catalog-refresh.ts",
+    "bundled-catalog:build": "node ../../scripts/build-catalog-file-guard.mjs --if-needed && tsx scripts/catalog-bundled-first-run-build.ts",
+    "bundled-deck-kit:build": "tsx scripts/deck-kit-bundle-build.ts",
+    "price-history:report": "tsx scripts/price-history-report.ts",
+    "foundation:acceptance": "tsx scripts/foundation-acceptance.ts",
+    "backup:restore": "tsx scripts/restore-backup.ts",
+    "backup:verification-timing": "tsx scripts/backup-verification-timing.ts",
+    "native:smoke": "node ../../scripts/build-catalog-file-guard.mjs --if-needed && tsx scripts/native-smoke.ts",
+    "test": "vitest run",
+    "pretest": "node ../../scripts/build-catalog-file-guard.mjs --if-needed",
+    "typecheck": "tsc -b --pretty false"
+  },
+  "dependencies": {
+    "@mtg-tool/shared": "workspace:*",
+    "better-sqlite3": "12.6.2",
+    "drizzle-orm": "0.45.2",
+    "zod": "4.6.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "9.6.0",
+    "@types/node": "24.13.4",
+    "fast-check": "4.10.2",
+    "tsx": "4.23.13",
+    "typescript": "7.0.2",
+    "vitest": "5.0.0"
+  }
+}

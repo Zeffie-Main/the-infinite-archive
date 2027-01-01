@@ -1,0 +1,411 @@
+main.main--rule-book {
+  padding-top: clamp(20px, calc(var(--layout-viewport-width) * 0.02), 32px);
+}
+
+.rule-book-screen {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.rule-book-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.rule-book-head-copy {
+  min-width: 0;
+  max-width: 720px;
+}
+
+.rule-book-head h1 {
+  margin: 0;
+  color: var(--warm-ef);
+  font-size: var(--text-page);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.rule-book-date {
+  margin: 8px 0 0;
+  color: var(--warm-ef);
+  font-size: var(--text-body);
+  line-height: 1.5;
+}
+
+.rule-book-hint,
+.rule-book-notice,
+.rule-book-error {
+  margin: 8px 0 0;
+  font-size: var(--text-label);
+  line-height: 1.5;
+}
+
+.rule-book-hint {
+  color: var(--grey-a9);
+}
+
+.rule-book-notice {
+  color: var(--accent-text);
+}
+
+.rule-book-error {
+  color: var(--danger-text);
+}
+
+.rule-book-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.rule-book-actions .secondary-button,
+.rule-book-actions .primary-button {
+  font-size: var(--text-label);
+}
+
+.rule-book-search {
+  max-width: 720px;
+}
+
+.rule-book-search input[type="search"] {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 14px;
+  border: 1px solid rgb(from var(--grey-e6) r g b / 0.16);
+  border-radius: var(--radius-control);
+  background: var(--grey-1a);
+  color: var(--grey-ec);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: var(--text-label);
+}
+
+.rule-book-search input[type="search"]::placeholder {
+  color: var(--grey-7d);
+}
+
+.rule-book-search input[type="search"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.rule-book-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+
+.rule-book-contents {
+  position: sticky;
+  top: calc(var(--topbar-height) + 16px);
+  display: flex;
+  min-width: 0;
+  height: auto;
+  max-height: calc(var(--layout-viewport-height) - var(--topbar-height) - 32px);
+  align-items: stretch;
+  flex-direction: column;
+  gap: 2px;
+  padding-right: 18px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-right: 1px solid rgb(from var(--warm-ef) r g b / 0.12);
+}
+
+.rule-book-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rule-book-section-button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: var(--radius-small);
+  background: transparent;
+  color: var(--warm-d9);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: var(--text-label);
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: left;
+  cursor: var(--cursor-pointer, pointer);
+}
+
+.rule-book-section-button:hover {
+  background: var(--grey-25);
+  color: var(--warm-ef);
+}
+
+.rule-book-section-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.rule-book-topics {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0 0 8px 10px;
+  padding-left: 10px;
+  border-left: 1px solid rgb(from var(--warm-ef) r g b / 0.14);
+}
+
+.rule-book-topic-link,
+.rule-book-glossary-link {
+  display: block;
+  height: auto;
+  padding: 6px 8px;
+  border-radius: var(--radius-small);
+  color: var(--grey-c9);
+  font-size: var(--text-label);
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.rule-book-topic-link:hover,
+.rule-book-glossary-link:hover {
+  background: var(--grey-25);
+  color: var(--warm-ef);
+}
+
+.rule-book-topic-link:focus-visible,
+.rule-book-glossary-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.rule-book-topic-link[aria-current="page"],
+.rule-book-glossary-link[aria-current="page"] {
+  background: color-mix(in srgb, var(--accent-deep) 16%, transparent);
+  color: var(--warm-ef);
+  font-weight: 600;
+}
+
+.rule-book-glossary-link {
+  margin-top: 8px;
+  padding-right: 10px;
+  padding-left: 10px;
+  font-weight: 600;
+}
+
+.rule-book-content {
+  min-width: 0;
+  max-width: 900px;
+}
+
+.rule-book-topic,
+.rule-book-glossary-section {
+  min-width: 0;
+}
+
+.rule-book-topic-heading {
+  margin: 0 0 16px;
+  padding: 4px 6px;
+  margin-left: -6px;
+  border-radius: var(--radius-small);
+  color: var(--warm-ef);
+  font-size: var(--text-title);
+  font-weight: 600;
+  line-height: 1.3;
+  scroll-margin-top: calc(var(--topbar-height) + 12px);
+}
+
+.rule-book-topic-heading:focus,
+.rule-book-topic-heading:focus-visible {
+  outline: none;
+}
+
+.rule-book-rules {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rule-book-rule {
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: var(--radius-tile);
+  scroll-margin-top: calc(var(--topbar-height) + 12px);
+}
+
+.rule-book-rule-text {
+  margin: 0;
+  color: var(--warm-ef);
+  font-size: var(--text-body);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.rule-book-rule-number {
+  color: var(--warm-ef);
+  font-weight: 600;
+}
+
+.rule-book-rule-example {
+  margin: 8px 0 0;
+  color: var(--grey-be);
+  font-size: var(--text-label);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.rule-book-rule-example-prefix {
+  color: var(--grey-a9);
+  font-weight: 600;
+}
+
+.rule-book-target {
+  background: color-mix(in srgb, var(--accent-deep) 16%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+.rule-book-target:focus,
+.rule-book-target:focus-visible {
+  outline: none;
+}
+
+.rule-book-text-link {
+  border-radius: var(--radius-small);
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.rule-book-text-link:hover {
+  color: var(--accent-bright);
+}
+
+.rule-book-text-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.rule-book-glossary {
+  margin: 0;
+}
+
+.rule-book-glossary-entry {
+  padding: 10px 12px;
+  border-radius: var(--radius-tile);
+  scroll-margin-top: calc(var(--topbar-height) + 12px);
+}
+
+.rule-book-glossary-entry + .rule-book-glossary-entry {
+  border-top: 1px solid rgb(from var(--warm-ef) r g b / 0.1);
+}
+
+.rule-book-glossary-entry dt {
+  color: var(--warm-ef);
+  font-size: var(--text-body);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.rule-book-glossary-entry dd {
+  margin: 4px 0 0;
+  color: var(--grey-be);
+  font-size: var(--text-label);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.rule-book-search-results {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.rule-book-search-count,
+.rule-book-search-message {
+  margin: 0;
+  color: var(--grey-be);
+  font-size: var(--text-label);
+}
+
+.rule-book-result-list {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rule-book-result {
+  padding: 10px 12px;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.1);
+  border-radius: var(--radius-tile);
+  background: var(--grey-1a);
+}
+
+.rule-book-result-link {
+  display: inline-block;
+  border-radius: var(--radius-small);
+  color: var(--accent-text);
+  font-size: var(--text-label);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.rule-book-result-link:hover {
+  text-decoration: underline;
+}
+
+.rule-book-result-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.rule-book-result-text {
+  margin: 6px 0 0;
+  color: var(--warm-ef);
+  font-size: var(--text-label);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.rule-book-result-text mark,
+.rule-book-rule mark {
+  border-radius: var(--radius-small);
+  background: color-mix(in srgb, var(--accent) 30%, transparent);
+  color: var(--warm-ef);
+  padding: 0 2px;
+}
+
+.rule-book-source {
+  margin: 0;
+  color: var(--grey-a9);
+  font-size: var(--text-label);
+}
+
+@media (max-width: 900px) {
+  .rule-book-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .rule-book-contents {
+    position: static;
+    max-height: none;
+    padding-right: 0;
+    padding-bottom: 12px;
+    overflow-y: visible;
+    border-right: 0;
+    border-bottom: 1px solid rgb(from var(--warm-ef) r g b / 0.12);
+  }
+}

@@ -1,0 +1,80 @@
+/* Tokens and extras: sits under the Stats section and matches its heading and divider. */
+.build-tokens-section {
+  margin-block-start: 24px;
+  padding-block-start: 8px;
+  border-top: 1px solid var(--grey-34);
+}
+
+.build-tokens-section > h2 {
+  margin-block: 0 8px;
+}
+
+.build-tokens-section h3 {
+  margin: 12px 0 6px;
+  font-size: var(--text-body);
+}
+
+.build-tokens-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(var(--card-size), 100%), 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.build-token {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  font-size: var(--text-label);
+  overflow-wrap: anywhere;
+}
+
+.build-token-face {
+  display: block;
+  inline-size: 100%;
+  aspect-ratio: 5 / 7;
+  border-radius: var(--card-corner);
+  object-fit: contain;
+}
+
+.build-token-open {
+  display: block;
+  inline-size: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--card-corner);
+  background: none;
+  color: inherit;
+  cursor: var(--cursor-pointer, pointer);
+}
+
+.build-token-open:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.build-token-placeholder {
+  box-sizing: border-box;
+  padding: 6px 12px;
+  background: var(--grey-3a);
+  color: var(--grey-f3);
+  font-weight: 600;
+}
+
+.build-token details ul {
+  margin: 4px 0 0;
+  padding-inline-start: 1em;
+}
+
+.build-token summary {
+  cursor: var(--cursor-pointer, pointer);
+}
+
+@media (max-width: 480px) {
+  .build-tokens-grid {
+    grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr));
+  }
+}

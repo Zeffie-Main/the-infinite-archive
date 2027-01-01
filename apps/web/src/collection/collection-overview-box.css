@@ -1,0 +1,172 @@
+.collection-overview-panel {
+  color: var(--warm-d9);
+  font-size: var(--text-label);
+}
+.collection-overview-panel :is(ul, h3, h4, p) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: inherit;
+}
+.collection-overview-panel :is(h3, h4) {
+  font-weight: 600;
+}
+.collection-overview-panel a {
+  color: inherit;
+  text-decoration: none;
+}
+.collection-overview-panel a:hover {
+  text-decoration: underline;
+}
+.collection-overview-panel a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.collection-overview-panel__muted {
+  color: var(--grey-be);
+}
+.collection-overview-panel__gain {
+  color: #7fcf95;
+}
+.collection-overview-panel__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 12px;
+}
+.collection-value-trend {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+.collection-overview-panel .collection-value-trend__change {
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.collection-value-trend__chart {
+  display: block;
+  width: 100%;
+  height: 80px;
+}
+.collection-overview-panel .collection-value-trend__note {
+  color: var(--grey-be);
+  font-size: var(--text-small);
+}
+/* Room for the import and options buttons that sit on this row. */
+.collection-overview-panel > .collection-overview-panel__top {
+  min-height: 40px;
+  padding-right: 100px;
+}
+.collection-overview-panel__top > strong {
+  font-size: var(--text-page);
+  font-weight: 600;
+  line-height: 1.2;
+}
+.collection-overview-panel__top > fieldset {
+  margin-left: auto;
+}
+.collection-overview-panel__bar {
+  display: flex;
+  gap: 2px;
+  height: 26px;
+  margin: 12px 0 10px;
+  border-radius: var(--radius-tile);
+  overflow: hidden;
+}
+.collection-overview-panel__bar--small {
+  height: 12px;
+  margin: 8px 0;
+  border-radius: var(--radius-small);
+}
+/* The outline keeps a Black binder visible on the dark page. */
+.collection-overview-panel :is(.collection-overview-panel__bar > *, li i) {
+  box-shadow: inset 0 0 0 1px rgb(from var(--lift) r g b / 0.16);
+}
+.collection-overview-panel__bar > * {
+  flex: 0 1 0;
+  min-width: 3px;
+}
+.collection-overview-panel__legend-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+}
+.collection-overview-panel__toggle {
+  flex: none;
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  cursor: var(--cursor-pointer, pointer);
+}
+.collection-overview-panel__toggle:is(:hover, [aria-expanded="true"]) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.collection-overview-panel__toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.collection-overview-panel__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+}
+.collection-overview-panel li {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.collection-overview-panel li i {
+  display: inline-block;
+  flex: none;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: var(--radius-small);
+}
+.collection-overview-panel__more {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgb(from var(--warm-ef) r g b / 0.12);
+}
+.collection-overview-panel__groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+  margin-top: 10px;
+}
+.collection-overview-panel__groups li {
+  display: flex;
+  align-items: center;
+  padding: 2px 0;
+}
+.collection-overview-panel__groups li b {
+  margin-left: auto;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.collection-overview-panel__decks {
+  margin-top: 16px;
+}
+.collection-overview-panel__decks ul {
+  margin-top: 8px;
+}
+.collection-overview-panel__decks li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 6px 8px;
+  border-radius: var(--radius-small);
+}
+.collection-overview-panel__decks li:nth-child(odd) {
+  background: rgb(from var(--warm-ef) r g b / 0.05);
+}
+.collection-overview-panel__decks li a {
+  font-weight: 600;
+}
+.collection-overview-panel__decks li > :last-child:not(.collection-overview-panel__muted) {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}

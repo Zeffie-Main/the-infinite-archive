@@ -1,0 +1,289 @@
+.deck-construction-controls.build-search-controls {
+  display: grid;
+}
+
+.build-search-destination {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 6rem);
+  gap: 8px;
+}
+
+.build-search-destination label {
+  display: grid;
+  gap: 4px;
+}
+
+.build-search-destination :is(input, select) {
+  width: 100%;
+}
+
+.build-search-destination > small {
+  grid-column: 1 / -1;
+}
+
+/* The Quantity box wears the Destination select's native chevron instead of the
+   spinner (#1417): measured from the rendered select as a 9.34 x 6.01px,
+   1.89px butt-capped 45-degree stroke in #ececec, inset 4.5px inside the box. */
+.build-search-quantity {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.build-search-quantity-field {
+  position: relative;
+  display: block;
+  min-width: 0;
+}
+
+.build-search-destination input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.build-search-destination input[type="number"]::-webkit-inner-spin-button,
+.build-search-destination input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  appearance: none;
+  margin: 0;
+}
+
+/* Symmetric side padding keeps the number's centre where it was; the chevrons sit over the right edge. */
+.build-bar .build-search-destination .build-search-quantity input[type="number"] {
+  padding-inline: 12px;
+}
+
+.build-search-quantity-step {
+  position: absolute;
+  inset: 4.5px 4.5px 4.5px auto;
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  width: 12px;
+}
+
+.build-search-quantity-step button {
+  display: grid;
+  width: 12px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--grey-ec);
+  cursor: var(--cursor-pointer, pointer);
+  line-height: 0;
+  place-items: center end;
+}
+
+.build-search-quantity-step button:hover {
+  color: var(--accent);
+}
+
+.build-search-quantity-step svg {
+  width: 9.34px;
+  height: 6.01px;
+  overflow: visible;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: butt;
+  stroke-linejoin: miter;
+  stroke-width: 1.89;
+}
+
+.build-search-controls .deck-construction-search-actions {
+  transform: none;
+}
+
+.build-search-controls .deck-construction-results {
+  position: static;
+  grid-area: auto;
+}
+
+/* The under-bar row keeps the recent searches / results left and the open
+   options panel right; a phone stacks them (#1452). */
+.build-search-dropdown {
+  display: contents;
+}
+.build-search-dropdown--build {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 4px);
+  right: 0;
+  left: 0;
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+.build-search-dropdown--build > .build-search-history,
+.build-search-dropdown--build > .deck-construction-results {
+  position: static;
+  grid-area: auto;
+  min-width: 0;
+  max-width: 100%;
+}
+.build-search-dropdown--options {
+  grid-template-columns: minmax(0, 1fr) 22rem;
+  align-items: start;
+  /* The search field can be narrower than this; keep the results readable beside the panel. */
+  min-width: 38rem;
+}
+.build-search-dropdown--options > :is(.build-search-history, .deck-construction-results) {
+  grid-row: 1;
+  grid-column: 1;
+}
+.build-search-dropdown--options > .quick-options-panel {
+  grid-row: 1;
+  grid-column: 2;
+  justify-self: end;
+}
+@media (max-width: 760px) {
+  .build-search-dropdown--options {
+    grid-template-columns: minmax(0, 1fr);
+    min-width: 0;
+  }
+  .build-search-dropdown--options > :is(.build-search-history, .deck-construction-results),
+  .build-search-dropdown--options > .quick-options-panel {
+    grid-row: auto;
+    grid-column: 1;
+  }
+}
+
+.build-search-ranking {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.build-search-ranking label {
+  min-width: 0;
+}
+
+.build-search-ranking :is(input, select) {
+  width: 100%;
+  min-width: 0;
+}
+
+.build-search-ranking > small {
+  grid-column: 1 / -1;
+  flex-basis: 100%;
+}
+
+/* Recent searches float under the empty search bar, so opening or closing them
+   never moves the controls below or widens the page. */
+.build-search-history {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  left: 0;
+  z-index: 20;
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  padding: 4px;
+  border: 1px solid rgb(from var(--grey-e6) r g b / 0.14);
+  border-radius: var(--radius-tile);
+  background: var(--grey-15);
+  box-shadow: 0 8px 24px rgb(from var(--shade) r g b / 0.5);
+}
+
+.build-search-history-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 10px;
+  min-width: 0;
+}
+
+.build-search-history-toggle,
+.build-search-history-clear {
+  min-height: 30px;
+  padding: 2px 4px;
+  border: 0;
+  border-radius: var(--radius-small);
+  color: var(--grey-ec);
+  background: none;
+  cursor: var(--cursor-pointer, pointer);
+  font: inherit;
+  font-size: var(--text-label);
+}
+
+.build-search-history-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.build-search-history-clear {
+  margin-left: auto;
+  color: var(--accent);
+}
+
+.build-search-history-toggle:focus-visible,
+.build-search-history-clear:focus-visible,
+.build-search-history-list button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.build-search-history-toggle > span {
+  font-size: 0.7rem;
+  transition: transform 120ms ease;
+}
+
+.build-search-history-toggle[aria-expanded="true"] > span {
+  transform: rotate(180deg);
+}
+
+.build-search-history-list[hidden] {
+  display: none;
+}
+
+.build-search-history-list ul {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.build-search-history-list li,
+.build-search-history-list button {
+  min-width: 0;
+}
+
+.build-search-history-list button {
+  display: grid;
+  gap: 1px;
+  width: 100%;
+  padding: 5px 8px;
+  border: 0;
+  border-radius: var(--radius-small);
+  color: var(--grey-ec);
+  background: none;
+  cursor: var(--cursor-pointer, pointer);
+  font: inherit;
+  text-align: left;
+}
+
+.build-search-history-list button:hover {
+  background: rgb(from var(--lift) r g b / 0.06);
+}
+
+.build-search-history-query {
+  overflow-wrap: anywhere;
+  font-size: var(--text-label);
+  font-weight: 600;
+}
+
+.build-search-history-list button > small {
+  color: var(--grey-a9);
+  font-size: var(--text-tiny);
+  overflow-wrap: anywhere;
+}
+
+.build-search-history-list > p {
+  margin: 0;
+  padding: 2px 8px 4px;
+  color: var(--grey-a9);
+  font-size: var(--text-label);
+}

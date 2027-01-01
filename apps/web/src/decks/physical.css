@@ -1,0 +1,93 @@
+/* Build/Update matching options: the deck screen's pinned Collection box (.deck-top-panels), here as a
+   summary that opens its switches in place. Build mode's column margin is already on the parent. */
+.deck-top-panels.registration-options {
+  margin: 0.5rem 0 0;
+}
+.registration-options .deck-collection-panel {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+.registration-groups {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+  min-width: 0;
+}
+.registration-groups > div {
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+.registration-groups:has(.registration-summary) > div {
+  flex-basis: 100%;
+}
+.registration-summary {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.1rem 0.9rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.registration-summary li > span:first-child {
+  color: var(--accent);
+}
+.registration-summary .registration-summary-off,
+.registration-summary .registration-summary-off > span:first-child {
+  color: var(--grey-a9);
+}
+.registration-edit {
+  flex: none;
+  width: 40px;
+  padding: 0;
+}
+.registration-edit svg {
+  width: 20px;
+  height: 20px;
+}
+.registration-edit[aria-expanded="true"] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+/* A group heading reached with the keyboard stops below the pinned box. */
+.build-review-screen .build-review-group summary {
+  scroll-margin-top: calc(var(--topbar-height) + var(--deck-panel-height) + 8px);
+}
+/* Bands tie each switch to its label across the wide sheet. */
+.registration-options .deck-collection-row {
+  padding-inline: 0.6rem;
+  border-radius: var(--radius-small);
+  background: rgb(from var(--lift) r g b / 0.05);
+}
+.registration-options .deck-collection-row:nth-child(odd) {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+.registration-languages {
+  margin-top: 0.25rem;
+}
+.registration-languages > summary {
+  cursor: var(--cursor-pointer, pointer);
+  padding-block: 0.25rem;
+  display: list-item;
+  color: var(--accent-text);
+}
+.registration-language-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+  gap: 0 0.6rem;
+}
+.registration-language-grid label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 28px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.registration-language-grid input {
+  flex: 0 0 auto;
+  accent-color: var(--accent);
+}

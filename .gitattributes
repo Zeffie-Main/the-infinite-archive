@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.mjs text eol=lf
+*.txt text eol=lf
+*.sh text eol=lf
+*.cmd text eol=crlf
+# Hash-pinned Scryfall bundle (#277): keep exact bytes, no CRLF on Windows checkout.
+apps/web/public/assets/mana/symbols/*.svg -text

@@ -1,0 +1,664 @@
+.decks-screen--detail .decks-actions .deck-header-actions .deck-build-toggle {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.decks-screen--detail .decks-actions .deck-build-toggle[aria-pressed="true"],
+.decks-screen--detail .decks-actions .deck-build-toggle[aria-pressed="true"]:hover {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--grey-0f);
+}
+
+.decks-screen--detail .decks-actions .deck-build-toggle[aria-pressed="true"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.deck-browse-search {
+  flex: 1 1 12rem;
+  min-width: 0;
+}
+
+.deck-browse-search input {
+  width: 100%;
+}
+
+.deck-content:not(.deck-content--columns) .deck-entry-right > .deck-entry-quantity {
+  display: block;
+}
+
+.build-workspace {
+  display: grid;
+  grid-template: "selection" "canvas" "proposals" / minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+}
+
+.build-slot--cards {
+  grid-area: canvas;
+  min-width: 0;
+}
+
+.build-slot--canvas {
+  grid-area: canvas;
+  min-width: 0;
+  /* The hover sweep moves cards by transform past the stacks' own height: cut them at this box's bottom so the page never grows
+     (#1217). clip makes no scroll container, so the sticky tab row is unaffected; the sides stay open for fixed menus. */
+  overflow-y: clip;
+}
+.build-proposals {
+  grid-area: proposals;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.build-proposal-notice {
+  margin: 4px 0 8px;
+  color: var(--grey-c9);
+  font-size: var(--text-label);
+}
+
+.build-proposals ul {
+  display: grid;
+  /* Swap tiles share the panel's width; a phone gets one column, a desktop several. */
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  gap: 8px;
+  padding-inline-start: 0;
+  list-style: none;
+}
+
+.build-proposals li {
+  padding: 8px;
+  border: 1px solid var(--grey-70);
+  border-radius: var(--radius-tile);
+}
+
+.build-proposal-swap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+}
+
+.build-proposal-arrow {
+  color: var(--grey-c9);
+}
+
+.build-proposal-art {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+
+.build-proposal-art-label {
+  color: var(--grey-c9);
+  font-size: var(--text-tiny);
+}
+
+.build-proposal-art-frame {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 5 / 7;
+  overflow: hidden;
+  border: 1px solid var(--grey-34);
+  border-radius: var(--card-corner);
+  background: var(--grey-20);
+}
+
+.build-proposal-art-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.build-proposal-open {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: var(--cursor-zoom-in, zoom-in);
+}
+
+.build-proposal-open:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.build-proposal-art-fallback {
+  padding: 4px;
+  color: var(--grey-c9);
+  font-size: 0.75rem;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+
+.build-proposal-art figcaption {
+  font-size: var(--text-label);
+  overflow-wrap: break-word;
+}
+
+.build-proposal-supplement {
+  color: var(--grey-a9);
+}
+
+.build-proposal-supplement small {
+  font-size: var(--text-small);
+}
+
+.build-proposal-reason {
+  padding-inline-start: 1em;
+}
+
+.build-proposal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.build-proposal-skipped {
+  margin-block: 8px;
+}
+.build-proposals del {
+  opacity: 0.75;
+}
+
+.build-proposals li p {
+  margin: 4px 0 0;
+}
+.build-panel-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 8px;
+  width: 100%;
+  padding: 7px 8px;
+  border: 1px solid var(--grey-34);
+  border-radius: var(--radius-control);
+  background: var(--grey-25);
+  color: var(--grey-ec);
+  font: inherit;
+  font-size: var(--text-label);
+  text-align: start;
+  cursor: var(--cursor-pointer, pointer);
+}
+
+.build-panel-toggle:hover,
+.build-panel-toggle[aria-expanded="true"] {
+  border-color: var(--accent-bright);
+}
+
+.build-panel-toggle:focus-visible {
+  outline: 2px solid var(--accent-bright);
+  outline-offset: 1px;
+}
+
+.build-panel-title {
+  font-weight: 600;
+}
+
+.build-panel-headline {
+  color: var(--grey-c9);
+}
+
+.build-panel-body {
+  padding: 6px 4px 2px;
+}
+
+.build-stats-status {
+  display: grid;
+  min-block-size: 2.5em;
+  font-size: var(--text-label);
+  align-content: start;
+}
+
+.build-stats-status p {
+  margin: 4px 0 0;
+}
+
+.build-checks,
+.build-mana {
+  font-size: var(--text-label);
+  overflow-wrap: anywhere;
+}
+
+.deck-stats .build-mana ul {
+  list-style: disc;
+  padding-inline-start: 1em;
+}
+
+.build-bracket-badge {
+  margin-block: 0.5em 0;
+}
+
+.build-bracket-range {
+  margin-block: 0.5em;
+}
+
+.build-bracket-range-track {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 2px;
+  text-align: center;
+  font-size: var(--text-tiny);
+}
+
+.build-bracket-range-track > span:not(.build-bracket-pin) {
+  padding: 3px 0;
+  border-radius: var(--radius-small);
+  background: var(--grey-2c);
+}
+
+.build-bracket-pin {
+  position: absolute;
+  inset-block-start: 100%;
+  inline-size: 0.6em;
+  block-size: 0.6em;
+  margin-block-start: -0.3em;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: var(--accent-bright);
+  box-shadow: 0 0 0 2px var(--grey-20);
+}
+
+.build-bracket-range-caption {
+  margin-block: 0.5em 0;
+  color: var(--grey-c9);
+}
+
+.build-checks dl {
+  margin-block: 0.5em;
+}
+
+.build-checks dd {
+  margin-inline-start: 1em;
+}
+
+.build-bar {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: end;
+  min-width: 0;
+}
+
+.build-bar .build-search-controls {
+  display: contents;
+}
+.build-bar .deck-construction-search-field {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+/* The input fills its field so the actions anchored to the field's right end stay inside it, never over its centre. */
+.build-bar .deck-construction-search-field input {
+  width: 100%;
+  min-height: 44px; /* same as the plain bar */
+  /* Room for the clear X, Collection toggle and options glyph at the field's right end (#1417). */
+  padding-right: 11.25rem;
+}
+.build-bar .deck-construction-search-actions {
+  position: absolute;
+  right: 31px;
+  transform: translateY(-50%);
+}
+.build-bar .deck-construction-results {
+  position: absolute;
+  grid-area: auto;
+}
+/* The results are a grid item beside the options panel, never the full-field overlay (#1452). */
+.build-bar .build-search-dropdown--build > .build-search-history,
+.build-bar .build-search-dropdown--build > .deck-construction-results {
+  position: static;
+  grid-area: auto;
+  min-width: 0;
+  max-width: 100%;
+}
+.build-bar .build-search-destination {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 4.5rem;
+  align-items: end;
+  gap: 8px;
+}
+.build-bar .build-search-destination > small {
+  grid-column: 1 / -1;
+}
+.build-bar .build-search-destination input[type="number"],
+.build-bar .build-search-ranking input[type="text"] {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 34px;
+  padding: 5px 6px;
+  border: 1px solid rgb(from var(--grey-e6) r g b / 0.2);
+  border-radius: var(--radius-control);
+  background: var(--grey-15);
+  color: var(--grey-ec);
+  font: inherit;
+  text-align: center;
+}
+.build-bar .build-search-destination input[type="number"]:focus-visible,
+.build-bar .build-search-ranking input[type="text"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.build-bar label {
+  display: grid;
+  gap: 4px;
+}
+.build-bar select {
+  max-width: 100%;
+}
+/* Same label and control height as View and Sort by. */
+.build-bar .card-size-slider {
+  color: inherit;
+  font-size: inherit;
+}
+.build-bar .card-size-slider input {
+  height: 40px;
+}
+
+.build-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-block-end: 12px;
+}
+
+.build-toolbar label {
+  display: grid;
+  gap: 4px;
+}
+
+.build-toolbar select,
+.build-bar select,
+.build-select-bar select,
+.build-table-fit select {
+  max-width: 100%;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid rgb(from var(--grey-e6) r g b / 0.18);
+  border-radius: var(--radius-control);
+  background: var(--grey-0f);
+  color: var(--grey-ec);
+  font: inherit;
+}
+.build-toolbar select:focus-visible,
+.build-bar select:focus-visible,
+.build-select-bar select:focus-visible,
+.build-table-fit select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.build-name-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+  cursor: var(--cursor-pointer, pointer);
+}
+.build-name-link:hover,
+.build-name-link:focus-visible {
+  text-decoration: underline;
+}
+.build-name-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.build-board {
+  min-width: 0;
+  margin-block-end: 12px;
+}
+.build-groups {
+  /* Rows share a left edge; auto margins center the flow as one unit. */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  margin-inline: auto;
+  max-inline-size: 100%;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+/* One block per type: the title row on top, then its columns, all starting at the same height. */
+.build-type {
+  min-width: 0;
+  max-inline-size: 100%;
+}
+.build-type-columns {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 220px));
+  gap: 10px;
+  max-inline-size: 100%;
+}
+
+@media (width >= 480px) {
+  .deck-board--flow > .build-groups {
+    inline-size: var(--build-flow-width, 100%);
+  }
+  .deck-board--flow .build-type {
+    flex: 0 0 calc(var(--columns, 1) * (var(--build-column-width, var(--card-size)) + 10px) - 10px);
+  }
+  .deck-board--flow .build-type-columns {
+    grid-template-columns: repeat(var(--columns), minmax(0, var(--build-column-width, var(--card-size))));
+  }
+}
+
+.build-group {
+  min-width: 0;
+}
+/* Columns of one type sit close; only the last column keeps the full grid gap, so the next type reads as new. */
+.build-group:not(.build-group--end) {
+  margin-inline-end: -6px;
+}
+.deck-board .build-type > :is(h3, h4),
+.build-type--commander > h3 {
+  margin-block: 0 6px;
+  overflow-wrap: anywhere;
+  font-size: var(--text-body);
+  font-weight: 700;
+}
+.build-board.deck-board > h3 {
+  font-size: var(--text-large);
+  font-weight: 700;
+}
+/* Crown like Archidekt; the empty alt text keeps it out of the heading's accessible name. */
+.build-type--commander > h3::before {
+  content: "\265B" / "";
+  margin-inline-end: 0.3em;
+}
+.build-type :is(h3, h4) span {
+  color: var(--grey-99);
+  font-weight: 500;
+}
+
+.build-card-actions {
+  border: 1px solid var(--grey-70);
+  border-radius: var(--radius-control);
+  background: var(--grey-25);
+  color: var(--grey-ec);
+  font: inherit;
+  padding: 2px 5px;
+}
+
+.deck-list-workspace[hidden] {
+  display: none;
+}
+
+.deck-content--stacks .deck-list-workspace {
+  display: block;
+}
+
+.deck-content--stacks .deck-list-workspace[hidden],
+.deck-content--stacks .deck-list-preview-anchor {
+  display: none;
+}
+
+.build-bar .build-search-ranking {
+  display: grid;
+  gap: 8px;
+}
+.build-bar .build-search-ranking label {
+  max-width: 100%;
+}
+
+.build-bar-view {
+  margin: 0;
+}
+
+.build-select-bar {
+  grid-area: selection;
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 8px 12px;
+  margin-block-end: 12px;
+  padding: 8px;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-tile);
+  background: var(--grey-20);
+}
+
+.build-select-bar label {
+  display: grid;
+  gap: 4px;
+}
+
+.build-select-box {
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: var(--accent);
+}
+
+.card-stack-item > .build-select-box,
+.deck-board .deck-entry-row > .build-select-box {
+  position: absolute;
+  inset: 4px auto auto 4px;
+  z-index: 2;
+}
+
+.build-board :has(> .build-select-box:checked),
+.build-board [data-selected] {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.build-table-fit,
+.build-table-fit-editor {
+  margin-block: 0.75em;
+}
+
+.build-table-fit-editor label,
+.build-table-fit-editor fieldset {
+  display: block;
+  margin-block: 0.4em;
+}
+
+.build-table-fit-editor fieldset {
+  min-inline-size: 0;
+}
+
+.build-table-fit ul {
+  list-style: disc;
+  padding-inline-start: 1em;
+}
+
+.build-focus-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-block-end: 8px;
+}
+
+.build-board [data-dimmed] {
+  opacity: 0.35;
+}
+
+.build-key-list {
+  margin: 0;
+}
+
+.build-key-list > div {
+  display: grid;
+  grid-template-columns: minmax(7rem, 11rem) 1fr;
+  gap: 4px 12px;
+  padding-block: 4px;
+}
+
+.build-key-list dt,
+.build-key-list dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  .build-key-list > div {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* The row reads in groups: search | view, group, sort | select, fill | Collection, help last. */
+.build-bar-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: end;
+  min-width: 0;
+}
+.build-bar-search {
+  flex: 1 1 320px;
+  /* The back arrow lines up with the search input, not a wrapped actions row below it (#1459). */
+  align-items: flex-start;
+}
+.build-bar-group .build-bar-view {
+  display: contents;
+}
+.build-bar .deck-collection-toggle {
+  margin-inline-start: auto;
+}
+/* Collection and the bare "?" stay together at the end of the row when the bar wraps. */
+.build-bar-tail {
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+  margin-inline-start: auto;
+}
+/* The sliders toggle sits inside the field's right end, vertically centred, past
+   the Collection toggle (#1417, #1452). No transform: it would trap the dropdown's
+   z-index below the sticky tab bar. Its shared look lives in shared/quick-options.css. */
+.build-search-options-toggle {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 6px;
+  z-index: 1;
+  margin-block: auto;
+}
+
+/* On a phone the overlaid actions cover the narrow input's click target, so clicking Add cards
+   hits "Collection only" instead of the search (#1459). Drop them to a second row at that width;
+   the input keeps the field's full width so the results still line up with it. */
+@media (max-width: 480px) {
+  .build-bar .deck-construction-search-actions {
+    position: static;
+    justify-content: flex-end;
+    margin-top: 4px;
+    padding-right: 26px;
+    transform: none;
+  }
+  .quick-options-toggle.build-search-options-toggle {
+    inset-block: auto 6px;
+    margin-block: 0;
+  }
+}

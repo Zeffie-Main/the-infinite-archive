@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "format": "commander-paper-multiplayer",
+  "deployment": "local-private",
+  "currency": "USD",
+  "collectionMode": "owned-only",
+  "preserveAssembledDecks": true,
+  "budget": {
+    "amount": null,
+    "scope": "incremental-purchases"
+  },
+  "targetBracket": null,
+  "powerIntent": null,
+  "strategy": null,
+  "subthemes": [],
+  "complexity": null,
+  "proxies": "disallow",
+  "infiniteCombos": null,
+  "tutors": null,
+  "landSearchTutors": null,
+  "reservedList": null,
+  "protectedOracleIds": [],
+  "excludedOracleIds": [],
+  "printing": {
+    "game": "paper",
+    "preferredLanguage": "en",
+    "allowedLanguages": null,
+    "allowedFinishes": null,
+    "condition": null
+  },
+  "socialPreferences": {
+    "extraTurns": null,
+    "massLandDenial": null,
+    "stax": null,
+    "fastMana": null
+  },
+  "telemetry": false,
+  "cloudAi": false
+}

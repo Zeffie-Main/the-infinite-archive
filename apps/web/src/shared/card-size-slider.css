@@ -1,0 +1,27 @@
+.card-size-slider {
+  display: inline-flex;
+  flex: 0 0 auto;
+  gap: 6px;
+  align-items: center;
+  color: var(--grey-a9);
+  font-size: var(--text-tiny);
+  white-space: nowrap;
+}
+.card-size-slider input {
+  width: 60px;
+  height: 24px;
+  margin: 0;
+  accent-color: var(--accent);
+  cursor: var(--cursor-pointer, pointer);
+}
+.card-size-slider input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-control);
+}
+/* Phone layouts keep their own fixed columns. */
+@media (width < 768px) {
+  .card-size-slider {
+    display: none;
+  }
+}

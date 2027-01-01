@@ -1,0 +1,98 @@
+/* Read-only managed storage rows inside the Disk space panel. */
+.managed-storage {
+  min-width: 0;
+}
+
+.managed-storage__scope,
+.managed-storage__hint {
+  margin: 0 0 8px;
+  overflow-wrap: anywhere;
+  color: var(--grey-99);
+  font-size: var(--text-small);
+  line-height: 1.45;
+}
+
+.managed-storage__state {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.managed-storage__state > p {
+  margin: 0;
+  font-size: var(--text-label);
+  line-height: 1.45;
+}
+
+.managed-storage__app-use {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.managed-storage__categories {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+}
+
+.managed-storage__category {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1px 8px;
+  padding: 5px 7px;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.1);
+  border-radius: var(--radius-tile);
+  background: var(--grey-20);
+}
+
+.managed-storage__category-label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--warm-ef);
+  font-size: var(--text-small);
+  line-height: 1.35;
+}
+
+.managed-storage__category-size {
+  margin: 0;
+  color: var(--accent-text);
+  font-size: var(--text-small);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.35;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.managed-storage__category-detail {
+  min-width: 0;
+  grid-column: 1 / -1;
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: var(--grey-99);
+  font-size: var(--text-small);
+  line-height: 1.35;
+}
+
+.managed-storage__state small {
+  display: block;
+  color: var(--grey-be);
+  font-size: var(--text-small);
+  line-height: 1.45;
+}
+
+@media (max-width: 500px) {
+  .managed-storage__category {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .managed-storage__category-size {
+    text-align: left;
+  }
+}

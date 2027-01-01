@@ -1,0 +1,136 @@
+/* The pinned bar holds the name and totals, so it starts where a deck page's title would. */
+.decks-screen--detail.wishlist-page {
+  margin-top: 0;
+}
+/* The bar's opaque inset reaches 16px up over what is above it. */
+.wishlist-notices:not(:empty) {
+  padding-bottom: 16px;
+}
+/* The deck page keeps this space for its Stats button, which a wishlist does not have. */
+.wishlist-page .deck-bar-summary {
+  padding-right: 0;
+}
+.wishlist-page .deck-bar-summary-details {
+  flex-shrink: 0;
+}
+@media (max-width: 760px) {
+  .decks-screen--detail.wishlist-page {
+    margin-top: 12px;
+  }
+  /* Name and actions on the first line, totals below them. */
+  .wishlist-page .deck-bar-summary {
+    flex-wrap: wrap;
+    gap: 0 0.9rem;
+    height: auto;
+  }
+  .wishlist-page .deck-bar-summary-name {
+    flex: 1 1 0;
+  }
+  .wishlist-page .deck-bar-summary-details {
+    flex: 1 0 100%;
+    order: 1;
+    padding-bottom: 6px;
+  }
+  .wishlist-page .deck-bar-summary .decks-actions {
+    width: auto;
+    margin-left: auto;
+  }
+  .wishlist-page .deck-bar-summary-details .deck-validation-separator {
+    display: inline;
+  }
+}
+/* Full cards are small here, so the wanted count sits on the footer line instead of the card name. */
+.wishlist-page .deck-content--columns .card-stack-quantity {
+  inset: auto auto 5px 5px;
+}
+/* The deck page sizes its search field through its Collection button, which a wishlist does not have. */
+.wishlist-page .deck-construction-search-field {
+  flex: 1 1 0;
+}
+.wishlist-page .deck-construction-search-field input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+}
+.wishlist-page .deck-content--list .deck-entry-thumbnail {
+  grid-row: 1 / span 2;
+}
+.wishlist-details {
+  display: flex;
+  grid-column: 2 / -1;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+  min-width: 0;
+  color: var(--grey-a9);
+  font-size: var(--text-label);
+}
+.deck-content--columns .wishlist-details {
+  display: none;
+}
+.wishlist-text-button {
+  min-height: 28px;
+  padding: 2px 0;
+  border: 0;
+  color: var(--grey-d2);
+  background: transparent;
+  font: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgb(from var(--grey-e6) r g b / 0.35);
+  text-underline-offset: 3px;
+  cursor: var(--cursor-pointer, pointer);
+}
+.wishlist-text-button:hover {
+  color: var(--grey-f3);
+  text-decoration-color: currentColor;
+}
+.wishlist-text-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.wishlist-note {
+  flex: 1 1 180px;
+  min-width: 0;
+  min-height: 30px;
+  max-height: 8.5em;
+  padding: 6px 8px 5px;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.2);
+  border-radius: var(--radius-control);
+  color: var(--grey-ec);
+  background: var(--grey-15);
+  font: inherit;
+  font-weight: 500;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  resize: none;
+  field-sizing: content;
+}
+.wishlist-note::placeholder {
+  color: var(--grey-99);
+}
+.wishlist-note:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.wishlist-note[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+.wishlist-note--sheet {
+  width: 100%;
+  min-height: 96px;
+  font-size: var(--text-body);
+}
+.wishlist-note-failed {
+  color: var(--danger);
+  font-weight: 600;
+}
+.wishlist-empty {
+  margin: 18px 0;
+  color: var(--grey-a9);
+}
+/* "Any printing" lines up with the filter box beside it. */
+.deck-printing-sheet-tools > .deck-printing-choose {
+  align-self: end;
+  min-height: 40px;
+  font-size: var(--text-label);
+}

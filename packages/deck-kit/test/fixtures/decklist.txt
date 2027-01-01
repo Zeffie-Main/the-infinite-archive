@@ -1,0 +1,23 @@
+# tiny test deck
+// commander section
+Commander:
+1 Atraxa, Grand Unifier (ONE) 194 *F*
+
+Deck
+2 Sol Ring (C21) 270 *F*
+1x Arcane Signet
+1 Command Tower
+1 Fabled Passage
+1 Evolving Wilds
+1 Glacial Fortress
+1 Tranquil Cove
+1 Nature's Lore
+1 Cultivate
+1 Swords to Plowshares
+1 Wrath of God
+1 Counterspell
+1 Rhystic Study
+1 Thassa's Oracle
+1 Demonic Consultation
+10 Plains
+Ghostly Prison

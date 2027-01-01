@@ -1,0 +1,398 @@
+/* Light theme (#2131): light tokens on body, dark values kept on the root and on pictures. */
+:root {
+  --dark-grey-0f: var(--grey-0f);
+  --dark-grey-15: var(--grey-15);
+  --dark-grey-1a: var(--grey-1a);
+  --dark-grey-20: var(--grey-20);
+  --dark-grey-25: var(--grey-25);
+  --dark-grey-2c: var(--grey-2c);
+  --dark-grey-34: var(--grey-34);
+  --dark-grey-3a: var(--grey-3a);
+  --dark-grey-4e: var(--grey-4e);
+  --dark-grey-58: var(--grey-58);
+  --dark-grey-70: var(--grey-70);
+  --dark-grey-7d: var(--grey-7d);
+  --dark-grey-8e: var(--grey-8e);
+  --dark-grey-99: var(--grey-99);
+  --dark-grey-a9: var(--grey-a9);
+  --dark-grey-b3: var(--grey-b3);
+  --dark-grey-be: var(--grey-be);
+  --dark-grey-c9: var(--grey-c9);
+  --dark-grey-d2: var(--grey-d2);
+  --dark-grey-dd: var(--grey-dd);
+  --dark-grey-e6: var(--grey-e6);
+  --dark-grey-ec: var(--grey-ec);
+  --dark-grey-f3: var(--grey-f3);
+  --dark-warm-a9: var(--warm-a9);
+  --dark-warm-b9: var(--warm-b9);
+  --dark-warm-c9: var(--warm-c9);
+  --dark-warm-d9: var(--warm-d9);
+  --dark-warm-e6: var(--warm-e6);
+  --dark-warm-ef: var(--warm-ef);
+  --dark-lift: var(--lift);
+  --dark-shade: var(--shade);
+  --dark-text-strong: var(--text-strong);
+  --dark-danger-text: var(--danger-text);
+  --dark-danger: var(--danger);
+  --dark-danger-panel: var(--danger-panel);
+  --dark-warning-text: var(--warning-text);
+  --dark-bracket-1: var(--bracket-1);
+  --dark-bracket-2: var(--bracket-2);
+  --dark-bracket-3: var(--bracket-3);
+  --dark-bracket-4: var(--bracket-4);
+  --dark-bracket-5: var(--bracket-5);
+  --dark-accent: var(--accent);
+  --dark-accent-bright: var(--accent-bright);
+  --dark-accent-text: var(--accent-text);
+  --dark-accent-text-soft: var(--accent-text-soft);
+  --dark-accent-muted: var(--accent-muted);
+  --dark-accent-deep: var(--accent-deep);
+  --dark-accent-ink: var(--accent-ink);
+  --dark-window-control-glyph: var(--window-control-glyph);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  color: #17181b;
+  background: #f5f6f7;
+}
+
+:root[data-theme="light"] body {
+  --grey-0f: #eeeff1;
+  --grey-15: #f5f6f7;
+  --grey-1a: #fdfdfe;
+  --grey-20: #eff0f2;
+  --grey-25: #e6e7ea;
+  --grey-2c: #dadce0;
+  --grey-34: #cccfd4;
+  --grey-3a: #c1c4ca;
+  --grey-4e: #a3a7ae;
+  --grey-58: #92969e;
+  --grey-70: #757981;
+  --grey-7d: #676b73;
+  --grey-8e: #595d64;
+  --grey-99: #51555b;
+  --grey-a9: #474a50;
+  --grey-b3: #3f4247;
+  --grey-be: #373a3f;
+  --grey-c9: #303237;
+  --grey-d2: #2a2c30;
+  --grey-dd: #232528;
+  --grey-e6: #1c1d20;
+  --grey-ec: #17181b;
+  --grey-f3: #111214;
+  --warm-a9: var(--grey-a9);
+  --warm-b9: var(--grey-b3);
+  --warm-c9: var(--grey-c9);
+  --warm-d9: var(--grey-d2);
+  --warm-e6: var(--grey-e6);
+  --warm-ef: var(--grey-ec);
+  --lift: #1c1d20;
+  --shade: #2a2c30;
+  --text-strong: #111214;
+  --danger-text: #9e2b20;
+  --danger: #b3261e;
+  --danger-panel: #9e2b20;
+  --warning-text: #8a4b08;
+  --bracket-1: #1f7a3f;
+  --bracket-2: #1f5f9e;
+  --bracket-3: #6b3fae;
+  --bracket-4: #9a5712;
+  --bracket-5: #b02a2a;
+  --window-control-glyph: #222222;
+  --accent: oklch(from var(--dark-accent) 0.5 c h);
+  --accent-bright: oklch(from var(--dark-accent) 0.56 c h);
+  --accent-text: oklch(from var(--dark-accent-text) 0.38 c h);
+  --accent-text-soft: oklch(from var(--dark-accent-text-soft) 0.45 c h);
+  --accent-muted: oklch(from var(--dark-accent-muted) 0.62 c h);
+  --accent-deep: oklch(from var(--dark-accent-deep) 0.88 min(c, 0.07) h);
+  --accent-ink: oklch(from var(--dark-accent-ink) 0.98 min(c, 0.01) h);
+  color: var(--warm-ef);
+}
+
+:root[data-theme="light"]:not([data-accent]):not([data-guild]) body {
+  --accent: #8f6717;
+  --accent-bright: #a5781d;
+  --accent-text: #694a0d;
+  --accent-text-soft: #75602f;
+  --accent-muted: #b8893c;
+  --accent-deep: #ead7a8;
+  --accent-ink: #fffdf8;
+}
+
+:root[data-theme="light"][data-guild] body {
+  --grey-0f: oklch(from #eeeff1 l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-15: oklch(from #f5f6f7 l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-1a: oklch(from #fdfdfe l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-20: oklch(from #eff0f2 l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-25: oklch(from #e6e7ea l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-2c: oklch(from #dadce0 l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-34: oklch(from #cccfd4 l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-3a: oklch(from #c1c4ca l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-4e: oklch(from #a3a7ae l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-58: oklch(from #92969e l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-70: oklch(from #757981 l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-7d: oklch(from #676b73 l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-8e: oklch(from #595d64 l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-99: oklch(from #51555b l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-a9: oklch(from #474a50 l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-b3: oklch(from #3f4247 l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-be: oklch(from #373a3f l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-c9: oklch(from #303237 l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-d2: oklch(from #2a2c30 l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-dd: oklch(from #232528 l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-e6: oklch(from #1c1d20 l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-ec: oklch(from #17181b l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+  --grey-f3: oklch(from #111214 l calc(var(--guild-tint) * 0.6) var(--guild-hue));
+}
+
+/* Dark islands: tiles, pictures and controls over pictures keep the dark tokens. */
+:root[data-theme="light"]
+:is(
+  .deck-tile,
+  .precon-tile,
+  .collection-overview-entry--cover,
+  .binder-image-preview-tile,
+  .deck-image-preview-copy,
+  .binder-image-card-check,
+  .card-flip-button,
+  .low-res-mark,
+  .card-view-step,
+  .card-stack-quantity,
+  .card-stack-placeholder,
+  .card-stack-quantity-controls,
+  .deck-content--columns .deck-entry-right > .deck-entry-quantity,
+  .deck-content--columns .deck-entry-edit-controls,
+  .deck-content--columns .deck-entry-live-quantity,
+  .deck-box-menu:not(.deck-box-menu--on-surface),
+  .collection-overview-box:has(.collection-overview-cover) .binder-box-menu__trigger,
+  .home-deck-art,
+  .browse-page .browse-tile:not(.browse-tile--list) .card-directory-versions
+),
+:root[data-theme="light"][data-guild] .topbar {
+  color-scheme: dark;
+  --grey-0f: var(--dark-grey-0f);
+  --grey-15: var(--dark-grey-15);
+  --grey-1a: var(--dark-grey-1a);
+  --grey-20: var(--dark-grey-20);
+  --grey-25: var(--dark-grey-25);
+  --grey-2c: var(--dark-grey-2c);
+  --grey-34: var(--dark-grey-34);
+  --grey-3a: var(--dark-grey-3a);
+  --grey-4e: var(--dark-grey-4e);
+  --grey-58: var(--dark-grey-58);
+  --grey-70: var(--dark-grey-70);
+  --grey-7d: var(--dark-grey-7d);
+  --grey-8e: var(--dark-grey-8e);
+  --grey-99: var(--dark-grey-99);
+  --grey-a9: var(--dark-grey-a9);
+  --grey-b3: var(--dark-grey-b3);
+  --grey-be: var(--dark-grey-be);
+  --grey-c9: var(--dark-grey-c9);
+  --grey-d2: var(--dark-grey-d2);
+  --grey-dd: var(--dark-grey-dd);
+  --grey-e6: var(--dark-grey-e6);
+  --grey-ec: var(--dark-grey-ec);
+  --grey-f3: var(--dark-grey-f3);
+  --warm-a9: var(--dark-warm-a9);
+  --warm-b9: var(--dark-warm-b9);
+  --warm-c9: var(--dark-warm-c9);
+  --warm-d9: var(--dark-warm-d9);
+  --warm-e6: var(--dark-warm-e6);
+  --warm-ef: var(--dark-warm-ef);
+  --lift: var(--dark-lift);
+  --shade: var(--dark-shade);
+  --text-strong: var(--dark-text-strong);
+  --danger-text: var(--dark-danger-text);
+  --danger: var(--dark-danger);
+  --danger-panel: var(--dark-danger-panel);
+  --warning-text: var(--dark-warning-text);
+  --bracket-1: var(--dark-bracket-1);
+  --bracket-2: var(--dark-bracket-2);
+  --bracket-3: var(--dark-bracket-3);
+  --bracket-4: var(--dark-bracket-4);
+  --bracket-5: var(--dark-bracket-5);
+  --accent: var(--dark-accent);
+  --accent-bright: var(--dark-accent-bright);
+  --accent-text: var(--dark-accent-text);
+  --accent-text-soft: var(--dark-accent-text-soft);
+  --accent-muted: var(--dark-accent-muted);
+  --accent-deep: var(--dark-accent-deep);
+  --accent-ink: var(--dark-accent-ink);
+  --window-control-glyph: var(--dark-window-control-glyph);
+}
+
+:root[data-theme="light"]
+  :is(
+    .collection-overview-entry--cover,
+    .binder-image-preview-tile,
+    .deck-image-preview-copy,
+    .deck-content--columns .deck-entry-edit-controls
+  ) {
+  color: var(--warm-ef);
+}
+
+:root[data-theme="light"][data-guild] .topbar {
+  color: var(--warm-ef);
+}
+
+/* Text on the accent is light in both themes. */
+:root[data-theme="light"]
+:is(
+  .primary-button,
+  .secondary-button[aria-pressed="true"],
+  .deck-organization-reset:not(:disabled),
+  .card-view-actions .add-to-deck-trigger:first-child,
+  .card-view-chip--deck,
+  .deck-printing-sheet .deck-printing-close:active,
+  .deck-tokens-toggle[aria-expanded="true"],
+  .deck-tokens-toggle[aria-expanded="true"]:hover,
+  .decks-screen--detail .decks-actions .deck-header-actions .deck-build-toggle[aria-pressed="true"],
+  .build-review-badge
+) {
+  color: var(--accent-ink);
+}
+
+/* Accent-bright stays a border and focus colour in light; filled toggles use the accent. */
+:root[data-theme="light"] :is(.deck-construction-collection-toggle--active, .deck-commander-collection-toggle.is-on) {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink) !important;
+}
+
+/* Native controls follow the light theme on normal panels. */
+:root[data-theme="light"]
+:is(
+  .collection-lot-correction .search-filter-row__control > select,
+  .collection-lot-correction-quantity input,
+  .collection-lot-correction input[type="checkbox"],
+  .collection-lot-transfer-quantity input,
+  .collection-bulk-edit .search-filter-row__control > input,
+  .collection-bulk-edit .search-filter-row__control > select,
+  .collection-bulk-edit input[type="checkbox"],
+  .fill-panel__field input[type="number"]
+) {
+  color-scheme: light;
+}
+
+/* Fixed colours that were written for a dark panel, read on a light one. */
+:root[data-theme="light"]
+:is(
+  .collection-overview-warning,
+  .collection-import-result,
+  .maintenance-gear-status,
+  .maintenance-gear-status--offline,
+  .deck-preview-message,
+  .conflict
+) {
+  color: var(--warning-text);
+}
+
+:root[data-theme="light"] .maintenance-gear-status--error {
+  color: var(--danger-text);
+}
+
+:root[data-theme="light"]
+  :is(
+    .collection-overview-warning button,
+    .collection-import-result__warnings summary,
+    .collection-import-result__dismiss,
+    .settings-row__copy .safety-warning,
+    .offline-banner strong
+  ) {
+  color: var(--warning-text);
+}
+
+:root[data-theme="light"]
+  :is(
+    .collection-lot-correction-quantity button,
+    .collection-import-progress-dialog button,
+    .collection-retirement-dialog-actions button:where(:not(.primary-button, .secondary-button)),
+    .collection-retirement-notice button,
+    .collection-lot-correction-print-meta
+  ) {
+  color: var(--warm-ef);
+}
+
+:root[data-theme="light"] .deck-import-result-count {
+  color: var(--text-strong);
+}
+
+:root[data-theme="light"]
+  :is(.deck-validation-state--valid, .collection-overview-panel__gain, .chat-review-delta--add) {
+  color: var(--bracket-1);
+}
+
+:root[data-theme="light"]
+  :is(
+    .deck-validation-state--in-progress,
+    .deck-validation-state--unknown,
+    .deck-set-icon-fallback,
+    .collection-set-option strong,
+    .deck-partner-hint-toggle
+  ) {
+  color: var(--accent-text);
+}
+
+:root[data-theme="light"] :is(.deck-history-disclosure summary, .deck-validation-report-action) {
+  color: var(--grey-8e);
+}
+
+:root[data-theme="light"] .deck-legality-headline--legal {
+  border-left-color: var(--bracket-1);
+}
+
+:root[data-theme="light"] .chat-review-delta--remove {
+  color: var(--danger);
+}
+
+:root[data-theme="light"] .quick-options-toggle:focus-visible {
+  outline-color: var(--accent);
+}
+
+:root[data-theme="light"] .deck-entry-quantity-error {
+  background: var(--grey-25);
+}
+
+:root[data-theme="light"] .deck-image-load-error {
+  background: rgb(from var(--danger-panel) r g b / 0.14);
+}
+
+:root[data-theme="light"] :is(.sheet-option--danger, .sheet-option--danger .sheet-option-text span) {
+  color: #fff;
+}
+
+:root[data-theme="light"] .playtest-token-hint {
+  color: var(--danger-text);
+}
+
+:root[data-theme="light"] .playtest-tax {
+  color: var(--warm-ef);
+  text-shadow: none;
+}
+
+:root[data-theme="light"] .playtest-token-face {
+  color: var(--warm-ef);
+}
+
+/* Panel outlines that need a strong grey on dark read as heavy boxes on light. */
+:root[data-theme="light"] :is(.build-stats-panel, .build-proposals li, .build-card-actions, .quick-options-panel) {
+  border-color: var(--grey-3a);
+}
+
+/* Chart and mana palette labels stay their colour; the light panel gets a darker edge. */
+:root[data-theme="light"] .deck-stats-bar-name {
+  color: var(--warm-ef);
+}
+
+:root[data-theme="light"] .deck-stats-swatch {
+  box-shadow: 0 0 0 1px rgb(from var(--shade) r g b / 0.45);
+}
+
+:root[data-theme="light"] .deck-stats-slice {
+  filter: drop-shadow(0 0 0.6px rgb(from var(--shade) r g b / 0.9));
+}
+
+:root[data-theme="light"] .deck-stats-bar-fill {
+  box-shadow: inset 0 0 0 1px rgb(from var(--shade) r g b / 0.45);
+}

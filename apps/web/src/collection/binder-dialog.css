@@ -1,0 +1,559 @@
+.binder-dialog {
+  width: min(25rem, calc(var(--layout-viewport-width) - 1.5rem));
+  min-height: min(25rem, calc(var(--layout-viewport-dynamic-height) - 1.5rem));
+}
+
+.binder-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.binder-dialog-head h2 {
+  margin-bottom: 0.9rem;
+}
+
+.binder-dialog-body {
+  display: grid;
+  flex: 1 1 auto;
+  align-content: start;
+  gap: 1.25rem;
+  padding-bottom: 0.35rem;
+}
+
+.binder-dialog-name {
+  position: relative;
+  display: grid;
+  gap: 0.3rem;
+}
+
+.binder-dialog-name > label {
+  color: var(--grey-b3);
+  font-size: var(--text-small);
+}
+
+.binder-dialog-name-row {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.binder-dialog-name-row input {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 0.25rem;
+  border: 0;
+  border-bottom: 1px solid rgb(from var(--warm-ef) r g b / 0.38);
+  border-radius: 0;
+  color: var(--warm-ef);
+  background: transparent;
+  font: inherit;
+  font-size: var(--text-large);
+}
+
+.binder-dialog-name-row input:focus-visible {
+  outline: none;
+  border-bottom-color: var(--accent);
+  box-shadow: 0 1px 0 var(--accent);
+}
+
+.binder-dialog-name--invalid > label {
+  color: var(--danger);
+}
+
+.binder-dialog-name--invalid input,
+.binder-dialog-name--invalid .binder-dialog-name-row input:focus-visible {
+  border-bottom-color: var(--danger);
+  box-shadow: 0 1px 0 var(--danger);
+}
+
+.binder-dialog-field-error {
+  margin: 0.2rem 0 0;
+  color: var(--danger-text);
+  font-size: var(--text-label);
+  line-height: 1.3;
+}
+
+.binder-dialog-color {
+  display: grid;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  place-items: center;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.28);
+  border-radius: 50%;
+  background: transparent;
+  cursor: var(--cursor-pointer, pointer);
+}
+
+.binder-dialog-color:hover:not(:disabled),
+.binder-dialog-color:focus-visible {
+  border-color: var(--accent);
+}
+
+.binder-dialog-color:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+
+.binder-dialog-color:disabled {
+  opacity: 0.55;
+  cursor: var(--cursor-progress, progress);
+}
+
+.binder-dialog-color-dot {
+  display: block;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgb(from var(--lift) r g b / 0.35);
+}
+
+.binder-dialog-color-overlay {
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgb(0 0 0 / 55%);
+}
+
+.binder-dialog-color-panel {
+  box-sizing: border-box;
+  width: min(17rem, calc(var(--layout-viewport-width) - 4.5rem));
+  padding: 0.75rem;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.24);
+  border-radius: var(--radius-tile);
+  background: var(--grey-1a);
+  box-shadow: 0 16px 40px rgb(from var(--shade) r g b / 55%);
+}
+
+.binder-dialog-color-title {
+  margin: 0 0 0.55rem;
+  color: var(--warm-d9);
+  font-size: var(--text-label);
+  font-weight: 600;
+}
+
+.binder-dialog-swatches {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.binder-dialog-swatch {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 0;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 1px solid rgba(0, 0, 0, 0.35);
+  border-radius: 50%;
+  cursor: var(--cursor-pointer, pointer);
+}
+
+.binder-dialog-swatch:hover {
+  transform: scale(1.06);
+}
+
+.binder-dialog-swatch:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 3px;
+}
+
+.binder-dialog-swatch[aria-pressed="true"] {
+  box-shadow:
+    0 0 0 2px var(--grey-15),
+    0 0 0 4px var(--warm-ef);
+}
+
+.binder-dialog-image,
+.binder-dialog-image-thumb {
+  display: inline-flex;
+  align-items: center;
+  justify-self: center;
+  gap: var(--ui-icon-gap);
+  min-height: 44px;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent);
+  border-radius: var(--radius-control);
+  color: var(--accent-text);
+  background: color-mix(in srgb, var(--accent-muted) 16%, transparent);
+  cursor: var(--cursor-pointer, pointer);
+  font: inherit;
+  font-size: var(--text-label);
+}
+
+.binder-dialog-image:hover:not(:disabled),
+.binder-dialog-image:focus-visible,
+.binder-dialog-image-thumb:hover:not(:disabled),
+.binder-dialog-image-thumb:focus-visible {
+  border-color: color-mix(in srgb, var(--accent) 85%, transparent);
+  background: color-mix(in srgb, var(--accent) 24%, transparent);
+}
+
+.binder-dialog-image:focus-visible,
+.binder-dialog-image-thumb:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.binder-dialog-image:disabled,
+.binder-dialog-image-thumb:disabled {
+  opacity: 0.55;
+  cursor: var(--cursor-progress, progress);
+}
+
+/* Left-aligned art cutout + "Edit", like ManaBox; the face is oversized so only the art box shows. */
+.binder-dialog-image-thumb {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.binder-dialog-image-thumb:hover:not(:disabled),
+.binder-dialog-image-thumb:focus-visible {
+  background: none;
+}
+
+.binder-dialog-image-thumb-art {
+  position: relative;
+  overflow: hidden;
+  width: 7.5rem;
+  height: 4.7rem;
+  border-radius: var(--radius-tile);
+}
+
+.binder-dialog-image-thumb-art img {
+  position: absolute;
+  top: -1.73rem;
+  left: -10%;
+  width: 120%;
+}
+
+.binder-dialog-actions .binder-dialog-primary {
+  border-color: color-mix(in srgb, var(--accent) 65%, transparent);
+  color: var(--accent-text);
+  background: color-mix(in srgb, var(--accent-muted) 32%, transparent);
+}
+
+.binder-dialog-actions .binder-dialog-primary:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 40%, transparent);
+}
+
+/* Full-height card-image picker, opened from Image / Edit in the binder dialog. */
+.binder-image-picker {
+  box-sizing: border-box;
+  width: min(60rem, calc(var(--layout-viewport-width) - 1rem));
+  max-width: calc(var(--layout-viewport-width) - 1rem);
+  max-height: calc(var(--layout-viewport-dynamic-height) - 1rem);
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.22);
+  border-radius: var(--radius-dialog);
+  background: var(--grey-1a);
+  color: var(--warm-ef);
+  box-shadow: 0 24px 80px rgb(from var(--shade) r g b / 60%);
+}
+
+.binder-image-picker[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.binder-image-picker::backdrop {
+  background: rgb(0 0 0 / 72%);
+}
+
+.binder-image-picker-head {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid rgb(from var(--warm-ef) r g b / 0.14);
+  background: var(--grey-1a);
+}
+
+.binder-image-picker-head h2 {
+  margin: 0;
+  color: var(--warm-ef);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: clamp(1.05rem, calc(var(--layout-viewport-width) * 0.03), 1.35rem);
+  font-weight: 400;
+}
+
+.binder-image-picker-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.binder-image-picker-body {
+  display: grid;
+  flex: 1 1 auto;
+  align-content: start;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  gap: 0.85rem;
+  padding: 1rem;
+}
+
+.binder-image-preview-tile {
+  position: relative;
+  display: flex;
+  min-height: 7rem;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.2rem;
+  padding: 0.8rem 3.2rem 0.8rem 1rem;
+  overflow: hidden;
+  border-left: 0.75rem solid var(--binder-color, var(--accent));
+  border-radius: var(--radius-tile);
+  background: var(--grey-20);
+}
+
+.binder-image-preview-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 29%;
+}
+
+.binder-image-preview-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgb(from var(--grey-0f) r g b / 88%), rgb(from var(--grey-0f) r g b / 52%));
+}
+
+.binder-image-preview-empty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--grey-8e);
+  font-size: var(--text-label);
+}
+
+.binder-image-preview-label {
+  position: relative;
+  z-index: 1;
+  overflow-wrap: anywhere;
+  color: #f3ead8;
+  font-size: var(--text-large);
+  font-weight: 600;
+}
+
+.binder-image-preview-clear {
+  position: absolute;
+  z-index: 2;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: grid;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  place-items: center;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.3);
+  border-radius: 50%;
+  color: #ffe3dc;
+  background: rgb(from var(--grey-15) r g b / 82%);
+  cursor: var(--cursor-pointer, pointer);
+}
+
+.binder-image-preview-clear:disabled {
+  opacity: 0.4;
+  cursor: var(--cursor-default, default);
+}
+
+.binder-image-preview-clear:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+
+.binder-image-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.binder-image-search input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  padding: 0 2.9rem 0 0.75rem;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.25);
+  border-radius: var(--radius-control);
+  color: var(--warm-ef);
+  background: var(--grey-15);
+  font: inherit;
+}
+
+.binder-image-search input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.binder-image-search-clear {
+  position: absolute;
+  right: 0.2rem;
+  display: grid;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  color: var(--warm-d9);
+  background: transparent;
+  cursor: var(--cursor-pointer, pointer);
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.binder-image-search-clear:hover,
+.binder-image-search-clear:focus-visible {
+  background: rgb(from var(--warm-ef) r g b / 0.1);
+}
+
+.binder-image-search-clear:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.binder-image-versions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 44px;
+  color: var(--warm-d9);
+  font-size: var(--text-label);
+}
+.binder-image-versions input {
+  accent-color: var(--accent);
+}
+
+.binder-image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7.25rem, 1fr));
+  gap: 0.75rem;
+}
+
+@media (max-width: 430px) {
+  .binder-image-picker-body {
+    padding: 0.75rem;
+  }
+
+  .binder-image-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+}
+
+.binder-image-card {
+  display: grid;
+  min-width: 0;
+  gap: 0.35rem;
+  padding: 0.35rem;
+  border: 2px solid transparent;
+  border-radius: var(--radius-tile);
+  color: inherit;
+  background: var(--grey-20);
+  cursor: var(--cursor-pointer, pointer);
+  font: inherit;
+  text-align: left;
+}
+
+.binder-image-card:hover {
+  border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+}
+
+.binder-image-card:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+
+.binder-image-card[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--grey-2c);
+}
+
+.binder-image-card-frame {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 0.35rem;
+  aspect-ratio: 488 / 680;
+  background: var(--grey-15);
+}
+
+.binder-image-card-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.binder-image-card-check {
+  position: absolute;
+  top: 0.3rem;
+  right: 0.3rem;
+  display: grid;
+  width: 1.5rem;
+  height: 1.5rem;
+  place-items: center;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  color: #fff;
+  background: var(--grey-15);
+  font-size: 0.85rem;
+  line-height: 1;
+}
+
+.binder-image-card-name {
+  overflow-wrap: anywhere;
+  color: var(--warm-e6);
+  font-size: var(--text-small);
+  line-height: 1.25;
+}
+
+.binder-image-hint,
+.binder-image-error {
+  margin: 0;
+  color: var(--grey-b3);
+  font-size: var(--text-label);
+}
+
+.binder-image-error {
+  color: var(--danger-text);
+}
+
+.binder-image-more {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.binder-image-sentinel {
+  height: 1px;
+}
+
+.binder-image-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

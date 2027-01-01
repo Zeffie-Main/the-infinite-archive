@@ -1,0 +1,218 @@
+.build-board .card-stack {
+  display: grid;
+  isolation: isolate;
+  inline-size: min(100%, 240px);
+  box-sizing: border-box;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.deck-board .card-stack > .card-stack-item {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 0;
+}
+
+.card-stack-card {
+  position: relative;
+  /* Traps the sheen's z-index and screen blend inside this card, so it never paints on a neighbour. */
+  isolation: isolate;
+  display: block;
+  inline-size: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: start;
+  cursor: var(--cursor-pointer, pointer);
+}
+
+/* Only the name strip takes pointer input, even when the image is raised. */
+.card-stack-item:not(:last-child) .card-stack-card {
+  aspect-ratio: 7 / 1;
+}
+
+.card-stack-face {
+  display: block;
+  inline-size: 100%;
+  aspect-ratio: 5 / 7;
+  border-radius: 4.5%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.card-stack[data-open-in-place] img.card-stack-face {
+  /* A thumbnail fallback keeps its intrinsic size inside the card's hit area. */
+  object-fit: scale-down;
+  object-position: center top;
+}
+
+@media (width >= 480px) {
+  .build-board .card-stack[data-open-in-place] {
+    inline-size: 100%;
+  }
+}
+
+.card-stack-item:not(:last-child) .card-stack-face {
+  position: absolute;
+  inset: 0 auto auto 0;
+}
+
+.card-stack-placeholder {
+  box-sizing: border-box;
+  padding: 6px 12px;
+  background: var(--grey-3a);
+  color: var(--grey-f3);
+  font:
+    600 1rem / 1.2 system-ui,
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+
+/* The quantity badge sits over the top-left corner; keep fallback names clear of it (#1665). */
+.card-stack-placeholder:has(~ .card-stack-quantity) {
+  padding-inline-start: 46px;
+}
+
+.card-stack-quantity {
+  position: absolute;
+  /* On narrow cards the badge moves out over the edge, clear of the name printed at 8% of the width. */
+  inset: 5px auto auto min(5px, 8cqw - 19px);
+  min-inline-size: 18px;
+  padding-inline: 4px;
+  box-sizing: border-box;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background: var(--grey-3a);
+  color: var(--accent-text);
+  font:
+    700 12px / 1.4 system-ui,
+    sans-serif;
+  text-align: center;
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  .card-stack:not([data-open-in-place]) .card-stack-item:hover {
+    z-index: 1;
+  }
+}
+
+.card-stack:not([data-open-in-place]) .card-stack-item:has(.card-stack-card:focus-visible) {
+  z-index: 2;
+}
+
+.card-stack-card:focus-visible {
+  outline: none;
+}
+
+.card-stack-card:focus-visible .card-stack-face {
+  outline: 2px solid var(--accent-bright);
+  outline-offset: 2px;
+}
+
+@media (width < 480px) {
+  .build-type {
+    flex: 1 1 100%;
+  }
+  [data-build-view="stacks"] .build-type-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.card-stack .card-stack-card .foil-sheen-overlay,
+.card-stack .card-stack-card .etched-overlay {
+  inset: 0 auto auto 0;
+  inline-size: 100%;
+  aspect-ratio: 5 / 7;
+}
+
+/* Build stacks (#1169, #1185): the hovered or focused strip shows its full face (it overlays, as its face is absolute);
+   every card after it slides down together by transform, detaching into its own stack after a 15px gap. The motion copies
+   Archidekt: transform 0.3s ease-in-out with a 0.2s delay in both directions, no stagger, nothing resizes or reflows. */
+.card-stack[data-open-in-place] {
+  container-type: inline-size;
+  /* Keep the visible strip proportional as the Build columns resize. */
+  --stack-strip: calc(100cqw / 5.6);
+}
+.card-stack[data-open-in-place] > .card-stack-item:not(:last-child) .card-stack-card {
+  aspect-ratio: auto;
+  block-size: var(--stack-strip);
+}
+.card-stack[data-open-in-place] > .card-stack-item {
+  transition: transform 0.3s ease-in-out 0.2s;
+}
+.card-stack[data-open-in-place] > .card-stack-item[data-open] ~ .card-stack-item {
+  /* Full face (1.4 x width) minus the strip already in flow, plus the gap. */
+  transform: translateY(calc(100cqw * 1.4 - var(--stack-strip) + 15px));
+}
+/* The 15px gap below the revealed face stays the open item's own hover area, so crossing it never closes or switches the card.
+   It starts under the face, not at the strip's bottom: a bridge over the face would swallow its clicks (#1214). */
+.card-stack[data-open-in-place] > .card-stack-item[data-open]:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset: calc(100% + 100cqw * 1.4 - var(--stack-strip)) 0 auto;
+  block-size: 15px;
+}
+/* Build cards keep their fixed per-card z-index (CardStack) while they slide, so the open card stays behind the
+   card in front of it and that card stays behind the next one (#1304). */
+/* The revealed face is the click target too (#1214): its click bubbles to the card button, so it opens details like the strip. */
+.card-stack[data-open-in-place] > .card-stack-item[data-open] .card-stack-face {
+  pointer-events: auto;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion="always"]) .card-stack[data-open-in-place] > .card-stack-item {
+    transition: none;
+  }
+}
+
+/* Editable Stacks (#1410): one +/− column flush with the card's right edge, centred on the art. The rail spans
+   the 5:7 face (1.4x the card width), so a covered card's pair hides under the next card and is revealed by the hover raise. */
+.card-stack-quantity-controls {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-end: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-end;
+  gap: 1px;
+  /* The pair is centred on the middle of the art box, about a third of the way down a card (33.4% of 1.4 x width, minus half the 68.6px pair). */
+  padding-block-start: calc(100cqw * 0.4676 - 34.3px);
+  box-sizing: border-box;
+  block-size: calc(100cqw * 1.4);
+  pointer-events: none;
+}
+
+/* Shares the flip button's border, glyph colour and size, opacity and hover/focus transitions; only layout, size and
+   the dark fill differ. The pair rests see-through and goes solid on hover or focus. Right edge stays square and flush with the card. */
+.card-stack-quantity-controls .card-flip-button {
+  position: static;
+  inline-size: 33.8px;
+  block-size: 33.8px;
+  border-radius: var(--radius-control) 0 0 var(--radius-control);
+  border-color: var(--grey-e6);
+  background: var(--grey-15);
+  color: #fff;
+  font-size: 19.5px;
+  opacity: 0.3;
+  pointer-events: auto;
+}
+
+/* Touch has no hover to reveal them, so they rest more visible there. */
+@media (hover: none) {
+  .card-stack-quantity-controls .card-flip-button {
+    opacity: 0.7;
+  }
+}
+
+.card-stack-quantity-controls .card-flip-button:hover,
+.card-stack-quantity-controls .card-flip-button:focus-visible {
+  border-color: #fff;
+  background: var(--grey-20);
+  color: #fff;
+  opacity: 1;
+}

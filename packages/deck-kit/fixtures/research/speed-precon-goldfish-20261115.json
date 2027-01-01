@@ -1,0 +1,1659 @@
+{
+  "games": 200,
+  "mode": "tracked",
+  "sim_sha256": "51ba26d9ef0d7f336d4e33d0b3e7d280db17565520c80f2d859e272ef745d09b",
+  "projection_basis": "Measured tracked-eligible precons plus #877 recoveries whose speed exceptions all pass the #861/#877 clause screen.",
+  "quantiles": {
+    "commander_p25": 4,
+    "commander_p50": 4,
+    "mana_p50": 4,
+    "mana_p75": 5
+  },
+  "precons": [
+    {
+      "key": "AnimatedArmy_BLC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Ghalta, Primal Hunger",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"This spell costs {X} less to cast, where X is the total power of creatures you control.\""
+        },
+        {
+          "name": "Goreclaw, Terror of Qal Sisma",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Creature spells you cast with power 4 or greater cost {2} less to cast.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "FamilyMatters_BLC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions",
+        "face_limits"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Dusk // Dawn",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Fortune Teller's Talent",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Spells you cast from anywhere other than your hand cost {2} less to cast.\""
+        },
+        {
+          "name": "Rowdy Research",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {1} less to cast for each creature that attacked this turn.\""
+        },
+        {
+          "name": "Junk Winder",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"Affinity for tokens (This spell costs {1} less to cast for each token you control.)\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "PeaceOffering_BLC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "SquirreledAway_BLC",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "EldraziUnbound_CMM",
+      "commanderTurn": 5,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "screenedOwnCost": [
+        {
+          "name": "Ancient Stone Idol",
+          "clause": "This spell costs {1} less to cast for each attacking creature."
+        },
+        {
+          "name": "Metalwork Colossus",
+          "clause": "This spell costs {X} less to cast, where X is the total mana value of noncreature artifacts you control."
+        },
+        {
+          "name": "Not of This World",
+          "clause": "This spell costs {7} less to cast if it targets a spell or ability that targets a creature you control with power 7 or greater."
+        }
+      ],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured_screened"
+    },
+    {
+      "key": "EnduringEnchantments_CMM",
+      "commanderTurn": 5,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Nyxborn Behemoth",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"This spell costs {X} less to cast, where X is the total mana value of noncreature enchantments you control.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "PlaneswalkerParty_CMM",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "SliverSwarm_CMM",
+      "commanderTurn": 5,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Flood Plain",
+          "quantity": 1,
+          "reason": "land with no known mana"
+        },
+        {
+          "name": "Grasslands",
+          "quantity": 1,
+          "reason": "land with no known mana"
+        },
+        {
+          "name": "Mountain Valley",
+          "quantity": 1,
+          "reason": "land with no known mana"
+        },
+        {
+          "name": "Rocky Tar Pit",
+          "quantity": 1,
+          "reason": "land with no known mana"
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "EternalMight_DRC",
+      "commanderTurn": 5,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions",
+        "face_limits"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Dusk // Dawn",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Never // Return",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "LivingEnergy_DRC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "DeathToll_DSC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "EndlessPunishment_DSC",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Rakdos, Lord of Riots",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Creature spells you cast cost {1} less to cast for each 1 life your opponents have lost this turn.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "JumpScare_DSC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "screenedOwnCost": [
+        {
+          "name": "Dig Through Time",
+          "clause": "Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)"
+        }
+      ],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured_screened"
+    },
+    {
+      "key": "MiracleWorker_DSC",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Ancient Cellarspawn",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Each spell you cast that's a Demon, Horror, or Nightmare costs {1} less to cast.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "BlightCurse_ECC",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "DanceOfTheElements_ECC",
+      "commanderTurn": 3,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "CounterIntelligence_EOC",
+      "commanderTurn": 3,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "WorldShaper_EOC",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Mountain Valley",
+          "quantity": 1,
+          "reason": "land with no known mana"
+        },
+        {
+          "name": "Rocky Tar Pit",
+          "quantity": 1,
+          "reason": "land with no known mana"
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "CallingAllAngels_FDC",
+      "commanderTurn": 2,
+      "mana4": 4.5,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Herald of War",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Angel spells and Human spells you cast cost {1} less to cast for each +1/+1 counter on this creature.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "KeenEngineering_FDC",
+      "commanderTurn": 3,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "screenedOwnCost": [
+        {
+          "name": "Spire Golem",
+          "clause": "Affinity for Islands (This spell costs {1} less to cast for each Island you control.)"
+        }
+      ],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured_screened"
+    },
+    {
+      "key": "ReignOfDragons_FDC",
+      "commanderTurn": 5,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "TramplesaurusRex_FDC",
+      "commanderTurn": null,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions",
+        "missing_speed_values"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Ghalta, Primal Hunger",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"This spell costs {X} less to cast, where X is the total power of creatures you control.\""
+        },
+        {
+          "name": "Goreclaw, Terror of Qal Sisma",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Creature spells you cast with power 4 or greater cost {2} less to cast.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "WretchedRanks_FDC",
+      "commanderTurn": 5,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "CounterBlitzFinalFantasyX_FIC",
+      "commanderTurn": 3,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "LimitBreakFinalFantasyVii_FIC",
+      "commanderTurn": 5,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Inspiring Statuary",
+          "quantity": 1,
+          "reason": "cost grantor not modelled: \"Nonartifact spells you cast have improvise.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "RevivalTranceFinalFantasyVi_FIC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "screenedOwnCost": [
+        {
+          "name": "Cyan, Vengeful Samurai",
+          "clause": "This spell costs {1} less to cast for each creature card in your graveyard."
+        }
+      ],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured_screened"
+    },
+    {
+      "key": "ScionsSpellcraftFinalFantasyXiv_FIC",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Alisaie Leveilleur",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Dualcast — The second spell you cast each turn costs {2} less to cast.\""
+        },
+        {
+          "name": "Emet-Selch of the Third Seat",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Spells you cast from your graveyard cost {2} less to cast.\""
+        },
+        {
+          "name": "Urianger Augurelt",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Spells you cast this way cost {2} less to cast.\""
+        },
+        {
+          "name": "Dig Through Time",
+          "quantity": 1,
+          "reason": "graveyard-dependent alternative cost not modelled: \"Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)\""
+        },
+        {
+          "name": "Into the Story",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {3} less to cast if an opponent has seven or more cards in their graveyard.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "MultiverseReforged_FRC",
+      "commanderTurn": 5,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "The Ur-Sphinx",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Eminence — As long as The Ur-Sphinx is in the command zone or on the battlefield, other Sphinx spells you cast cost {1} less to cast.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "AhoyMateys_LCC",
+      "commanderTurn": 5,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "BloodRites_LCC",
+      "commanderTurn": 3,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "ExplorersOfTheDeep_LCC",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions",
+        "face_limits"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Commit // Memory",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "VelociRampTor_LCC",
+      "commanderTurn": 5,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Savage Stomp",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"This spell costs {2} less to cast if it targets a Dinosaur you control.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "ElvenCouncil_LTC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "screenedOwnCost": [
+        {
+          "name": "Seeds of Renewal",
+          "clause": "This spell costs {1} less to cast for each opponent."
+        }
+      ],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured_screened"
+    },
+    {
+      "key": "FoodAndFellowship_LTC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [
+        "commander_count",
+        "simulation_exceptions",
+        "face_limits"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Dusk // Dawn",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Banquet Guests",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"Affinity for Foods (This spell costs {1} less to cast for each Food you control.)\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "RidersOfRohan_LTC",
+      "commanderTurn": 5,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Visions of Glory",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"This spell costs {X} less to cast this way, where X is the greatest mana value of a commander you own on the battlefield or in the command zone.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "TheHostsOfMordor_LTC",
+      "commanderTurn": 8,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "screenedOwnCost": [
+        {
+          "name": "Cavern-Hoard Dragon",
+          "clause": "This spell costs {X} less to cast, where X is the greatest number of artifacts an opponent controls."
+        },
+        {
+          "name": "Bitter Downfall",
+          "clause": "This spell costs {3} less to cast if it targets a creature that was dealt damage this turn."
+        }
+      ],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured_screened"
+    },
+    {
+      "key": "CreativeEnergy_M3C",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "screenedOwnCost": [
+        {
+          "name": "Blaster Hulk",
+          "clause": "This spell costs {1} less to cast for each {E} (energy counter) you've paid or lost this turn."
+        }
+      ],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured_screened"
+    },
+    {
+      "key": "EldraziIncursion_M3C",
+      "commanderTurn": null,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions",
+        "missing_speed_values"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Ulalek, Fused Atrocity",
+          "quantity": 1,
+          "reason": "unsupported mana symbols (snow and colourless hybrid requirements)"
+        },
+        {
+          "name": "Mutated Cultist",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"The next spell you cast this turn costs {1} less to cast for each counter removed this way.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "GraveyardOverdrive_M3C",
+      "commanderTurn": 5,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "TrickyTerrain_M3C",
+      "commanderTurn": 3,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Vesuva",
+          "quantity": 1,
+          "reason": "land with no known mana"
+        },
+        {
+          "name": "Dark Depths",
+          "quantity": 1,
+          "reason": "land with no known mana"
+        },
+        {
+          "name": "Treasure Cruise",
+          "quantity": 1,
+          "reason": "graveyard-dependent alternative cost not modelled: \"Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "BlameGame_MKC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "screenedOwnCost": [
+        {
+          "name": "Ancient Stone Idol",
+          "clause": "This spell costs {1} less to cast for each attacking creature."
+        }
+      ],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured_screened"
+    },
+    {
+      "key": "DeadlyDisguise_MKC",
+      "commanderTurn": 3,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions",
+        "face_limits"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Dusk // Dawn",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Panoptic Projektor",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"T}: The next face-down creature spell you cast this turn costs {3} less to cast.\""
+        },
+        {
+          "name": "Obscuring Aether",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Face-down creature spells you cast cost {1} less to cast.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "DeepClueSea_MKC",
+      "commanderTurn": 3,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Inspiring Statuary",
+          "quantity": 1,
+          "reason": "cost grantor not modelled: \"Nonartifact spells you cast have improvise.\""
+        },
+        {
+          "name": "Junk Winder",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"Affinity for tokens (This spell costs {1} less to cast for each token you control.)\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "RevenantRecon_MKC",
+      "commanderTurn": 3,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Ephara's Dispersal",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {2} less to cast if it targets an attacking creature.\""
+        },
+        {
+          "name": "Price of Fame",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {2} less to cast if it targets a legendary creature.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "CallForBackup_MOC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions",
+        "face_limits"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Heaven // Earth",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Hamza, Guardian of Arashin",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"This spell costs {1} less to cast for each creature you control with a +1/+1 counter on it.\""
+        },
+        {
+          "name": "Hamza, Guardian of Arashin",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Creature spells you cast cost {1} less to cast for each creature you control with a +1/+1 counter on it.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "CavalryCharge_MOC",
+      "commanderTurn": 4,
+      "mana4": 4.5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "DivineConvocation_MOC",
+      "commanderTurn": 5,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Wand of the Worldsoul",
+          "quantity": 1,
+          "reason": "cost grantor not modelled: \"{T}: The next spell you cast this turn has convoke.\""
+        },
+        {
+          "name": "Flockchaser Phantom",
+          "quantity": 1,
+          "reason": "cost grantor not modelled: \"Whenever this creature attacks, the next spell you cast this turn has convoke.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "GrowingThreat_MOC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Ancient Stone Idol",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {1} less to cast for each attacking creature.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "TinkerTime_MOC",
+      "commanderTurn": 5,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions",
+        "face_limits"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Struggle // Survive",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Inspiring Statuary",
+          "quantity": 1,
+          "reason": "cost grantor not modelled: \"Nonartifact spells you cast have improvise.\""
+        },
+        {
+          "name": "Junk Winder",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"Affinity for tokens (This spell costs {1} less to cast for each token you control.)\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "AvengersAssemble_MSC",
+      "commanderTurn": 3,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Avenge",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {2} less to cast if a player attacked you during their last turn.\""
+        },
+        {
+          "name": "Heroic Return",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {2} less to cast if a creature is attacking you.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "DoomPrevails_MSC",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "TheFantasticFour_MSC",
+      "commanderTurn": 3,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "WakandaForever_MSC",
+      "commanderTurn": 3,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "screenedOwnCost": [
+        {
+          "name": "Metalwork Colossus",
+          "clause": "This spell costs {X} less to cast, where X is the total mana value of noncreature artifacts you control."
+        }
+      ],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured_screened"
+    },
+    {
+      "key": "CorruptingInfluence_ONC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "RebellionRising_ONC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "screenedOwnCost": [
+        {
+          "name": "Goldwardens' Gambit",
+          "clause": "Affinity for Equipment (This spell costs {1} less to cast for each Equipment you control.)"
+        }
+      ],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured_screened"
+    },
+    {
+      "key": "DesertBloom_OTC",
+      "commanderTurn": null,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions",
+        "face_limits",
+        "missing_speed_values"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Heaven // Earth",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Yuma, Proud Protector",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {1} less to cast for each land card in your graveyard.\""
+        },
+        {
+          "name": "Rumbleweed",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {1} less to cast for each land card in your graveyard.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "GrandLarceny_OTC",
+      "commanderTurn": 5,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Gonti, Canny Acquisitor",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Spells you cast but don't own cost {1} less to cast.\""
+        },
+        {
+          "name": "Sage of the Beyond",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Spells you cast from anywhere other than your hand cost {2} less to cast.\""
+        },
+        {
+          "name": "Savvy Trader",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Spells you cast from anywhere other than your hand cost {1} less to cast.\""
+        },
+        {
+          "name": "Doc Aurlock, Grizzled Genius",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Spells you cast from your graveyard or from exile cost {2} less to cast.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "MostWanted_OTC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "We Ride at Dawn",
+          "quantity": 1,
+          "reason": "cost grantor not modelled: \"Legendary creature spells you cast have convoke.\""
+        },
+        {
+          "name": "Curtains' Call",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {1} less to cast for each opponent.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "QuickDraw_OTC",
+      "commanderTurn": 3,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Eris, Roar of the Storm",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {2} less to cast for each different mana value among instant and sorcery cards in your graveyard.\""
+        },
+        {
+          "name": "Dig Through Time",
+          "quantity": 1,
+          "reason": "graveyard-dependent alternative cost not modelled: \"Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)\""
+        },
+        {
+          "name": "Octavia, Living Thesis",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {8} less to cast if you have eight or more instant and/or sorcery cards in your graveyard.\""
+        },
+        {
+          "name": "Kaza, Roil Chaser",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"T}: The next instant or sorcery spell you cast this turn costs {X} less to cast, where X is the number of Wizards you control as this ability resolves.\""
+        },
+        {
+          "name": "Treasure Cruise",
+          "quantity": 1,
+          "reason": "graveyard-dependent alternative cost not modelled: \"Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "HailCaesar_PIP",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "MutantMenace_PIP",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Lumbering Megasloth",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {1} less to cast for each counter among players and permanents.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "Science_PIP",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "screenedOwnCost": [
+        {
+          "name": "Sentry Bot",
+          "clause": "This spell costs {1} less to cast for each creature attacking you."
+        }
+      ],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured_screened"
+    },
+    {
+      "key": "ScrappySurvivors_PIP",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Grim Reaper's Sprint",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {3} less to cast if a creature died this turn.\""
+        },
+        {
+          "name": "Strong Back",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Aura spells you cast that target enchanted creature cost {3} less to cast.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "20WaysToWin_SLD",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "AngelsTheyReJustLikeUsButCoolerAndWithWings_SLD",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [
+        "face_limits"
+      ],
+      "speedUnknownCards": [],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "EveryoneSInvited_SLD",
+      "commanderTurn": 7,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Spoils of Adventure",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {1} less to cast for each creature in your party.\""
+        },
+        {
+          "name": "Tazri, Beacon of Unity",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {1} less to cast for each creature in your party.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "FromCuteToBrute_SLD",
+      "commanderTurn": null,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions",
+        "face_limits",
+        "missing_speed_values"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Esika, God of the Tree // The Prismatic Bridge",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Valki, God of Lies // Tibalt, Cosmic Impostor",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Kolvori, God of Kinship // The Ringhart Crest",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Cosima, God of the Voyage // The Omenkeel",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Plargg, Dean of Chaos // Augusta, Dean of Order",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Valentin, Dean of the Vein // Lisette, Dean of the Root",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Shaile, Dean of Radiance // Embrose, Dean of Shadow",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Mila, Crafty Companion // Lukka, Wayward Bonder",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Hagra Mauling // Hagra Broodpit",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {1} less to cast if an opponent controls no basic lands.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "GoblinStorm_SLD",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "HatsuneMiku_SLD",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Dazzling Theater // Prop Room",
+          "quantity": 1,
+          "reason": "cost grantor not modelled: \"Creature spells you cast have convoke.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "OddsAndEnds_SLD",
+      "commanderTurn": 5,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "RainingCatsAndDogs_SLD",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions",
+        "face_limits"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Dusk // Dawn",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "LoreholdSpirit_SOC",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions",
+        "face_limits"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Lorehold Archivist // Restore Relic",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Naktamun Lorespinner // Wheel of Fortune",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Kirol, History Buff // Pack a Punch",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Advanced Reconstruction",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Spells you cast from anywhere other than your hand cost {2} less to cast.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "PrismariArtistry_SOC",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions",
+        "face_limits"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Dirgur Focusmage // Braingeyser",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Instant and sorcery spells you cast cost {1} less to cast.\""
+        },
+        {
+          "name": "Furygale Flocking",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {1} less to cast for each instant and sorcery card in your graveyard.\""
+        },
+        {
+          "name": "Dig Through Time",
+          "quantity": 1,
+          "reason": "graveyard-dependent alternative cost not modelled: \"Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)\""
+        },
+        {
+          "name": "Volcanic Salvo",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"This spell costs {X} less to cast, where X is the total power of creatures you control.\""
+        },
+        {
+          "name": "Treasure Cruise",
+          "quantity": 1,
+          "reason": "graveyard-dependent alternative cost not modelled: \"Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)\""
+        },
+        {
+          "name": "Inspired Skypainter // Maestro's Gift",
+          "quantity": 1,
+          "reason": "prepare trigger also needs combat, which the goldfish does not simulate: and whenever one or more creature tokens you control deal combat damage to a player"
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "QuandrixUnlimited_SOC",
+      "commanderTurn": 3,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions",
+        "face_limits"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Yavimaya Bloomsage // Channel",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Striding Shotcaller // Run the Play",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Zimone, Infinite Analyst",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"The first spell you cast with {X} in its mana cost each turn costs {1} less to cast for each +1/+1 counter on Zimone.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "SilverquillInfluence_SOC",
+      "commanderTurn": 3,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions",
+        "face_limits"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Eiganjo Dynastorian // Replenish",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Defacing Duskmage // Vandal's Edit",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Pearl-Ear, Imperial Advisor",
+          "quantity": 1,
+          "reason": "cost grantor not modelled: \"Enchantment spells you cast have affinity for Auras.\""
+        },
+        {
+          "name": "Tomik, Wielder of Law",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"Affinity for planeswalkers (This spell costs {1} less to cast for each planeswalker you control.)\""
+        },
+        {
+          "name": "Killian, Ink Duelist",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"Spells you cast that target a creature cost {2} less to cast.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "WitherbloomPestilence_SOC",
+      "commanderTurn": 3,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions",
+        "face_limits"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Stensian Sanguinist // Exsanguinate",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Eccentric Pestfinder // Turn Stones",
+          "quantity": 1,
+          "reason": "unsupported compound mana_cost; choose a supported face or mode"
+        },
+        {
+          "name": "Mortality Spear",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {2} less to cast if you gained life this turn.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "AbzanArmor_TDC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "JeskaiStriker_TDC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "MarduSurge_TDC",
+      "commanderTurn": 3,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    },
+    {
+      "key": "SultaiArisen_TDC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Afterlife from the Loam",
+          "quantity": 1,
+          "reason": "graveyard-dependent alternative cost not modelled: \"Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)\""
+        },
+        {
+          "name": "Necropolis Fiend",
+          "quantity": 1,
+          "reason": "graveyard-dependent alternative cost not modelled: \"Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)\""
+        },
+        {
+          "name": "Tasigur, the Golden Fang",
+          "quantity": 1,
+          "reason": "graveyard-dependent alternative cost not modelled: \"Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)\""
+        },
+        {
+          "name": "Treasure Cruise",
+          "quantity": 1,
+          "reason": "graveyard-dependent alternative cost not modelled: \"Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "TemurRoar_TDC",
+      "commanderTurn": 4,
+      "mana4": 5,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Draconic Lore",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"This spell costs {2} less to cast if you control a Dragon.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "TurtlePower_TMC",
+      "commanderTurn": 5,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Game Over",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {2} less to cast if a player's life total is less than or equal to half their starting life total.\""
+        },
+        {
+          "name": "Fast Forward",
+          "quantity": 1,
+          "reason": "cost reduction not modelled: \"This spell costs {1} less to cast for each opponent you attacked this turn.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "BlastFromThePast_WHO",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [
+        "commander_count",
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Peri Brown",
+          "quantity": 1,
+          "reason": "cost grantor not modelled: \"The first historic spell you cast each turn has convoke.\""
+        },
+        {
+          "name": "Banish to Another Universe",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"Affinity for historic\""
+        },
+        {
+          "name": "Banish to Another Universe",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"This spell costs {1} less to cast for each artifact, legendary, and/or Saga permanent you control.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "MastersOfEvil_WHO",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "The Dalek Emperor",
+          "quantity": 1,
+          "reason": "board-dependent cost reduction not modelled: \"Affinity for Daleks (This spell costs {1} less to cast for each Dalek you control.)\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "ParadoxPower_WHO",
+      "commanderTurn": 5,
+      "mana4": 5,
+      "exclusions": [
+        "commander_count"
+      ],
+      "speedUnknownCards": [],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "TimeyWimey_WHO",
+      "commanderTurn": 5,
+      "mana4": 4,
+      "exclusions": [
+        "commander_count",
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "The Eleventh Hour",
+          "quantity": 1,
+          "reason": "static cost reduction not modelled: \"II — Create a Food token and a 1/1 white Human creature token with \"Doctor spells you cast cost {1} less to cast.\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "FaeDominion_WOC",
+      "commanderTurn": 3,
+      "mana4": 4,
+      "exclusions": [
+        "simulation_exceptions"
+      ],
+      "speedUnknownCards": [
+        {
+          "name": "Dig Through Time",
+          "quantity": 1,
+          "reason": "graveyard-dependent alternative cost not modelled: \"Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)\""
+        }
+      ],
+      "eligible": false,
+      "eligibilityBasis": "excluded"
+    },
+    {
+      "key": "VirtueAndValor_WOC",
+      "commanderTurn": 4,
+      "mana4": 4,
+      "exclusions": [],
+      "speedUnknownCards": [],
+      "eligible": true,
+      "eligibilityBasis": "tracked_measured"
+    }
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

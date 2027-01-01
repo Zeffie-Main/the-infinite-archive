@@ -1,0 +1,34 @@
+Simulation mode
+Ai(1)-Animated Army vs Ai(2)-Peace Offering - two games of Commander
+Mulligan: Ai(2)-Peace Offering has kept a hand of 7 cards
+Mulligan: Ai(1)-Animated Army has kept a hand of 7 cards
+Turn: Turn 1 (Ai(2)-Peace Offering)
+Land: Ai(2)-Peace Offering played Island (168)
+Turn: Turn 2 (Ai(1)-Animated Army)
+Land: Ai(1)-Animated Army played Command Tower (6)
+Add To Stack: Ai(1)-Animated Army cast Bello, Bard of the Brambles
+Turn: Turn 3 (Ai(2)-Peace Offering)
+Add To Stack: Ai(2)-Peace Offering cast Ms. Bumbleflower
+Turn: Turn 4 (Ai(1)-Animated Army)
+Add To Stack: Ai(1)-Animated Army cast Esika's Chariot
+Damage: Esika's Chariot (59) deals 4 combat damage to Ai(2)-Peace Offering.
+Life: Life: Ai(2)-Peace Offering 4 > -6
+Game Outcome: Turn 2
+Game Outcome: Ai(1)-Animated Army has won because all opponents have lost
+Game Outcome: Ai(2)-Peace Offering has lost because life total reached 0
+Game Result: Game 1 ended in 9000 ms. Ai(1)-Animated Army has won!
+Mulligan: Ai(1)-Animated Army has mulliganed down to 6 cards.
+Mulligan: Ai(1)-Animated Army has kept a hand of 6 cards
+Mulligan: Ai(2)-Peace Offering has kept a hand of 7 cards
+Turn: Turn 1 (Ai(1)-Animated Army)
+Land: Ai(1)-Animated Army played Mountain (86)
+Add To Stack: Ai(1)-Animated Army cast Bello, Bard of the Brambles
+Turn: Turn 2 (Ai(2)-Peace Offering)
+Turn: Turn 3 (Ai(1)-Animated Army)
+Add To Stack: Ai(1)-Animated Army cast Garruk's Packleader
+Damage: Garruk's Packleader (71) deals 4 combat damage to Ai(2)-Peace Offering.
+Life: Life: Ai(2)-Peace Offering 4 > -6
+Game Outcome: Turn 2
+Game Outcome: Ai(1)-Animated Army has won because all opponents have lost
+Game Outcome: Ai(2)-Peace Offering has lost because life total reached 0
+Game Result: Game 2 ended in 7000 ms. Ai(1)-Animated Army has won!

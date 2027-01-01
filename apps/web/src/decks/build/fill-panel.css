@@ -1,0 +1,129 @@
+.fill-panel:not([hidden]) {
+  /* Last full-width row of the bar (.build-bar is a wrapping flex row), so opening it pushes the content below down. */
+  order: 1;
+  flex: 1 0 100%;
+  display: grid;
+  gap: 12px;
+  box-sizing: border-box;
+  min-width: 0;
+  padding: 14px;
+  background: var(--grey-1a);
+  border: 1px solid rgb(from var(--grey-e6) r g b / 0.18);
+  border-radius: var(--radius-tile);
+}
+
+/* The panel lives inside its button group; let the group's children join the bar's row so the panel can span it. */
+.build-bar-group:has(> .fill-panel:not([hidden])) {
+  display: contents;
+}
+
+.fill-panel h3,
+.fill-panel p {
+  margin: 0;
+}
+
+.fill-panel__field {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.fill-panel__field select,
+.fill-panel__field input {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Same look as the text boxes on the Decks list (.deck-library-controls input). */
+.fill-panel__field input[type="number"] {
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 1px solid rgb(from var(--grey-e6) r g b / 0.18);
+  border-radius: var(--radius-control);
+  color: var(--grey-ec);
+  background: var(--grey-0f);
+  color-scheme: dark;
+}
+
+.fill-panel__field input[type="number"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.fill-panel__tiles {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.fill-panel__tile {
+  position: relative;
+  display: grid;
+}
+
+.fill-panel__tile input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: var(--cursor-pointer, pointer);
+}
+
+.fill-panel__tile span {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  border: 1px solid rgb(from var(--grey-e6) r g b / 0.18);
+  border-radius: var(--radius-control);
+  background: var(--grey-20);
+}
+
+.fill-panel__tile input:checked + span {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+  font-weight: 600;
+}
+
+.fill-panel__tile input:focus-visible + span {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.fill-panel__generate {
+  width: 100%;
+}
+
+.fill-panel__wishes {
+  display: grid;
+  gap: 6px;
+  padding: 10px;
+  border: 1px solid rgb(from var(--grey-e6) r g b / 0.18);
+  border-radius: var(--radius-tile);
+}
+
+.fill-panel__wishes h4 {
+  margin: 0;
+  font-size: 1em;
+}
+
+.fill-panel__wishes ul {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding-left: 18px;
+}
+
+.fill-panel__summary {
+  color: var(--grey-b3);
+  font-size: 0.9em;
+}
+
+.fill-panel__new-cards {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding-left: 18px;
+}

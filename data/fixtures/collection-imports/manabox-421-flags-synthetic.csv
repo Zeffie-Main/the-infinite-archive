@@ -1,0 +1,5 @@
+Name,Set code,Set name,Collector number,Foil,Rarity,Quantity,ManaBox ID,Scryfall ID,Purchase price,Misprint,Altered,Signed,Condition,Language,Proxy,Purchase price currency,Added
+Fixture Dawn // Fixture Dusk,TST,Synthetic Set,002a,normal,rare,1,900002,20000000-0000-4000-8000-000000000002,,false,false,false,near_mint,en,false,USD,2026-10-20T12:00:00.000Z
+Fixture Dawn // Fixture Dusk,TST,Synthetic Set,002a,normal,rare,1,900002,20000000-0000-4000-8000-000000000002,,false,false,true,near_mint,en,false,USD,2026-10-20T12:00:00.000Z
+Fixture Dawn // Fixture Dusk,TST,Synthetic Set,002a,normal,rare,1,900002,20000000-0000-4000-8000-000000000002,,false,false,false,near_mint,en,true,USD,2026-10-20T12:00:00.000Z
+Fixture Dawn // Fixture Dusk,TST,Synthetic Set,002a,normal,rare,1,900002,20000000-0000-4000-8000-000000000002,,false,false,true,near_mint,en,true,USD,2026-10-20T12:00:00.000Z

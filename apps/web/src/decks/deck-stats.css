@@ -1,0 +1,331 @@
+.deck-stats-anchor {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+}
+/* Icon-only, like the Collections tab's ⋮: no box, and the same yellow hover.
+   Larger than the ⋮ button (#980), so it reads as the header's main action. */
+.deck-stats-trigger {
+  display: inline-grid;
+  box-sizing: border-box;
+  width: var(--deck-stats-button-size);
+  height: var(--deck-stats-button-size);
+  padding: 0;
+  place-items: center;
+  border: 0;
+  border-radius: var(--radius-control);
+  color: var(--grey-b3);
+  background: none;
+  cursor: var(--cursor-pointer, pointer);
+}
+.deck-stats-trigger .ui-icon--button {
+  width: 26px;
+  height: 26px;
+}
+/* #1000: one 4px step above the #980 token, so the button grows at both breakpoints. */
+.decks-screen--detail .deck-stats-trigger {
+  width: calc(var(--deck-stats-button-size) + 4px);
+  height: calc(var(--deck-stats-button-size) + 4px);
+}
+.deck-stats-trigger:hover,
+.deck-stats-trigger:active,
+.deck-stats-trigger[aria-expanded="true"] {
+  color: var(--accent);
+  background: none;
+}
+.deck-stats-trigger:focus-visible {
+  color: var(--accent);
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+/* Same 44rem box, padding and grid as the pinned stats inside .deck-top-panels,
+   so the three charts get identical room in both places (#1003). */
+.deck-stats-popover {
+  position: fixed;
+  z-index: 1000;
+  box-sizing: border-box;
+  width: min(44rem, calc(var(--layout-viewport-width) - 2rem));
+  max-height: calc(var(--layout-viewport-height) - 2rem);
+  max-height: calc(var(--layout-viewport-dynamic-height) - 2rem);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 20%);
+  border-radius: var(--radius-tile);
+  background: var(--grey-20);
+  box-shadow: 0 18px 45px rgb(from var(--shade) r g b / 45%);
+  color: var(--warm-ef);
+}
+.deck-stats-popover:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+/* Three fixed tracks keep the curve and both donuts on one row; every track can
+   shrink, and the full-width notes row only appears when it has something to say. */
+.deck-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6rem 1rem;
+}
+.deck-stats > * {
+  min-width: 0;
+}
+.deck-stats h2 {
+  margin: 0 0 0.25rem;
+  font-family: inherit;
+  font-size: var(--text-label);
+  font-weight: 600;
+}
+.deck-stats ul,
+.deck-stats ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.deck-stats-value {
+  font-variant-numeric: tabular-nums;
+}
+
+.deck-stats-curve {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  align-items: end;
+  gap: 0.15rem;
+}
+.deck-stats-curve li {
+  display: grid;
+  grid-template-rows: auto 1.75rem auto;
+  justify-items: center;
+  gap: 0.1rem;
+  font-size: var(--text-tiny);
+  line-height: 1;
+}
+.deck-stats-curve-count {
+  font-variant-numeric: tabular-nums;
+}
+.deck-stats-curve-bar {
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  height: 1.75rem;
+  border-radius: 2px;
+  background: rgb(from var(--lift) r g b / 8%);
+}
+.deck-stats-curve-bar > span {
+  width: 100%;
+  border-radius: inherit;
+  background: var(--accent);
+}
+.deck-stats-curve-label {
+  color: var(--grey-c9);
+}
+.deck-stats-average {
+  margin: 0.2rem 0 0;
+  color: var(--grey-c9);
+  font-size: var(--text-small);
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+
+/* The donut sits above its legend so the legend gets the full column and wraps
+   into two entries per row instead of one. */
+.deck-stats-chart {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  justify-items: start;
+  gap: 0.05rem;
+}
+.deck-stats-chart h2 {
+  margin-bottom: 0.15rem;
+}
+.deck-stats-donut {
+  display: block;
+  width: 2.5rem;
+  height: 2.5rem;
+  justify-self: center;
+}
+.deck-stats-donut-track,
+.deck-stats-slice {
+  fill: none;
+  stroke-width: 6;
+}
+.deck-stats-donut-track {
+  stroke: rgb(from var(--lift) r g b / 10%);
+}
+.deck-stats-slice {
+  stroke: currentColor;
+}
+.deck-stats-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.5rem;
+  font-size: var(--text-tiny);
+  line-height: 1.2;
+}
+.deck-stats-legend li {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.25rem;
+}
+.deck-stats-legend-name {
+  overflow-wrap: anywhere;
+}
+.deck-stats-swatch {
+  flex: none;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+/* The mana palette from the Cards colour filter, reused as the one chart palette. */
+.deck-stats-color--W {
+  color: #fdfbce;
+}
+.deck-stats-color--U {
+  color: #bcdaf7;
+}
+.deck-stats-color--B {
+  color: var(--grey-99);
+}
+.deck-stats-color--R {
+  color: #f19b79;
+}
+.deck-stats-color--G {
+  color: #9fcba6;
+}
+.deck-stats-color--C {
+  color: var(--grey-c9);
+}
+/* Types get their own eight hues so neighbouring slices stay distinct and no
+   slice implies a mana colour. All are light enough on the #202020 card. */
+.deck-stats-type--0 {
+  color: #e3bd63;
+}
+.deck-stats-type--1 {
+  color: #7fd1c0;
+}
+.deck-stats-type--2 {
+  color: #e58f9b;
+}
+.deck-stats-type--3 {
+  color: #a9a4e8;
+}
+.deck-stats-type--4 {
+  color: #c9a3e3;
+}
+.deck-stats-type--5 {
+  color: #b5cf6a;
+}
+.deck-stats-type--6 {
+  color: #e8a06a;
+}
+.deck-stats-type--7 {
+  color: #6fb1e0;
+}
+
+/* Horizontal bars: every row is scaled to the largest row in its own chart. */
+.deck-stats-bars {
+  margin-top: 0.2rem;
+}
+.deck-stats-bar-list {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.deck-stats-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.1rem 0.4rem;
+  align-items: baseline;
+  font-size: var(--text-tiny);
+  line-height: 1.2;
+}
+.deck-stats-bar-name {
+  overflow-wrap: anywhere;
+}
+.deck-stats-bar-value {
+  color: var(--grey-c9);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.deck-stats-bar-track {
+  grid-column: 1 / -1;
+  height: 0.4rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgb(from var(--lift) r g b / 8%);
+}
+.deck-stats-bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: currentColor;
+}
+
+.deck-stats > .deck-stats-notes {
+  grid-column: 1 / -1;
+  font-size: var(--text-label);
+  line-height: 1.4;
+}
+.deck-stats-notes p {
+  margin: 0;
+}
+.deck-stats-notes--reserved p {
+  min-height: 1.4em;
+}
+.deck-stats-pinned {
+  width: min(100%, 44rem);
+  padding: 0.9rem 1rem;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 20%);
+  border-radius: var(--radius-tile);
+  background: var(--grey-20);
+  color: var(--warm-ef);
+}
+
+/* Build mode: bars and legend rows are toggle buttons that focus matching cards. */
+.deck-stats-focus-button {
+  display: inline-flex;
+  max-width: 100%;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.1rem 0.2rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-control);
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: var(--cursor-pointer, pointer);
+}
+.deck-stats-focus-button:disabled {
+  opacity: 0.5;
+  cursor: var(--cursor-default, default);
+}
+.deck-stats-focus-button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+}
+/* The curve button is only as wide as its bar; keep the pressed ring inside it. */
+.deck-stats-curve-button[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.deck-stats-focus-button:focus-visible {
+  outline: 2px solid var(--text-strong);
+  outline-offset: 1px;
+}
+.deck-stats-curve li:has(> .deck-stats-curve-button) {
+  display: block;
+}
+.deck-stats-curve-button {
+  display: grid;
+  width: 100%;
+  padding-inline: 0;
+  border-inline: 0;
+  grid-template-rows: auto 1.75rem auto;
+  justify-items: center;
+  gap: 0.1rem;
+}

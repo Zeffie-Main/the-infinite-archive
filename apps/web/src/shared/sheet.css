@@ -1,0 +1,446 @@
+/* One look for every overlay: a deep, rounded sheet in the app's green and gold. */
+.sheet,
+.deck-text-export-dialog,
+.collection-retirement-dialog,
+.collection-options-dialog {
+  box-sizing: border-box;
+  max-width: calc(var(--layout-viewport-width) - 1.5rem);
+  max-height: calc(var(--layout-viewport-dynamic-height) - 1.5rem);
+  overflow: auto;
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
+  border-radius: var(--radius-dialog);
+  background: var(--grey-15);
+  color: var(--warm-ef);
+  box-shadow: 0 24px 80px rgb(from var(--shade) r g b / 60%);
+}
+.sheet::backdrop,
+.deck-text-export-dialog::backdrop,
+.collection-retirement-dialog::backdrop,
+.collection-options-dialog::backdrop {
+  background: rgb(0 0 0 / 68%);
+}
+.sheet {
+  width: min(28rem, calc(var(--layout-viewport-width) - 1.5rem));
+  padding: 1.5rem 1.25rem 1.25rem;
+}
+.sheet-title {
+  margin: 0 0 0.35rem;
+  text-align: center;
+  font-size: var(--text-page);
+  font-weight: 600;
+}
+.sheet-subtitle {
+  margin: 0 0 1rem;
+  text-align: center;
+  color: var(--grey-b3);
+}
+.sheet-body {
+  margin: 0.5rem 0 1rem;
+  line-height: 1.45;
+}
+.sheet-option {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-icon-gap);
+  width: 100%;
+  min-height: 4rem;
+  margin-top: 0.65rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-control);
+  background: var(--grey-25);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: var(--cursor-pointer, pointer);
+}
+.sheet-option:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+.sheet-option:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+.sheet-option:disabled {
+  opacity: 0.55;
+  cursor: var(--cursor-default, default);
+}
+.sheet-option--danger {
+  background: #8e2f44;
+}
+.sheet-option--danger:hover:not(:disabled) {
+  border-color: #f0a2b2;
+}
+.sheet-option-icon {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: var(--ui-icon-size-inline);
+  height: var(--ui-icon-size-inline);
+}
+.sheet-option-text {
+  display: grid;
+  gap: 0.15rem;
+  min-width: 0;
+}
+.sheet-option-text strong {
+  font-size: var(--text-large);
+}
+.sheet-option-text span {
+  color: rgb(from var(--warm-ef) r g b / 0.78);
+  font-size: var(--text-body);
+  overflow-wrap: anywhere;
+}
+.sheet-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 1.25rem;
+}
+.sheet-actions .sheet-text-button {
+  min-height: 44px;
+  padding: 0.5rem 0.9rem;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font-weight: 600;
+  cursor: var(--cursor-pointer, pointer);
+}
+.sheet-actions .sheet-primary,
+.sheet-actions .sheet-danger {
+  min-height: 44px;
+  padding: 0.6rem 1.5rem;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-control);
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: var(--cursor-pointer, pointer);
+}
+.sheet-actions .sheet-danger {
+  border-color: #b33a52;
+  background: #b33a52;
+  color: #fff;
+}
+.sheet-actions button:disabled {
+  opacity: 0.5;
+  cursor: var(--cursor-default, default);
+}
+.sheet-field {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0.75rem 0;
+}
+.sheet-field select,
+.sheet-field input {
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  border-radius: var(--radius-control);
+  background: var(--grey-20);
+  color: inherit;
+}
+.sheet-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-small);
+  background: #8e2f44;
+  font-weight: 600;
+}
+.sheet-error {
+  margin: 0.75rem 0 0;
+  color: var(--danger-text);
+}
+
+@media (max-width: 480px) {
+  .sheet {
+    padding-inline: 1rem;
+  }
+}
+.deck-text-export-dialog > h2 {
+  font-size: var(--text-page);
+  font-weight: 600;
+}
+.deck-text-export-dialog > h2 {
+  text-align: center;
+}
+.sheet--wide {
+  width: min(40rem, calc(var(--layout-viewport-width) - 1.5rem));
+}
+.binder-picker {
+  display: grid;
+  gap: 0.75rem;
+}
+.binder-picker-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.binder-picker-toolbar .binder-picker-search {
+  flex: 1 1 auto;
+}
+.binder-picker-new {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 auto;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: inherit;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: var(--cursor-pointer, pointer);
+}
+.binder-picker-new:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+.binder-picker-new:disabled {
+  opacity: 0.6;
+  cursor: var(--cursor-default, default);
+}
+.binder-picker-count {
+  color: var(--grey-b3);
+  font-size: var(--text-label);
+}
+.binder-picker-search {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 48px;
+  padding: 0 1rem;
+  border-radius: var(--radius-control);
+  background: var(--grey-20);
+  color: var(--grey-b3);
+}
+.binder-picker-search input {
+  flex: 1 1 auto;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--warm-ef);
+  font: inherit;
+}
+.binder-picker-search input:focus-visible {
+  outline: none;
+}
+.binder-picker-search:has(input:focus-visible) {
+  outline: 2px solid var(--accent-text);
+  outline-offset: -2px;
+}
+.binder-picker-tab {
+  justify-self: start;
+  padding: 0.45rem 1.1rem;
+  border-radius: var(--radius-small);
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 600;
+}
+.binder-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  max-height: calc(var(--layout-viewport-dynamic-height) * 0.45);
+  overflow: auto;
+}
+@media (max-width: 480px) {
+  .binder-picker-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.binder-picker-card {
+  display: grid;
+  gap: 0.5rem;
+  align-content: center;
+  min-height: 5.5rem;
+  padding: 0.8rem 1rem 0.8rem 1.1rem;
+  border: 2px solid transparent;
+  border-left: 0.6rem solid var(--binder-color, var(--accent));
+  border-radius: var(--radius-tile);
+  background: var(--grey-20);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: var(--cursor-pointer, pointer);
+}
+.binder-picker-card strong {
+  overflow-wrap: anywhere;
+  font-size: var(--text-large);
+}
+.binder-picker-card[aria-checked="true"] {
+  border-color: var(--accent);
+  border-left-color: var(--binder-color, var(--accent));
+  background: var(--grey-2c);
+}
+.binder-picker-card:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+.binder-picker-card:disabled {
+  opacity: 0.6;
+  cursor: var(--cursor-default, default);
+}
+.binder-picker-badge {
+  justify-self: start;
+  padding: 0.15rem 0.6rem;
+  border-radius: var(--radius-small);
+  background: var(--grey-34);
+  font-size: var(--text-label);
+}
+.collection-overview-entry--colored {
+  border-left: 0.75rem solid var(--binder-color, var(--accent));
+}
+
+/* Build review: decklist-style groups with collapsible sources. */
+.build-review {
+  display: grid;
+  gap: 0.5rem;
+  max-height: min(calc(var(--layout-viewport-height) * 0.55), 28rem);
+  overflow-y: auto;
+  margin-block: 0.75rem;
+}
+.build-review-group {
+  border-radius: var(--radius-tile);
+  background: var(--sheet-option-bg, rgb(from var(--lift) r g b / 6%));
+}
+.build-review-group summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.9rem;
+  cursor: var(--cursor-pointer, pointer);
+}
+.build-review-group summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+.build-review-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+.build-review-badge {
+  padding: 0.05rem 0.5rem;
+  border-radius: var(--radius-small);
+  font-size: var(--text-small);
+  background: var(--accent);
+  color: var(--grey-1a);
+}
+.build-review-count {
+  font-size: var(--text-label);
+  opacity: 0.8;
+  white-space: nowrap;
+}
+.build-review-group ul {
+  margin: 0;
+  padding: 0 0.9rem 0.6rem;
+  list-style: none;
+}
+.build-review-group li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 11px;
+  padding: 9px 2px;
+  border-top: 1px solid rgb(from var(--lift) r g b / 8%);
+}
+.build-review-card {
+  display: grid;
+  min-width: 0;
+}
+.build-review-card span {
+  font-size: var(--text-label);
+  opacity: 0.75;
+}
+.build-review-quantity {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+.build-review-note {
+  margin: 0;
+  padding: 0.25rem 0.9rem 0.5rem;
+  font-size: var(--text-label);
+  opacity: 0.8;
+  text-align: center;
+}
+.build-review-group > .secondary-button {
+  margin: 0 0.9rem 0.6rem;
+}
+
+/* Build review as a screen: it takes the decklist's place instead of opening a dialog. */
+.build-review-screen {
+  display: grid;
+  gap: 0.75rem;
+  padding-bottom: 1rem;
+}
+
+.build-review-screen .build-review {
+  max-height: none;
+  overflow: visible;
+  margin-block: 0;
+}
+.build-review-more {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 4rem;
+}
+.build-review-actions {
+  position: sticky;
+  bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  margin-top: -3.5rem;
+  pointer-events: none;
+}
+.build-review-actions > * {
+  pointer-events: auto;
+}
+.build-review-build {
+  min-height: 44px;
+  padding: 0.6rem 2rem;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-control);
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: var(--cursor-pointer, pointer);
+}
+.build-review-build:disabled {
+  opacity: 0.5;
+  cursor: var(--cursor-default, default);
+}
+
+/* Card pictures in the Build review, like the decklist rows. */
+/* The picture uses the decklist's own thumbnail classes (list view), so size and crop match it exactly. */
+.build-review-thumb {
+  flex: none;
+}
+.build-review-card {
+  flex: 1;
+}
+/* Build-mode leave guard: Leave without saving, Save, Keep editing, left to right (DOM order). */
+.sheet.build-leave-dialog {
+  width: min(34rem, calc(var(--layout-viewport-width) - 1.5rem));
+}
+.build-leave-dialog .sheet-actions {
+  flex-wrap: nowrap;
+  gap: 1rem;
+}
+@media (max-width: 480px) {
+  .build-leave-dialog .sheet-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

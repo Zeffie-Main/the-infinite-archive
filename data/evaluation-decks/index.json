@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "decks": [
+    {
+      "id": "ayli-sacrifice",
+      "file": "ayli-sacrifice.json",
+      "archetype": "aristocrats",
+      "expectedCards": 100
+    },
+    {
+      "id": "talrand-spells",
+      "file": "talrand-spells.json",
+      "archetype": "spellslinger",
+      "expectedCards": 100
+    },
+    {
+      "id": "lathril-elves",
+      "file": "lathril-elves.json",
+      "archetype": "typal-combat",
+      "expectedCards": 100
+    }
+  ]
+}

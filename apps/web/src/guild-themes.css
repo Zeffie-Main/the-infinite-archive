@@ -1,0 +1,152 @@
+/* Guild themes (#2256): the pair's first colour tints every grey and fills the top bar, the second is the accent. */
+:root[data-guild] {
+  --grey-0f: oklch(0.18 var(--guild-tint) var(--guild-hue));
+  --grey-15: oklch(0.208 var(--guild-tint) var(--guild-hue));
+  --grey-1a: oklch(0.23 var(--guild-tint) var(--guild-hue));
+  --grey-20: oklch(0.256 var(--guild-tint) var(--guild-hue));
+  --grey-25: oklch(0.276 var(--guild-tint) var(--guild-hue));
+  --grey-2c: oklch(0.305 var(--guild-tint) var(--guild-hue));
+  --grey-34: oklch(0.337 var(--guild-tint) var(--guild-hue));
+  --grey-3a: oklch(0.36 var(--guild-tint) var(--guild-hue));
+  --grey-4e: oklch(0.436 var(--guild-tint) var(--guild-hue));
+  --grey-58: oklch(0.46 var(--guild-tint) var(--guild-hue));
+  --grey-70: oklch(0.545 var(--guild-tint) var(--guild-hue));
+  --grey-7d: oklch(0.59 calc(var(--guild-tint) * 0.93) var(--guild-hue));
+  --grey-8e: oklch(0.647 calc(var(--guild-tint) * 0.84) var(--guild-hue));
+  --grey-99: oklch(0.683 calc(var(--guild-tint) * 0.77) var(--guild-hue));
+  --grey-a9: oklch(0.735 calc(var(--guild-tint) * 0.69) var(--guild-hue));
+  --grey-b3: oklch(0.767 calc(var(--guild-tint) * 0.63) var(--guild-hue));
+  --grey-be: oklch(0.802 calc(var(--guild-tint) * 0.57) var(--guild-hue));
+  --grey-c9: oklch(0.836 calc(var(--guild-tint) * 0.51) var(--guild-hue));
+  --grey-d2: oklch(0.864 calc(var(--guild-tint) * 0.47) var(--guild-hue));
+  --grey-dd: oklch(0.898 calc(var(--guild-tint) * 0.41) var(--guild-hue));
+  --grey-e6: oklch(0.925 calc(var(--guild-tint) * 0.36) var(--guild-hue));
+  --grey-ec: oklch(0.943 calc(var(--guild-tint) * 0.33) var(--guild-hue));
+  --grey-f3: oklch(0.964 calc(var(--guild-tint) * 0.3) var(--guild-hue));
+  --warm-a9: oklch(0.725 calc(var(--guild-tint) * 0.7) var(--guild-hue));
+  --warm-b9: oklch(0.776 calc(var(--guild-tint) * 0.62) var(--guild-hue));
+  --warm-c9: oklch(0.827 calc(var(--guild-tint) * 0.53) var(--guild-hue));
+  --warm-d9: oklch(0.866 calc(var(--guild-tint) * 0.46) var(--guild-hue));
+  --warm-e6: oklch(0.906 calc(var(--guild-tint) * 0.39) var(--guild-hue));
+  --warm-ef: oklch(0.943 calc(var(--guild-tint) * 0.33) var(--guild-hue));
+}
+:root[data-guild="azorius"] {
+  --guild-hue: 252;
+  --guild-tint: 0.016;
+  --guild-bar: #112237;
+  --accent: #e8debf;
+  --accent-bright: #f9eecf;
+  --accent-text: #e3decd;
+  --accent-text-soft: #c2beb0;
+  --accent-muted: #b4ab8d;
+  --accent-deep: #474233;
+  --accent-ink: #120f06;
+}
+:root[data-guild="dimir"] {
+  --guild-hue: 266;
+  --guild-tint: 0.012;
+  --guild-bar: #0f131f;
+  --accent: #5c9fd6;
+  --accent-bright: #6bafe6;
+  --accent-text: #b2d6f5;
+  --accent-text-soft: #a5c2db;
+  --accent-muted: #2a6ea2;
+  --accent-deep: #224662;
+  --accent-ink: #081018;
+}
+:root[data-guild="rakdos"] {
+  --guild-hue: 18;
+  --guild-tint: 0.0064;
+  --guild-bar: #3a1412;
+  --accent: #e45e51;
+  --accent-bright: #f66e60;
+  --accent-text: #ffbfb6;
+  --accent-text-soft: #ebaba2;
+  --accent-muted: #ac2722;
+  --accent-deep: #6f2822;
+  --accent-ink: #170c0a;
+}
+:root[data-guild="gruul"] {
+  --guild-hue: 128;
+  --guild-tint: 0.0104;
+  --guild-bar: #1c2514;
+  --accent: #e1754f;
+  --accent-bright: #f3855e;
+  --accent-text: #fec1ab;
+  --accent-text-soft: #e3b09f;
+  --accent-muted: #ab441c;
+  --accent-deep: #68301c;
+  --accent-ink: #170c09;
+}
+:root[data-guild="selesnya"] {
+  --guild-hue: 152;
+  --guild-tint: 0.0144;
+  --guild-bar: #132718;
+  --accent: #eae2bc;
+  --accent-bright: #fbf3cc;
+  --accent-text: #e6e2cd;
+  --accent-text-soft: #c1beae;
+  --accent-muted: #b6af8a;
+  --accent-deep: #474330;
+  --accent-ink: #121006;
+}
+:root[data-guild="orzhov"] {
+  --guild-hue: 80;
+  --guild-tint: 0.0016;
+  --guild-bar: #090908;
+  --accent: #ebe8db;
+  --accent-bright: #f8f5e9;
+  --accent-text: #eae8e1;
+  --accent-text-soft: #bfbeb8;
+  --accent-muted: #b7b4a8;
+  --accent-deep: #44423c;
+  --accent-ink: #120f06;
+}
+:root[data-guild="izzet"] {
+  --guild-hue: 254;
+  --guild-tint: 0.0184;
+  --guild-bar: #10223a;
+  --accent: #e76952;
+  --accent-bright: #f97961;
+  --accent-text: #fec0b3;
+  --accent-text-soft: #e9ada1;
+  --accent-muted: #af3621;
+  --accent-deep: #6d2b1f;
+  --accent-ink: #170c0a;
+}
+:root[data-guild="golgari"] {
+  --guild-hue: 118;
+  --guild-tint: 0.0072;
+  --guild-bar: #15170f;
+  --accent: #7caf6a;
+  --accent-bright: #8bbf79;
+  --accent-text: #bedbb4;
+  --accent-text-soft: #afc6a7;
+  --accent-muted: #4d7d3b;
+  --accent-deep: #304b27;
+  --accent-ink: #0b1209;
+}
+:root[data-guild="boros"] {
+  --guild-hue: 22;
+  --guild-tint: 0.0176;
+  --guild-bar: #3a1412;
+  --accent: #f0dcae;
+  --accent-bright: #ffedc3;
+  --accent-text: #e8ddc4;
+  --accent-text-soft: #c5bda9;
+  --accent-muted: #bca97d;
+  --accent-deep: #4b412a;
+  --accent-ink: #130f06;
+}
+:root[data-guild="simic"] {
+  --guild-hue: 214;
+  --guild-tint: 0.0144;
+  --guild-bar: #0c262b;
+  --accent: #70cb8b;
+  --accent-bright: #80dc9b;
+  --accent-text: #afdfbb;
+  --accent-text-soft: #a3c9ac;
+  --accent-muted: #3b995c;
+  --accent-deep: #1d4e2d;
+  --accent-ink: #09120b;
+}

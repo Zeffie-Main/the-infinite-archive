@@ -1,0 +1,144 @@
+.plan-decks-heading {
+  margin: 0.25rem 0;
+  font-size: var(--text-large);
+  font-weight: 600;
+}
+.plan-decks-choices {
+  display: grid;
+  gap: 0.35rem;
+  max-height: 11rem;
+  margin: 0.35rem 0 0.75rem;
+  padding-right: 0.25rem;
+  overflow-y: auto;
+}
+.plan-decks-choice-row {
+  display: flex;
+  min-height: 28px;
+  align-items: center;
+  gap: 0.4rem;
+}
+.plan-decks-choice-row .plan-decks-choice {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.plan-decks-choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  cursor: var(--cursor-pointer, pointer);
+  overflow-wrap: anywhere;
+}
+.plan-decks-move {
+  display: flex;
+  flex: none;
+  gap: 0.25rem;
+}
+.secondary-button.plan-decks-move-button {
+  width: 28px;
+  height: 28px;
+  min-height: 28px;
+  padding: 0;
+  border-radius: var(--radius-small);
+}
+.plan-decks-move-button .back-arrow-icon {
+  width: var(--ui-icon-size-inline);
+  height: var(--ui-icon-size-inline);
+}
+.plan-decks-move-button--up .back-arrow-icon {
+  transform: rotate(90deg);
+}
+.plan-decks-move-button--down .back-arrow-icon {
+  transform: rotate(-90deg);
+}
+.plan-decks-share {
+  margin-top: 0.25rem;
+}
+.plan-decks-choice input {
+  flex: none;
+  margin-top: 0.2rem;
+  accent-color: var(--accent);
+}
+.plan-decks-choice input:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+.plan-decks-note,
+.plan-decks-hint {
+  margin: 0.35rem 0;
+  font-size: var(--text-body);
+  opacity: 0.78;
+}
+.plan-decks-result {
+  margin: 0.75rem 0;
+  line-height: 1.45;
+}
+.plan-decks-results {
+  display: grid;
+  gap: 0.5rem;
+}
+.plan-decks-list {
+  margin: 0.35rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.plan-decks-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.75rem;
+  align-items: start;
+  padding: 0.55rem 0.15rem;
+  border-top: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+}
+.plan-decks-row:first-child {
+  border-top: 0;
+}
+.plan-decks-card {
+  display: grid;
+  gap: 0.12rem;
+  min-width: 0;
+}
+.plan-decks-name {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.plan-decks-decks {
+  font-size: var(--text-label);
+  opacity: 0.78;
+  overflow-wrap: anywhere;
+}
+.plan-decks-side {
+  display: grid;
+  gap: 0.12rem;
+  justify-items: end;
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.plan-decks-have {
+  font-size: var(--text-body);
+}
+.plan-decks-price {
+  font-weight: 600;
+}
+.plan-decks-other summary {
+  padding: 0.5rem 0.15rem;
+  font-weight: 600;
+  cursor: var(--cursor-pointer, pointer);
+}
+.plan-decks-other summary:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: -2px;
+}
+.plan-decks-error {
+  display: grid;
+  gap: 0.5rem;
+  justify-items: start;
+}
+/* The window is the one thing that scrolls; Copy list and Close stay in reach under a long list. */
+.plan-decks-dialog .sheet-actions {
+  position: sticky;
+  bottom: -1.25rem;
+  margin: 1rem 0 -1.25rem;
+  padding: 0.75rem 0 1.25rem;
+  background: inherit;
+}

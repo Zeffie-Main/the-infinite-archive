@@ -1,0 +1,105 @@
+.deck-version-comparison-dialog {
+  width: min(52rem, calc(var(--layout-viewport-width) - 2rem));
+  overflow-wrap: anywhere;
+}
+.deck-version-comparison-selectors {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+.deck-version-comparison-selectors > div {
+  display: grid;
+  gap: 0.4rem;
+  min-width: 0;
+}
+.deck-version-comparison-dialog button {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--accent-muted);
+  border-radius: var(--radius-control);
+  background: var(--grey-34);
+  color: var(--warm-ef);
+  font: inherit;
+  cursor: var(--cursor-pointer, pointer);
+}
+.deck-version-comparison-dialog button:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 3px;
+}
+.deck-version-comparison-selectors select {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  min-height: 40px;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  border-radius: var(--radius-control);
+  background: var(--grey-15);
+  color: var(--warm-ef);
+  font: inherit;
+}
+.deck-version-comparison-selectors select:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 3px;
+}
+.deck-version-comparison-dialog .deck-text-export-actions {
+  position: sticky;
+  bottom: 0;
+  padding: 0.75rem 0 0.25rem;
+  border-top: 1px solid rgb(from var(--warm-ef) r g b / 12%);
+  background: var(--grey-20);
+}
+.deck-version-comparison-summary {
+  font-weight: 600;
+}
+.deck-version-comparison-caption {
+  color: var(--grey-d2);
+  font-size: var(--text-body);
+}
+.deck-version-comparison-rows {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+.deck-version-comparison-rows li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid rgb(from var(--warm-ef) r g b / 15%);
+}
+.deck-version-comparison-rows li span {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: var(--text-body);
+}
+.deck-version-comparison-rows details {
+  margin-top: 0.4rem;
+  font-size: var(--text-label);
+}
+.deck-version-comparison-rows details p {
+  margin: 0.4rem 0;
+}
+.deck-version-comparison-quantity {
+  text-align: right;
+}
+.deck-version-comparison-metadata {
+  padding: 0.5rem 0;
+}
+.deck-version-comparison-metadata pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+}
+@media (max-width: 480px) {
+  .deck-version-comparison-selectors {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .deck-version-comparison-rows li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.35rem;
+  }
+  .deck-version-comparison-quantity {
+    text-align: left;
+  }
+}

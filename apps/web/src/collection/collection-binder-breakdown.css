@@ -1,0 +1,41 @@
+.collection-binder-header-actions {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: var(--text-large);
+  font-weight: 400;
+  line-height: normal;
+}
+.collection-binder-header-actions > .secondary-button {
+  font-size: var(--text-label);
+}
+.collection-title-row .collection-binder-header-actions .binder-box-menu {
+  margin-left: 0;
+}
+.collection-title-row--editing .collection-binder-header-actions {
+  visibility: hidden;
+}
+.collection-binder-count {
+  color: rgb(from var(--warm-ef) r g b / 0.72);
+  font-size: var(--text-label);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.collection-page.browse-page--sticky-search
+  > .collection-detail-header:has(+ .collection-binder-breakdown:not([hidden])) {
+  margin-bottom: 12px;
+}
+.collection-page.browse-page--sticky-search:not([hidden]) > .collection-binder-breakdown:not([hidden]) {
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+.collection-binder-breakdown[hidden] {
+  display: none;
+}
+.collection-binder-breakdown > .collection-binder-breakdown__inner {
+  padding-top: 12px;
+  border-top: 1px solid rgb(from var(--warm-ef) r g b / 0.12);
+}

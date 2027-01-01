@@ -1,0 +1,29 @@
+{
+  "name": "@mtg-tool/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -b",
+    "dev": "pnpm --filter @mtg-tool/shared build && pnpm --filter @mtg-tool/data build && node ../../scripts/start-api.mjs --dev",
+    "acceptance:serve": "tsx scripts/acceptance-server.ts",
+    "backup:smoke": "tsx scripts/backup-smoke.ts",
+    "start": "node ../../scripts/start-api.mjs",
+    "start:catalog": "tsx scripts/catalog-production-server.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -b --pretty false"
+  },
+  "dependencies": {
+    "@fastify/static": "10.1.3",
+    "@mtg-tool/data": "workspace:*",
+    "@mtg-tool/shared": "workspace:*",
+    "fastify": "5.12.4",
+    "zod": "4.6.2"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.4",
+    "tsx": "4.23.13",
+    "typescript": "7.0.2",
+    "vitest": "5.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.5.14/schema.json",
+  "extends": ["./biome.json"],
+  "formatter": {
+    "includes": [
+      "apps/*/src/**/*.ts",
+      "apps/*/src/**/*.tsx",
+      "apps/*/src/**/*.css",
+      "packages/*/src/**/*.ts",
+      "scripts/**/*.mjs",
+      "tests/**/*.ts",
+      "*.json",
+      "*.mjs"
+    ]
+  }
+}

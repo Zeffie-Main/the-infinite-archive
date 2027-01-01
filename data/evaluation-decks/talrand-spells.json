@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "id": "talrand-spells",
+  "title": "Talrand spells and tokens",
+  "format": "commander-paper-multiplayer",
+  "archetype": "spellslinger",
+  "provenance": "Authored for this project on 2026-09-12; not copied from a community list and not derived from the user's collection.",
+  "verification": {
+    "structure": "checked-by-project-audit",
+    "oracleResolution": "pending-phase-1",
+    "rulesLegality": "pending-phase-2",
+    "quality": "unrated-evaluation-input"
+  },
+  "commanders": [
+    {
+      "name": "Talrand, Sky Summoner",
+      "quantity": 1
+    }
+  ],
+  "mainboard": [
+    {
+      "name": "Sol Ring",
+      "quantity": 1
+    },
+    {
+      "name": "Arcane Signet",
+      "quantity": 1
+    },
+    {
+      "name": "Mind Stone",
+      "quantity": 1
+    },
+    {
+      "name": "Thought Vessel",
+      "quantity": 1
+    },
+    {
+      "name": "Sky Diamond",
+      "quantity": 1
+    },
+    {
+      "name": "Prismatic Lens",
+      "quantity": 1
+    },
+    {
+      "name": "Wayfarer's Bauble",
+      "quantity": 1
+    },
+    {
+      "name": "Sapphire Medallion",
+      "quantity": 1
+    },
+    {
+      "name": "Ponder",
+      "quantity": 1
+    },
+    {
+      "name": "Preordain",
+      "quantity": 1
+    },
+    {
+      "name": "Brainstorm",
+      "quantity": 1
+    },
+    {
+      "name": "Opt",
+      "quantity": 1
+    },
+    {
+      "name": "Consider",
+      "quantity": 1
+    },
+    {
+      "name": "Impulse",
+      "quantity": 1
+    },
+    {
+      "name": "Think Twice",
+      "quantity": 1
+    },
+    {
+      "name": "Deep Analysis",
+      "quantity": 1
+    },
+    {
+      "name": "Fact or Fiction",
+      "quantity": 1
+    },
+    {
+      "name": "Behold the Multiverse",
+      "quantity": 1
+    },
+    {
+      "name": "Treasure Cruise",
+      "quantity": 1
+    },
+    {
+      "name": "Dig Through Time",
+      "quantity": 1
+    },
+    {
+      "name": "Chart a Course",
+      "quantity": 1
+    },
+    {
+      "name": "Frantic Search",
+      "quantity": 1
+    },
+    {
+      "name": "Windfall",
+      "quantity": 1
+    },
+    {
+      "name": "Into the Roil",
+      "quantity": 1
+    },
+    {
+      "name": "Blink of an Eye",
+      "quantity": 1
+    },
+    {
+      "name": "Counterspell",
+      "quantity": 1
+    },
+    {
+      "name": "Negate",
+      "quantity": 1
+    },
+    {
+      "name": "Arcane Denial",
+      "quantity": 1
+    },
+    {
+      "name": "Disdainful Stroke",
+      "quantity": 1
+    },
+    {
+      "name": "Essence Scatter",
+      "quantity": 1
+    },
+    {
+      "name": "Rewind",
+      "quantity": 1
+    },
+    {
+      "name": "Unwind",
+      "quantity": 1
+    },
+    {
+      "name": "Dissipate",
+      "quantity": 1
+    },
+    {
+      "name": "Delay",
+      "quantity": 1
+    },
+    {
+      "name": "Pongify",
+      "quantity": 1
+    },
+    {
+      "name": "Rapid Hybridization",
+      "quantity": 1
+    },
+    {
+      "name": "Reality Shift",
+      "quantity": 1
+    },
+    {
+      "name": "Resculpt",
+      "quantity": 1
+    },
+    {
+      "name": "Ravenform",
+      "quantity": 1
+    },
+    {
+      "name": "Aetherize",
+      "quantity": 1
+    },
+    {
+      "name": "Aetherspouts",
+      "quantity": 1
+    },
+    {
+      "name": "Evacuation",
+      "quantity": 1
+    },
+    {
+      "name": "Wash Out",
+      "quantity": 1
+    },
+    {
+      "name": "Curse of the Swine",
+      "quantity": 1
+    },
+    {
+      "name": "Mystical Tutor",
+      "quantity": 1
+    },
+    {
+      "name": "Merchant Scroll",
+      "quantity": 1
+    },
+    {
+      "name": "Muddle the Mixture",
+      "quantity": 1
+    },
+    {
+      "name": "High Tide",
+      "quantity": 1
+    },
+    {
+      "name": "Snap",
+      "quantity": 1
+    },
+    {
+      "name": "Ghostly Flicker",
+      "quantity": 1
+    },
+    {
+      "name": "Archaeomancer",
+      "quantity": 1
+    },
+    {
+      "name": "Mnemonic Wall",
+      "quantity": 1
+    },
+    {
+      "name": "Murmuring Mystic",
+      "quantity": 1
+    },
+    {
+      "name": "Docent of Perfection // Final Iteration",
+      "quantity": 1
+    },
+    {
+      "name": "Wavebreak Hippocamp",
+      "quantity": 1
+    },
+    {
+      "name": "Bident of Thassa",
+      "quantity": 1
+    },
+    {
+      "name": "Favorable Winds",
+      "quantity": 1
+    },
+    {
+      "name": "Reconnaissance Mission",
+      "quantity": 1
+    },
+    {
+      "name": "Keep Watch",
+      "quantity": 1
+    },
+    {
+      "name": "Mystic Sanctuary",
+      "quantity": 1
+    },
+    {
+      "name": "Myriad Landscape",
+      "quantity": 1
+    },
+    {
+      "name": "Reliquary Tower",
+      "quantity": 1
+    },
+    {
+      "name": "Lonely Sandbar",
+      "quantity": 1
+    },
+    {
+      "name": "Memorial to Genius",
+      "quantity": 1
+    },
+    {
+      "name": "Island",
+      "quantity": 35
+    }
+  ],
+  "focus": [
+    "Distinguish cantrips/filtering from net card advantage.",
+    "Do not count cost reduction as an unconditional colored mana source.",
+    "Track commander dependency for token production.",
+    "Retain a complete multiface card identity."
+  ],
+  "scenarios": [
+    {
+      "id": "remove-backup-token-engines",
+      "remove": [
+        "Murmuring Mystic",
+        "Docent of Perfection // Final Iteration"
+      ],
+      "add": [
+        {
+          "name": "Island",
+          "quantity": 2
+        }
+      ],
+      "expected": "Report increased commander dependence for token generation rather than claiming all instants/sorceries independently create tokens."
+    }
+  ]
+}

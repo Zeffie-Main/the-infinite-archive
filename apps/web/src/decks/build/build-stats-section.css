@@ -1,0 +1,223 @@
+/* Cards | Stats tab row: sticky under the top bar and any pinned top boxes. */
+.build-page {
+  --build-tabs-height: 44px;
+  --build-sticky-top: calc(var(--topbar-height, 0px) + var(--deck-panel-height, 0px));
+  /* The card preview pins below the tab row, whose measured height the deck screen publishes (#1542). */
+  --deck-preview-top: calc(var(--build-sticky-top) + var(--deck-bar-height, var(--build-tabs-height)) + 8px);
+}
+
+.build-tabs {
+  position: sticky;
+  top: var(--build-sticky-top);
+  z-index: 4;
+  display: flex;
+  gap: 4px;
+  box-sizing: border-box;
+  min-height: var(--build-tabs-height);
+  margin-block-end: 8px;
+  padding-block: 4px;
+  border-bottom: 1px solid var(--grey-34);
+  background: var(--grey-15);
+}
+
+.build-tabs-list {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 22px;
+  min-width: 0;
+  margin-inline-end: 40px;
+}
+
+/* The look of `.page-tabs`; the line under the current tab sits on the row's own bottom line. */
+.build-tab {
+  position: relative;
+  flex: 0 0 auto;
+  min-height: 36px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--grey-8e);
+  font: inherit;
+  font-weight: 600;
+  cursor: var(--cursor-pointer, pointer);
+}
+
+.build-tab:hover,
+.build-tab[aria-selected="true"] {
+  color: var(--warm-ef);
+}
+
+.build-tab[aria-selected="true"]::after {
+  position: absolute;
+  inset: auto 0 -5px;
+  height: 2px;
+  content: "";
+  background: var(--accent);
+}
+
+/* Cards and Stats keep their original left edge; the deck name follows immediately and
+   fades in once the page title scrolls away. It always reserves its width so the row
+   keeps the same layout; only opacity and visibility change. */
+.build-tabs-deck-name {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  align-self: center;
+  overflow: hidden;
+  color: var(--grey-c9);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.build-tabs-deck-name.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+.build-tabs-details {
+  flex: 0 1 auto;
+  min-width: 0;
+  margin-inline-start: 0.9rem;
+  align-self: center;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.build-tabs-details.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+.build-tabs-details .deck-validation-line {
+  white-space: nowrap;
+}
+@media (max-width: 600px) {
+  .build-tabs-details .deck-price-summary,
+  .build-tabs-details .deck-validation-separator,
+  .build-tabs-details .deck-validation-bracket,
+  .build-tabs-details .deck-bracket-popover {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .build-tabs-deck-name,
+  .build-tabs-details {
+    transition:
+      opacity 150ms ease,
+      visibility 0s linear 150ms;
+  }
+  .build-tabs-deck-name.is-visible,
+  .build-tabs-details.is-visible {
+    transition:
+      opacity 150ms ease,
+      visibility 0s;
+  }
+}
+
+.build-tab:focus-visible,
+.build-stats-section :is(h2, [tabindex="-1"]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Programmatic focus lands on these sections; a ring around the whole page area would only be noise. */
+.build-workspace:focus,
+.build-stats-section:focus {
+  outline: none;
+}
+
+.build-workspace,
+.build-stats-section,
+.build-stats-panel {
+  scroll-margin-top: calc(var(--build-sticky-top) + var(--build-tabs-height) + 8px);
+}
+
+.build-stats-section {
+  margin-block-start: 24px;
+  padding-block-start: 8px;
+  border-top: 1px solid var(--grey-34);
+}
+
+.build-stats-section > h2 {
+  margin-block: 0 8px;
+}
+
+.deck-stats.build-stats-panels {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  align-items: start;
+}
+
+.build-stats-panel {
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--grey-70);
+  border-radius: var(--radius-tile);
+  background: var(--grey-20);
+  font-size: var(--text-label);
+  overflow-wrap: anywhere;
+}
+
+.build-stats-panel p {
+  margin: 0.25em 0;
+}
+
+/* One shared description line under a Stats box heading; the rest of the box reads below it. */
+.build-stats-panel .build-stats-subtitle {
+  margin-block: 0.15em 0.5em;
+  color: var(--grey-c9);
+  font-size: var(--text-label);
+}
+
+.build-stats-panel h3 {
+  margin: 0.5em 0 0.25em;
+  font-size: var(--text-label);
+  /* Keep subheadings bold now the box body reads at normal weight (#1407). */
+  font-weight: 600;
+}
+
+.deck-stats .build-stats-panel ul {
+  list-style: disc;
+  padding-inline-start: 1em;
+}
+
+.deck-stats .build-stats-panel ul ul {
+  margin-block-start: 0.25em;
+}
+
+.deck-stats .build-stats-panel ol {
+  list-style: none;
+  padding: 0;
+}
+
+/* Bracket counts are plain rows; a row with names opens like the token disclosures. */
+.deck-stats .build-stats-panel .build-bracket-counts {
+  padding-inline-start: 0;
+  list-style: none;
+}
+.build-bracket-counts {
+  /* Chromium's disclosure marker measures 1.06em at the row text size (#1433). */
+  --build-bracket-marker: 1.06em;
+  margin-block-start: 0.25em;
+}
+.build-bracket-count-disclosure summary {
+  cursor: var(--cursor-pointer, pointer);
+}
+/* A plain row has no marker, so pad it to where a summary's text starts. */
+.build-bracket-count-line:not(summary) {
+  padding-inline-start: var(--build-bracket-marker);
+}
+.deck-stats .build-stats-panel .build-bracket-count-names {
+  margin-block: 2px 6px;
+  /* One more list level in than the row text above it. */
+  padding-inline-start: calc(1em + var(--build-bracket-marker));
+  list-style: disc;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+/* The search row stays first, exactly where it sits outside Build mode; the tab row sticks under it. */
+.build-page > .build-bar {
+  margin-block-end: 8px;
+}

@@ -1,0 +1,306 @@
+[
+  {
+    "name": "Secluded Courtyard",
+    "oracle_id": "79ba18fd-f184-43c1-86df-56ee18ce806c",
+    "oracle_text": "As this land enters, choose a creature type.\n{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type or activate an ability of a creature source of the chosen type.",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "C",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Unclaimed Territory",
+    "oracle_id": "584b15f2-6ae9-413a-8b8d-9244dbea4878",
+    "oracle_text": "As this land enters, choose a creature type.\n{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type.",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "C",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Abundant Countryside",
+    "oracle_id": "e3eb6f90-ccfc-41e7-bff6-0b378226bc7e",
+    "oracle_text": "{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a creature spell.\n{6}, {T}: Create a 1/1 colorless Shapeshifter creature token with changeling. (It's every creature type.)",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "C",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Primal Beyond",
+    "oracle_id": "541744d9-449d-420a-a5a1-2fffba18450f",
+    "oracle_text": "As this land enters, you may reveal an Elemental card from your hand. If you don't, this land enters tapped.\n{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast an Elemental spell or activate an ability of an Elemental.",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "C",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Ancient Ziggurat",
+    "oracle_id": "0baabe39-72ae-47bd-a095-cbf7eb8a6361",
+    "oracle_text": "{T}: Add one mana of any color. Spend this mana only to cast a creature spell.",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Haven of the Spirit Dragon",
+    "oracle_id": "acc9c16a-5e72-43bd-87e1-56a16aa892f5",
+    "oracle_text": "{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a Dragon creature spell.\n{2}, {T}, Sacrifice this land: Return target Dragon creature card or Ugin planeswalker card from your graveyard to your hand.",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "C",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Plaza of Heroes",
+    "oracle_id": "9c58d241-4d9f-4b46-b8ee-f4587f9acfd6",
+    "oracle_text": "{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a legendary spell.\n{T}: Add one mana of any color among legendary permanents you control.\n{3}, {T}, Exile this land: Target legendary creature gains hexproof and indestructible until end of turn.",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "C",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Avengers Tower",
+    "oracle_id": "c5fc8e7c-a87e-4586-a13c-d30e0a3aafbf",
+    "oracle_text": "{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a Hero spell or to activate an ability of a Hero source.\n{4}, {T}: Look at the top three cards of your library. You may reveal a Hero card from among them and put it into your hand. Put the rest on the bottom of your library in any order.",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "C",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Villainous Hideout",
+    "oracle_id": "cd2888aa-71f3-47ee-ba33-7bb95d5bc836",
+    "oracle_text": "{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a Villain spell or to activate an ability of a Villain source.\n{3}, {T}: Target Villain you control connives. Activate only as a sorcery. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on that creature.)",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "C",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Turtle Lair",
+    "oracle_id": "eb002bbc-08df-4bf0-bea3-46494ad261b6",
+    "oracle_text": "{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a Ninja or Turtle spell.\n{3}, {T}: Target Ninja or Turtle can't be blocked this turn.",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "C",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Gallifrey Council Chamber",
+    "oracle_id": "26e4b49e-77e7-41d9-94c5-924669a82591",
+    "oracle_text": "When Gallifrey Council Chamber enters, surveil 1. (Look at the top card of your library. You may put that card into your graveyard.)\n{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a Time Lord or Alien spell or activate an ability of a Time Lord or Alien.",
+    "type_line": "Legendary Land",
+    "produced_mana": [
+      "B",
+      "C",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Reflecting Pool",
+    "oracle_id": "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+    "oracle_text": "{T}: Add one mana of any type that a land you control could produce.",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Cactus Preserve",
+    "oracle_id": "8da29533-f389-4bc2-ab9b-b469f893a362",
+    "oracle_text": "This land enters tapped.\n{T}: Add one mana of any type that a land you control could produce.\n{3}: Until end of turn, this land becomes an X/X green Plant creature with reach, where X is the greatest mana value among your commanders. It's still a land.",
+    "type_line": "Land — Desert",
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Gond Gate",
+    "oracle_id": "4306938b-c0db-4e63-a4fb-61628e5ff41f",
+    "oracle_text": "Gates you control enter untapped.\n{T}: Add {C}.\n{T}: Add one mana of any color that a Gate you control could produce.",
+    "type_line": "Land — Gate",
+    "produced_mana": [
+      "B",
+      "C",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Plaza of Harmony",
+    "oracle_id": "5ff1d6d8-8cea-4a25-90d9-b575f4c99bc8",
+    "oracle_text": "When this land enters, if you control two or more Gates, you gain 3 life.\n{T}: Add {C}.\n{T}: Add one mana of any type that a Gate you control could produce.",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "C",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "The World Tree",
+    "oracle_id": "3437d504-bf62-4c27-b15f-f6330182ff7e",
+    "oracle_text": "This land enters tapped.\n{T}: Add {G}.\nAs long as you control six or more lands, lands you control have \"{T}: Add one mana of any color.\"\n{W}{W}{U}{U}{B}{B}{R}{R}{G}{G}, {T}, Sacrifice this land: Search your library for any number of God cards, put them onto the battlefield, then shuffle.",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "G",
+      "R",
+      "U",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Tainted Wood",
+    "oracle_id": "fa6d05a1-3df4-4751-b1a0-8d9693faec73",
+    "oracle_text": "{T}: Add {C}.\n{T}: Add {B} or {G}. Activate only if you control a Swamp.",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "C",
+      "G"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Tainted Field",
+    "oracle_id": "439de49b-1091-4688-9ffb-80a025df31c2",
+    "oracle_text": "{T}: Add {C}.\n{T}: Add {W} or {B}. Activate only if you control a Swamp.",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "C",
+      "W"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Tainted Peak",
+    "oracle_id": "b2bae7fc-0668-4b34-9cd6-0d80aea52275",
+    "oracle_text": "{T}: Add {C}.\n{T}: Add {B} or {R}. Activate only if you control a Swamp.",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "C",
+      "R"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  },
+  {
+    "name": "Tainted Isle",
+    "oracle_id": "0222414f-98b5-458a-a0fd-831a66cd8b07",
+    "oracle_text": "{T}: Add {C}.\n{T}: Add {U} or {B}. Activate only if you control a Swamp.",
+    "type_line": "Land",
+    "produced_mana": [
+      "B",
+      "C",
+      "U"
+    ],
+    "cmc": 0,
+    "mana_cost": ""
+  }
+]

@@ -1,0 +1,10 @@
+pfirpfel/commander-decks reference decks
+Source: https://github.com/pfirpfel/commander-decks
+Credit: Michael Kuenzli
+Used by: The Infinite Archive installer's deck-builder reference decks (bundled deck-kit/)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/
+
+Changes: the deck lists were parsed into commander names, card names and quantities, and
+bundled with the MTGJSON official precon references. The credit is also shown in the app's
+Settings > About section.

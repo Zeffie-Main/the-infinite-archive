@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "oracleId": "10000000-0000-4000-8000-000000000001",
+  "name": "Fixture Dawn // Fixture Dusk",
+  "layout": "transform",
+  "colorIdentity": ["W", "B"],
+  "faces": [
+    {
+      "faceIndex": 0,
+      "name": "Fixture Dawn",
+      "manaCost": { "state": "known", "value": "{2}{W}" },
+      "typeLine": { "state": "known", "value": "Creature — Fixture" },
+      "oracleText": { "state": "known", "value": "Synthetic fixture text." },
+      "colors": { "state": "known", "value": ["W"] },
+      "power": { "state": "known", "value": "2" },
+      "toughness": { "state": "known", "value": "2" },
+      "loyalty": { "state": "unknown", "reason": "not-applicable" },
+      "defense": { "state": "unknown", "reason": "not-applicable" }
+    },
+    {
+      "faceIndex": 1,
+      "name": "Fixture Dusk",
+      "manaCost": { "state": "unknown", "reason": "not-applicable" },
+      "typeLine": { "state": "known", "value": "Creature — Fixture" },
+      "oracleText": { "state": "known", "value": "Synthetic reverse-face fixture text." },
+      "colors": { "state": "known", "value": ["B"] },
+      "power": { "state": "known", "value": "4" },
+      "toughness": { "state": "known", "value": "4" },
+      "loyalty": { "state": "unknown", "reason": "not-applicable" },
+      "defense": { "state": "unknown", "reason": "not-applicable" }
+    }
+  ],
+  "source": {
+    "schemaVersion": 1,
+    "snapshotId": "30000000-0000-4000-8000-000000000001",
+    "provider": "fixture",
+    "feed": "authored-card-contracts",
+    "providerUpdatedAt": { "state": "unknown", "reason": "not-applicable" },
+    "retrievedAt": "2026-09-12T00:00:00-04:00",
+    "contentSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "sourceSchema": "fixture-v1"
+  }
+}

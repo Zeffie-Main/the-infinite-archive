@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "profileId": "modern-2026-09-25-v1",
+  "format": "modern-paper",
+  "effectiveDate": "2026-09-25",
+  "updatePolicy": "new-profile-on-source-change",
+  "deckSize": {
+    "state": "known",
+    "value": {
+      "min": 60,
+      "max": null
+    }
+  },
+  "copyLimit": {
+    "state": "known",
+    "value": 4
+  },
+  "sideboard": {
+    "state": "known",
+    "value": {
+      "kind": "allowed",
+      "maximum": 15
+    }
+  },
+  "sources": [
+    {
+      "kind": "comprehensive-rules",
+      "url": "https://media.wizards.com/2026/downloads/MagicCompRules%2020260925.txt",
+      "retrievedAt": "2026-09-26T01:41:00.327Z",
+      "declaredEffectiveDate": "2026-09-25",
+      "contentSha256": "8d860e451f20f38865b725b42d82feb714c725373dd8f3b32b8652b3eeb070ca"
+    }
+  ],
+  "bannedEnglishNames": [],
+  "conditionalRestrictions": []
+}

@@ -1,0 +1,10 @@
+{
+  "format": "archive-upstream-notice-v1",
+  "name": "drizzle-orm",
+  "version": "0.45.2",
+  "repositoryCommit": "273c78071d4841b497f5144734b38294df7ec64b",
+  "sourceUrl": "https://raw.githubusercontent.com/drizzle-team/drizzle-orm/273c78071d4841b497f5144734b38294df7ec64b/LICENSE",
+  "licenseSha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "reason": "Published package has an Apache-2.0 declaration but no root license file; supplement with exact upstream 0.45.2 tag license bytes.",
+  "distributionClearance": false
+}

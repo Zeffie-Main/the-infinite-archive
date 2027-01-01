@@ -1,0 +1,1034 @@
+{
+  "schema_version": 1,
+  "rule_version": "bounded-effects-1",
+  "reviewer": "GPT-6.1 implementation agent (bounded corpus; Main review pending)",
+  "date": "2026-11-15",
+  "source": "Scryfall Oracle bulk data updated 2026-11-15T22:02:06.940+00:00; public facts read from current local cards.json. Exact snapshots retained for audit, not as a live data source.",
+  "cards": [
+    {
+      "oracle_id": "054a0193-861e-4644-ab0a-8aa33407abc8",
+      "name": "Kor Skyfisher",
+      "facts": {
+        "oracle_id": "054a0193-861e-4644-ab0a-8aa33407abc8",
+        "name": "Kor Skyfisher",
+        "mana_cost": "{1}{W}",
+        "cmc": 2,
+        "type_line": "Creature — Kor Soldier",
+        "oracle_text": "Flying\nWhen this creature enters, return a permanent you control to its owner's hand.",
+        "produced_mana": null,
+        "color_identity": [
+          "W"
+        ],
+        "layout": "normal",
+        "layouts": null,
+        "faces": null
+      },
+      "facts_hash": "9655935ef61f28d667ae496414c745c91627ab167cc81deb318439818ce9e4ef",
+      "reviewed_hooks": [
+        "leaves-play",
+        "unblocked-attacker",
+        "creature-type",
+        "treasure"
+      ],
+      "coverage": "partial",
+      "effects": [
+        {
+          "id": "oracle_text:1",
+          "face": null,
+          "ability_index": 1,
+          "mode_index": null,
+          "evidence": {
+            "field": "oracle_text",
+            "ability": {
+              "start": 7,
+              "end": 85,
+              "text": "When this creature enters, return a permanent you control to its owner's hand."
+            },
+            "clause": {
+              "start": 7,
+              "end": 85,
+              "text": "When this creature enters, return a permanent you control to its owner's hand."
+            }
+          },
+          "ability": {
+            "kind": "triggered",
+            "cost": null,
+            "timing": null
+          },
+          "choices": [
+            "Choose a permanent you control to return."
+          ],
+          "conditions": [
+            "Kor Skyfisher must enter; choose a creature you control for the creature-leaves hook."
+          ],
+          "outputs": [
+            {
+              "kind": "movement",
+              "description": "Return a permanent you control to its owner's hand."
+            }
+          ],
+          "roles": [
+            "enabler",
+            "producer"
+          ],
+          "produces": [
+            {
+              "kind": "leaves-play",
+              "value": "bounce-creature"
+            }
+          ],
+          "consumes": [],
+          "provenance": {
+            "source": "Scryfall Oracle bulk 2026-11-15; oracle_id 054a0193-861e-4644-ab0a-8aa33407abc8; exact facts snapshot in this row",
+            "rule_version": "bounded-effects-1",
+            "method": "curated"
+          },
+          "review_state": "reviewed",
+          "confidence": "reviewed"
+        }
+      ]
+    },
+    {
+      "oracle_id": "185e34f0-60ae-4b07-94ac-96cef11b1604",
+      "name": "Vela the Night-Clad",
+      "facts": {
+        "oracle_id": "185e34f0-60ae-4b07-94ac-96cef11b1604",
+        "name": "Vela the Night-Clad",
+        "mana_cost": "{4}{U}{B}",
+        "cmc": 6,
+        "type_line": "Legendary Creature — Human Wizard",
+        "oracle_text": "Intimidate (This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)\nOther creatures you control have intimidate.\nWhenever Vela or another creature you control leaves the battlefield, each opponent loses 1 life.",
+        "produced_mana": null,
+        "color_identity": [
+          "B",
+          "U"
+        ],
+        "layout": "normal",
+        "layouts": null,
+        "faces": null
+      },
+      "facts_hash": "1ece4019adec54b9609a37346fef05c832e1572d3f1e1e3a9df874d3d0566239",
+      "reviewed_hooks": [
+        "leaves-play",
+        "unblocked-attacker",
+        "creature-type",
+        "treasure"
+      ],
+      "coverage": "partial",
+      "effects": [
+        {
+          "id": "oracle_text:2",
+          "face": null,
+          "ability_index": 2,
+          "mode_index": null,
+          "evidence": {
+            "field": "oracle_text",
+            "ability": {
+              "start": 163,
+              "end": 260,
+              "text": "Whenever Vela or another creature you control leaves the battlefield, each opponent loses 1 life."
+            },
+            "clause": {
+              "start": 163,
+              "end": 260,
+              "text": "Whenever Vela or another creature you control leaves the battlefield, each opponent loses 1 life."
+            }
+          },
+          "ability": {
+            "kind": "triggered",
+            "cost": null,
+            "timing": null
+          },
+          "choices": [],
+          "conditions": [
+            "Vela or another creature you control must leave the battlefield."
+          ],
+          "outputs": [
+            {
+              "kind": "life",
+              "description": "Each opponent loses 1 life."
+            }
+          ],
+          "roles": [
+            "payoff"
+          ],
+          "produces": [],
+          "consumes": [
+            {
+              "kind": "leaves-play",
+              "value": "any-creature"
+            }
+          ],
+          "provenance": {
+            "source": "Scryfall Oracle bulk 2026-11-15; oracle_id 185e34f0-60ae-4b07-94ac-96cef11b1604; exact facts snapshot in this row",
+            "rule_version": "bounded-effects-1",
+            "method": "curated"
+          },
+          "review_state": "reviewed",
+          "confidence": "reviewed"
+        }
+      ]
+    },
+    {
+      "oracle_id": "310f141c-7f37-4729-aed6-dd9c09db448d",
+      "name": "Blood Artist",
+      "facts": {
+        "oracle_id": "310f141c-7f37-4729-aed6-dd9c09db448d",
+        "name": "Blood Artist",
+        "mana_cost": "{1}{B}",
+        "cmc": 2,
+        "type_line": "Creature — Vampire",
+        "oracle_text": "Whenever this creature or another creature dies, target player loses 1 life and you gain 1 life.",
+        "produced_mana": null,
+        "color_identity": [
+          "B"
+        ],
+        "layout": "normal",
+        "layouts": null,
+        "faces": null
+      },
+      "facts_hash": "0e3db93f76143b9aad51469f17cdf542e8a0ed84f91300f1ef7850264b97b5a8",
+      "reviewed_hooks": [
+        "leaves-play",
+        "unblocked-attacker",
+        "creature-type",
+        "treasure"
+      ],
+      "coverage": "partial",
+      "effects": [
+        {
+          "id": "oracle_text:0",
+          "face": null,
+          "ability_index": 0,
+          "mode_index": null,
+          "evidence": {
+            "field": "oracle_text",
+            "ability": {
+              "start": 0,
+              "end": 96,
+              "text": "Whenever this creature or another creature dies, target player loses 1 life and you gain 1 life."
+            },
+            "clause": {
+              "start": 0,
+              "end": 96,
+              "text": "Whenever this creature or another creature dies, target player loses 1 life and you gain 1 life."
+            }
+          },
+          "ability": {
+            "kind": "triggered",
+            "cost": null,
+            "timing": null
+          },
+          "choices": [
+            "Choose target player."
+          ],
+          "conditions": [
+            "This creature or another creature must die; returning a creature to hand does not satisfy this."
+          ],
+          "outputs": [
+            {
+              "kind": "life",
+              "description": "Target player loses 1 life and you gain 1 life."
+            }
+          ],
+          "roles": [
+            "payoff"
+          ],
+          "produces": [],
+          "consumes": [
+            {
+              "kind": "leaves-play",
+              "value": "death-creature"
+            }
+          ],
+          "provenance": {
+            "source": "Scryfall Oracle bulk 2026-11-15; oracle_id 310f141c-7f37-4729-aed6-dd9c09db448d; exact facts snapshot in this row",
+            "rule_version": "bounded-effects-1",
+            "method": "curated"
+          },
+          "review_state": "reviewed",
+          "confidence": "reviewed"
+        }
+      ]
+    },
+    {
+      "oracle_id": "3378fef3-4d8c-4d9e-a338-4abb6f70d410",
+      "name": "Aqueous Form",
+      "facts": {
+        "oracle_id": "3378fef3-4d8c-4d9e-a338-4abb6f70d410",
+        "name": "Aqueous Form",
+        "mana_cost": "{U}",
+        "cmc": 1,
+        "type_line": "Enchantment — Aura",
+        "oracle_text": "Enchant creature\nEnchanted creature can't be blocked.\nWhenever enchanted creature attacks, scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+        "produced_mana": null,
+        "color_identity": [
+          "U"
+        ],
+        "layout": "normal",
+        "layouts": null,
+        "faces": null
+      },
+      "facts_hash": "f95a0094c288383254290e8c924e95ff9dab43fd31aae788062487e7ca1d2bdc",
+      "reviewed_hooks": [
+        "leaves-play",
+        "unblocked-attacker",
+        "creature-type",
+        "treasure"
+      ],
+      "coverage": "partial",
+      "effects": [
+        {
+          "id": "oracle_text:1",
+          "face": null,
+          "ability_index": 1,
+          "mode_index": null,
+          "evidence": {
+            "field": "oracle_text",
+            "ability": {
+              "start": 17,
+              "end": 53,
+              "text": "Enchanted creature can't be blocked."
+            },
+            "clause": {
+              "start": 17,
+              "end": 53,
+              "text": "Enchanted creature can't be blocked."
+            }
+          },
+          "ability": {
+            "kind": "static",
+            "cost": null,
+            "timing": null
+          },
+          "choices": [],
+          "conditions": [
+            "Aqueous Form must enchant the creature that needs to attack unblocked."
+          ],
+          "outputs": [
+            {
+              "kind": "modifier",
+              "description": "Enchanted creature can't be blocked."
+            }
+          ],
+          "roles": [
+            "enabler"
+          ],
+          "produces": [
+            {
+              "kind": "unblocked-attacker",
+              "value": "grant"
+            }
+          ],
+          "consumes": [],
+          "provenance": {
+            "source": "Scryfall Oracle bulk 2026-11-15; oracle_id 3378fef3-4d8c-4d9e-a338-4abb6f70d410; exact facts snapshot in this row",
+            "rule_version": "bounded-effects-1",
+            "method": "curated"
+          },
+          "review_state": "reviewed",
+          "confidence": "reviewed"
+        }
+      ]
+    },
+    {
+      "oracle_id": "953bdefa-4639-4524-af5c-5055d1289f40",
+      "name": "Ophidian",
+      "facts": {
+        "oracle_id": "953bdefa-4639-4524-af5c-5055d1289f40",
+        "name": "Ophidian",
+        "mana_cost": "{2}{U}",
+        "cmc": 3,
+        "type_line": "Creature — Snake",
+        "oracle_text": "Whenever this creature attacks and isn't blocked, you may draw a card. If you do, this creature assigns no combat damage this turn.",
+        "produced_mana": null,
+        "color_identity": [
+          "U"
+        ],
+        "layout": "normal",
+        "layouts": null,
+        "faces": null
+      },
+      "facts_hash": "f7939757187bc049b64380b8383b4bff6967c0a50bb90c04a902edeb83d47c80",
+      "reviewed_hooks": [
+        "leaves-play",
+        "unblocked-attacker",
+        "creature-type",
+        "treasure"
+      ],
+      "coverage": "partial",
+      "effects": [
+        {
+          "id": "oracle_text:0",
+          "face": null,
+          "ability_index": 0,
+          "mode_index": null,
+          "evidence": {
+            "field": "oracle_text",
+            "ability": {
+              "start": 0,
+              "end": 131,
+              "text": "Whenever this creature attacks and isn't blocked, you may draw a card. If you do, this creature assigns no combat damage this turn."
+            },
+            "clause": {
+              "start": 0,
+              "end": 131,
+              "text": "Whenever this creature attacks and isn't blocked, you may draw a card. If you do, this creature assigns no combat damage this turn."
+            }
+          },
+          "ability": {
+            "kind": "triggered",
+            "cost": null,
+            "timing": null
+          },
+          "choices": [
+            "You may draw a card; if you do, this creature assigns no combat damage this turn."
+          ],
+          "conditions": [
+            "This creature must attack and not be blocked."
+          ],
+          "outputs": [
+            {
+              "kind": "card",
+              "description": "You may draw a card."
+            }
+          ],
+          "roles": [
+            "draw",
+            "payoff"
+          ],
+          "produces": [],
+          "consumes": [
+            {
+              "kind": "unblocked-attacker",
+              "value": "needs-self"
+            }
+          ],
+          "provenance": {
+            "source": "Scryfall Oracle bulk 2026-11-15; oracle_id 953bdefa-4639-4524-af5c-5055d1289f40; exact facts snapshot in this row",
+            "rule_version": "bounded-effects-1",
+            "method": "curated"
+          },
+          "review_state": "reviewed",
+          "confidence": "reviewed"
+        }
+      ]
+    },
+    {
+      "oracle_id": "ee334bd7-d344-4684-85c8-d0464bbaf2b4",
+      "name": "Tormented Soul",
+      "facts": {
+        "oracle_id": "ee334bd7-d344-4684-85c8-d0464bbaf2b4",
+        "name": "Tormented Soul",
+        "mana_cost": "{B}",
+        "cmc": 1,
+        "type_line": "Creature — Spirit",
+        "oracle_text": "This creature can't block and can't be blocked.",
+        "produced_mana": null,
+        "color_identity": [
+          "B"
+        ],
+        "layout": "normal",
+        "layouts": null,
+        "faces": null
+      },
+      "facts_hash": "2972a1fdfaf1986b11db680bc0bc1cd2f1117d2c2d89aab2ec057322a8887ed7",
+      "reviewed_hooks": [
+        "leaves-play",
+        "unblocked-attacker",
+        "creature-type",
+        "treasure"
+      ],
+      "coverage": "partial",
+      "effects": [
+        {
+          "id": "oracle_text:0",
+          "face": null,
+          "ability_index": 0,
+          "mode_index": null,
+          "evidence": {
+            "field": "oracle_text",
+            "ability": {
+              "start": 0,
+              "end": 47,
+              "text": "This creature can't block and can't be blocked."
+            },
+            "clause": {
+              "start": 0,
+              "end": 47,
+              "text": "This creature can't block and can't be blocked."
+            }
+          },
+          "ability": {
+            "kind": "static",
+            "cost": null,
+            "timing": null
+          },
+          "choices": [],
+          "conditions": [
+            "Both restrictions apply only to this creature; they do not make Ophidian unblockable."
+          ],
+          "outputs": [
+            {
+              "kind": "modifier",
+              "description": "This creature can't block and can't be blocked."
+            }
+          ],
+          "roles": [
+            "enabler"
+          ],
+          "produces": [
+            {
+              "kind": "unblocked-attacker",
+              "value": "self"
+            }
+          ],
+          "consumes": [],
+          "provenance": {
+            "source": "Scryfall Oracle bulk 2026-11-15; oracle_id ee334bd7-d344-4684-85c8-d0464bbaf2b4; exact facts snapshot in this row",
+            "rule_version": "bounded-effects-1",
+            "method": "curated"
+          },
+          "review_state": "reviewed",
+          "confidence": "reviewed"
+        }
+      ]
+    },
+    {
+      "oracle_id": "d0d2c45b-b6e3-4999-bdab-976e8f0d6617",
+      "name": "Dragon Fodder",
+      "facts": {
+        "oracle_id": "d0d2c45b-b6e3-4999-bdab-976e8f0d6617",
+        "name": "Dragon Fodder",
+        "mana_cost": "{1}{R}",
+        "cmc": 2,
+        "type_line": "Sorcery",
+        "oracle_text": "Create two 1/1 red Goblin creature tokens.",
+        "produced_mana": null,
+        "color_identity": [
+          "R"
+        ],
+        "layout": "normal",
+        "layouts": null,
+        "faces": null
+      },
+      "facts_hash": "9a4134bee6dce0dea5edade2c1687de8d1b7c17faea97e0dbdaffdcd8e075041",
+      "reviewed_hooks": [
+        "leaves-play",
+        "unblocked-attacker",
+        "creature-type",
+        "treasure"
+      ],
+      "coverage": "partial",
+      "effects": [
+        {
+          "id": "oracle_text:0",
+          "face": null,
+          "ability_index": 0,
+          "mode_index": null,
+          "evidence": {
+            "field": "oracle_text",
+            "ability": {
+              "start": 0,
+              "end": 42,
+              "text": "Create two 1/1 red Goblin creature tokens."
+            },
+            "clause": {
+              "start": 0,
+              "end": 42,
+              "text": "Create two 1/1 red Goblin creature tokens."
+            }
+          },
+          "ability": {
+            "kind": "spell",
+            "cost": null,
+            "timing": null
+          },
+          "choices": [],
+          "conditions": [
+            "Dragon Fodder must resolve to create the tokens."
+          ],
+          "outputs": [
+            {
+              "kind": "token",
+              "description": "Create two 1/1 red Goblin creature tokens."
+            }
+          ],
+          "roles": [
+            "producer"
+          ],
+          "produces": [
+            {
+              "kind": "creature-type",
+              "value": "Goblin"
+            }
+          ],
+          "consumes": [],
+          "provenance": {
+            "source": "Scryfall Oracle bulk 2026-11-15; oracle_id d0d2c45b-b6e3-4999-bdab-976e8f0d6617; exact facts snapshot in this row",
+            "rule_version": "bounded-effects-1",
+            "method": "curated"
+          },
+          "review_state": "reviewed",
+          "confidence": "reviewed"
+        }
+      ]
+    },
+    {
+      "oracle_id": "368b4052-174e-4458-a6e6-eaf8093aa0fe",
+      "name": "Goblin Chieftain",
+      "facts": {
+        "oracle_id": "368b4052-174e-4458-a6e6-eaf8093aa0fe",
+        "name": "Goblin Chieftain",
+        "mana_cost": "{1}{R}{R}",
+        "cmc": 3,
+        "type_line": "Creature — Goblin",
+        "oracle_text": "Haste (This creature can attack and {T} as soon as it comes under your control.)\nOther Goblin creatures you control get +1/+1 and have haste.",
+        "produced_mana": null,
+        "color_identity": [
+          "R"
+        ],
+        "layout": "normal",
+        "layouts": null,
+        "faces": null
+      },
+      "facts_hash": "955ed208937116393465c9a3eb645955931382d118054daca80712c56fdc2822",
+      "reviewed_hooks": [
+        "leaves-play",
+        "unblocked-attacker",
+        "creature-type",
+        "treasure"
+      ],
+      "coverage": "partial",
+      "effects": [
+        {
+          "id": "oracle_text:1",
+          "face": null,
+          "ability_index": 1,
+          "mode_index": null,
+          "evidence": {
+            "field": "oracle_text",
+            "ability": {
+              "start": 81,
+              "end": 141,
+              "text": "Other Goblin creatures you control get +1/+1 and have haste."
+            },
+            "clause": {
+              "start": 81,
+              "end": 141,
+              "text": "Other Goblin creatures you control get +1/+1 and have haste."
+            }
+          },
+          "ability": {
+            "kind": "static",
+            "cost": null,
+            "timing": null
+          },
+          "choices": [],
+          "conditions": [
+            "Goblin Chieftain must be on the battlefield; it buffs only other Goblin creatures you control."
+          ],
+          "outputs": [
+            {
+              "kind": "modifier",
+              "description": "Other Goblin creatures you control get +1/+1 and have haste."
+            }
+          ],
+          "roles": [
+            "payoff"
+          ],
+          "produces": [],
+          "consumes": [
+            {
+              "kind": "creature-type",
+              "value": "Goblin"
+            }
+          ],
+          "provenance": {
+            "source": "Scryfall Oracle bulk 2026-11-15; oracle_id 368b4052-174e-4458-a6e6-eaf8093aa0fe; exact facts snapshot in this row",
+            "rule_version": "bounded-effects-1",
+            "method": "curated"
+          },
+          "review_state": "reviewed",
+          "confidence": "reviewed"
+        }
+      ]
+    },
+    {
+      "oracle_id": "6e2c2423-d854-4478-99e6-64f29851f026",
+      "name": "Elvish Archdruid",
+      "facts": {
+        "oracle_id": "6e2c2423-d854-4478-99e6-64f29851f026",
+        "name": "Elvish Archdruid",
+        "mana_cost": "{1}{G}{G}",
+        "cmc": 3,
+        "type_line": "Creature — Elf Druid",
+        "oracle_text": "Other Elf creatures you control get +1/+1.\n{T}: Add {G} for each Elf you control.",
+        "produced_mana": [
+          "G"
+        ],
+        "color_identity": [
+          "G"
+        ],
+        "layout": "normal",
+        "layouts": null,
+        "faces": null
+      },
+      "facts_hash": "b7d0be687343bd3d163f27468b0ded8eb7a3dd7aab32e71cb4dffcd9ffb476d2",
+      "reviewed_hooks": [
+        "leaves-play",
+        "unblocked-attacker",
+        "creature-type",
+        "treasure"
+      ],
+      "coverage": "partial",
+      "effects": [
+        {
+          "id": "oracle_text:0",
+          "face": null,
+          "ability_index": 0,
+          "mode_index": null,
+          "evidence": {
+            "field": "oracle_text",
+            "ability": {
+              "start": 0,
+              "end": 42,
+              "text": "Other Elf creatures you control get +1/+1."
+            },
+            "clause": {
+              "start": 0,
+              "end": 42,
+              "text": "Other Elf creatures you control get +1/+1."
+            }
+          },
+          "ability": {
+            "kind": "static",
+            "cost": null,
+            "timing": null
+          },
+          "choices": [],
+          "conditions": [
+            "Elvish Archdruid must be on the battlefield; only other Elf creatures you control qualify."
+          ],
+          "outputs": [
+            {
+              "kind": "modifier",
+              "description": "Other Elf creatures you control get +1/+1."
+            }
+          ],
+          "roles": [
+            "payoff"
+          ],
+          "produces": [],
+          "consumes": [
+            {
+              "kind": "creature-type",
+              "value": "Elf"
+            }
+          ],
+          "provenance": {
+            "source": "Scryfall Oracle bulk 2026-11-15; oracle_id 6e2c2423-d854-4478-99e6-64f29851f026; exact facts snapshot in this row",
+            "rule_version": "bounded-effects-1",
+            "method": "curated"
+          },
+          "review_state": "reviewed",
+          "confidence": "reviewed"
+        }
+      ]
+    },
+    {
+      "oracle_id": "235bf0ba-658c-463f-b112-7478ba27bd7b",
+      "name": "Captain Lannery Storm",
+      "facts": {
+        "oracle_id": "235bf0ba-658c-463f-b112-7478ba27bd7b",
+        "name": "Captain Lannery Storm",
+        "mana_cost": "{2}{R}",
+        "cmc": 3,
+        "type_line": "Legendary Creature — Human Pirate",
+        "oracle_text": "Haste\nWhenever Captain Lannery Storm attacks, create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")\nWhenever you sacrifice a Treasure, Captain Lannery Storm gets +1/+0 until end of turn.",
+        "produced_mana": [
+          "B",
+          "G",
+          "R",
+          "U",
+          "W"
+        ],
+        "color_identity": [
+          "R"
+        ],
+        "layout": "normal",
+        "layouts": null,
+        "faces": null
+      },
+      "facts_hash": "aa8601c461d7a7c16d0de5cd651b5e3323ae879a23fb139f592081b1e0b7108f",
+      "reviewed_hooks": [
+        "leaves-play",
+        "unblocked-attacker",
+        "creature-type",
+        "treasure"
+      ],
+      "coverage": "partial",
+      "effects": [
+        {
+          "id": "oracle_text:1",
+          "face": null,
+          "ability_index": 1,
+          "mode_index": null,
+          "evidence": {
+            "field": "oracle_text",
+            "ability": {
+              "start": 6,
+              "end": 150,
+              "text": "Whenever Captain Lannery Storm attacks, create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")"
+            },
+            "clause": {
+              "start": 6,
+              "end": 150,
+              "text": "Whenever Captain Lannery Storm attacks, create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")"
+            }
+          },
+          "ability": {
+            "kind": "triggered",
+            "cost": null,
+            "timing": null
+          },
+          "choices": [],
+          "conditions": [
+            "Captain Lannery Storm must attack."
+          ],
+          "outputs": [
+            {
+              "kind": "token",
+              "description": "Create a Treasure token."
+            }
+          ],
+          "roles": [
+            "producer",
+            "ramp"
+          ],
+          "produces": [
+            {
+              "kind": "treasure",
+              "value": "available"
+            }
+          ],
+          "consumes": [],
+          "provenance": {
+            "source": "Scryfall Oracle bulk 2026-11-15; oracle_id 235bf0ba-658c-463f-b112-7478ba27bd7b; exact facts snapshot in this row",
+            "rule_version": "bounded-effects-1",
+            "method": "curated"
+          },
+          "review_state": "reviewed",
+          "confidence": "reviewed"
+        },
+        {
+          "id": "oracle_text:2",
+          "face": null,
+          "ability_index": 2,
+          "mode_index": null,
+          "evidence": {
+            "field": "oracle_text",
+            "ability": {
+              "start": 151,
+              "end": 237,
+              "text": "Whenever you sacrifice a Treasure, Captain Lannery Storm gets +1/+0 until end of turn."
+            },
+            "clause": {
+              "start": 151,
+              "end": 237,
+              "text": "Whenever you sacrifice a Treasure, Captain Lannery Storm gets +1/+0 until end of turn."
+            }
+          },
+          "ability": {
+            "kind": "triggered",
+            "cost": null,
+            "timing": null
+          },
+          "choices": [],
+          "conditions": [
+            "You must sacrifice a Treasure."
+          ],
+          "outputs": [
+            {
+              "kind": "modifier",
+              "description": "Captain Lannery Storm gets +1/+0 until end of turn."
+            }
+          ],
+          "roles": [
+            "payoff"
+          ],
+          "produces": [],
+          "consumes": [
+            {
+              "kind": "treasure",
+              "value": "sacrificed"
+            }
+          ],
+          "provenance": {
+            "source": "Scryfall Oracle bulk 2026-11-15; oracle_id 235bf0ba-658c-463f-b112-7478ba27bd7b; exact facts snapshot in this row",
+            "rule_version": "bounded-effects-1",
+            "method": "curated"
+          },
+          "review_state": "reviewed",
+          "confidence": "reviewed"
+        }
+      ]
+    },
+    {
+      "oracle_id": "f2f09757-1931-47c0-a5f0-39280445489d",
+      "name": "Gilded Goose",
+      "facts": {
+        "oracle_id": "f2f09757-1931-47c0-a5f0-39280445489d",
+        "name": "Gilded Goose",
+        "mana_cost": "{G}",
+        "cmc": 1,
+        "type_line": "Creature — Bird",
+        "oracle_text": "Flying\nWhen this creature enters, create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\n{1}{G}, {T}: Create a Food token.\n{T}, Sacrifice a Food: Add one mana of any color.",
+        "produced_mana": [
+          "B",
+          "G",
+          "R",
+          "U",
+          "W"
+        ],
+        "color_identity": [
+          "G"
+        ],
+        "layout": "normal",
+        "layouts": null,
+        "faces": null
+      },
+      "facts_hash": "f018294b564851d028bd9e7cc9d647701ed428c55144474afafb6daee20b4dd7",
+      "reviewed_hooks": [
+        "leaves-play",
+        "unblocked-attacker",
+        "creature-type",
+        "treasure"
+      ],
+      "coverage": "partial",
+      "effects": [
+        {
+          "id": "oracle_text:1",
+          "face": null,
+          "ability_index": 1,
+          "mode_index": null,
+          "evidence": {
+            "field": "oracle_text",
+            "ability": {
+              "start": 7,
+              "end": 129,
+              "text": "When this creature enters, create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")"
+            },
+            "clause": {
+              "start": 7,
+              "end": 129,
+              "text": "When this creature enters, create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")"
+            }
+          },
+          "ability": {
+            "kind": "triggered",
+            "cost": null,
+            "timing": null
+          },
+          "choices": [],
+          "conditions": [
+            "This creature must enter; the token is Food, not Treasure."
+          ],
+          "outputs": [
+            {
+              "kind": "token",
+              "description": "Create a Food token."
+            }
+          ],
+          "roles": [
+            "producer"
+          ],
+          "produces": [],
+          "consumes": [],
+          "provenance": {
+            "source": "Scryfall Oracle bulk 2026-11-15; oracle_id f2f09757-1931-47c0-a5f0-39280445489d; exact facts snapshot in this row",
+            "rule_version": "bounded-effects-1",
+            "method": "curated"
+          },
+          "review_state": "reviewed",
+          "confidence": "reviewed"
+        }
+      ]
+    },
+    {
+      "oracle_id": "05079479-86a6-4041-a395-83d325b6ddb7",
+      "name": "Treasure Hunt",
+      "facts": {
+        "oracle_id": "05079479-86a6-4041-a395-83d325b6ddb7",
+        "name": "Treasure Hunt",
+        "mana_cost": "{1}{U}",
+        "cmc": 2,
+        "type_line": "Sorcery",
+        "oracle_text": "Reveal cards from the top of your library until you reveal a nonland card, then put all cards revealed this way into your hand.",
+        "produced_mana": null,
+        "color_identity": [
+          "U"
+        ],
+        "layout": "normal",
+        "layouts": null,
+        "faces": null
+      },
+      "facts_hash": "eb0799b713a1656c5acbdda64525bf33f5bfee378e19cc17834c93a59a658a4a",
+      "reviewed_hooks": [
+        "leaves-play",
+        "unblocked-attacker",
+        "creature-type",
+        "treasure"
+      ],
+      "coverage": "partial",
+      "effects": [
+        {
+          "id": "oracle_text:0",
+          "face": null,
+          "ability_index": 0,
+          "mode_index": null,
+          "evidence": {
+            "field": "oracle_text",
+            "ability": {
+              "start": 0,
+              "end": 127,
+              "text": "Reveal cards from the top of your library until you reveal a nonland card, then put all cards revealed this way into your hand."
+            },
+            "clause": {
+              "start": 0,
+              "end": 127,
+              "text": "Reveal cards from the top of your library until you reveal a nonland card, then put all cards revealed this way into your hand."
+            }
+          },
+          "ability": {
+            "kind": "spell",
+            "cost": null,
+            "timing": null
+          },
+          "choices": [],
+          "conditions": [
+            "Treasure Hunt must resolve; its name does not mean it creates Treasure."
+          ],
+          "outputs": [
+            {
+              "kind": "card",
+              "description": "Put the revealed cards into your hand."
+            }
+          ],
+          "roles": [
+            "draw"
+          ],
+          "produces": [],
+          "consumes": [],
+          "provenance": {
+            "source": "Scryfall Oracle bulk 2026-11-15; oracle_id 05079479-86a6-4041-a395-83d325b6ddb7; exact facts snapshot in this row",
+            "rule_version": "bounded-effects-1",
+            "method": "curated"
+          },
+          "review_state": "reviewed",
+          "confidence": "reviewed"
+        }
+      ]
+    }
+  ]
+}

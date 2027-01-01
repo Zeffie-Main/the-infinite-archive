@@ -1,0 +1,441 @@
+.collection-import-panel {
+  display: contents;
+}
+
+/* ManaBox-style Import overlay: roughly square, actions grouped bottom right. */
+.sheet.collection-import-sheet {
+  width: min(30rem, calc(var(--layout-viewport-width) - 1.5rem));
+  min-height: min(28rem, calc(var(--layout-viewport-dynamic-height) - 1.5rem));
+  display: flex;
+  flex-direction: column;
+}
+
+.collection-import-sheet .sheet-title {
+  text-align: left;
+  margin-bottom: 0.75rem;
+}
+
+.collection-import-sheet .collection-import-form {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.collection-import-sheet .collection-import-stage {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.collection-import-sheet .collection-import-input-block {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.collection-import-sheet .collection-import-input-block textarea {
+  flex: 1 1 auto;
+  min-height: 12rem;
+  max-height: none;
+  resize: none;
+}
+
+.collection-import-link {
+  min-height: 32px;
+  padding: 4px 6px;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  font-size: var(--text-label);
+  text-decoration: underline;
+  cursor: var(--cursor-pointer, pointer);
+}
+
+.collection-import-link:disabled {
+  opacity: 0.55;
+  cursor: var(--cursor-default, default);
+}
+
+.collection-import-link:focus-visible,
+.collection-import-file-control:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.collection-import-stage-spacer {
+  flex: 1 1 auto;
+}
+
+/* The region owns collapse. Its hidden attribute must win over any layout rule
+   so a collapsed panel can never remain visible or focusable. */
+.collection-import-region {
+  min-width: 0;
+}
+
+.collection-import-region[hidden] {
+  display: none;
+}
+
+.collection-import-pending {
+  color: var(--accent-text-soft);
+  font-size: var(--text-small);
+  line-height: 1.4;
+}
+
+.collection-notice-text {
+  white-space: pre-line;
+}
+
+.collection-import-form,
+.collection-import-stage {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+
+.collection-import-mode {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  align-items: center;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.collection-import-mode label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  color: var(--grey-be);
+  font-size: var(--text-label);
+}
+
+.collection-import-mode input,
+.warning-check input {
+  accent-color: var(--accent);
+}
+
+.collection-import-input-block {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+.collection-import-input-block > label {
+  color: var(--accent-text-soft);
+  font-size: var(--text-small);
+  font-weight: 600;
+}
+
+.collection-import-input-block textarea {
+  width: 100%;
+  min-height: 112px;
+  max-height: 320px;
+  padding: 10px 12px;
+  resize: vertical;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.18);
+  border-radius: var(--radius-control);
+  color: var(--warm-d9);
+  background: rgb(from var(--grey-15) r g b / 0.62);
+  font: inherit;
+  font-size: var(--text-label);
+  line-height: 1.45;
+}
+
+.collection-import-input-block textarea:focus-visible,
+.collection-import-name input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.collection-import-input-block textarea:disabled {
+  opacity: 0.65;
+}
+
+.collection-import-source-actions {
+  justify-content: flex-end;
+}
+
+.collection-import-source-actions,
+.collection-import-stage-actions,
+.collection-import-actions-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+  min-width: 0;
+}
+
+.collection-import-stage-actions {
+  flex-wrap: nowrap;
+  margin-top: auto;
+  padding-top: 14px;
+}
+
+.collection-import-file-control {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.collection-import-file-control input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.collection-import-compact-button {
+  min-height: 32px;
+  padding: 5px 11px;
+  font: inherit;
+  font-size: var(--text-small);
+}
+
+.collection-import-source-summary {
+  margin-right: auto;
+  min-width: 0;
+  color: var(--grey-8e);
+  font-size: var(--text-small);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.collection-import-destination {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+/* Shared with the deck import sheet's name/format fields. */
+.collection-import-name {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  color: var(--accent-text-soft);
+  font-size: var(--text-small);
+  font-weight: 600;
+}
+
+.collection-import-name input {
+  width: 100%;
+  min-height: 34px;
+  padding: 6px 8px;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.18);
+  border-radius: var(--radius-control);
+  color: var(--warm-d9);
+  background: rgb(from var(--grey-15) r g b / 0.62);
+  font: inherit;
+  font-size: var(--text-label);
+  font-weight: 400;
+}
+
+.collection-import-note {
+  margin: 0;
+  color: var(--grey-8e);
+  font-size: var(--text-small);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.collection-import-destination--legacy {
+  padding: 0;
+  border: 0;
+}
+
+.collection-import-legacy-card {
+  display: grid;
+  gap: 3px;
+  padding: 10px 12px;
+  border: 1px solid color-mix(in srgb, var(--accent) 24%, transparent);
+  border-radius: var(--radius-tile);
+  background: rgb(from var(--grey-15) r g b / 0.5);
+}
+
+.collection-import-legacy-card strong {
+  color: var(--warm-d9);
+  font-size: var(--text-label);
+}
+
+.collection-import-legacy-card span {
+  color: var(--grey-8e);
+  font-size: var(--text-small);
+}
+
+.collection-import-stage-actions button,
+.collection-import-actions-buttons button {
+  min-height: 34px;
+  padding: 6px 14px;
+  border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent);
+  border-radius: var(--radius-control);
+  color: var(--accent-text);
+  background: color-mix(in srgb, var(--accent-muted) 18%, transparent);
+  font: inherit;
+  font-size: var(--text-label);
+  font-weight: 600;
+  cursor: var(--cursor-pointer, pointer);
+}
+
+.collection-import-stage-actions .secondary-button,
+.collection-import-actions-buttons .secondary-button {
+  border-color: rgb(from var(--grey-e6) r g b / 0.18);
+  color: var(--grey-ec);
+  background: var(--grey-20);
+}
+
+.collection-import-stage-actions button:hover:not(:disabled),
+.collection-import-stage-actions button:focus-visible,
+.collection-import-actions-buttons button:hover:not(:disabled),
+.collection-import-actions-buttons button:focus-visible {
+  border-color: var(--accent);
+  outline: none;
+}
+
+.collection-import-stage-actions button:disabled,
+.collection-import-actions-buttons button:disabled {
+  border-color: rgb(from var(--warm-ef) r g b / 0.12);
+  color: var(--grey-7d);
+  background: rgb(from var(--warm-ef) r g b / 0.035);
+  cursor: var(--cursor-not-allowed, not-allowed);
+}
+
+.collection-notice--info {
+  border-color: color-mix(in srgb, var(--accent) 30%, transparent);
+  color: var(--accent-text);
+  background: color-mix(in srgb, var(--accent-deep) 14%, transparent);
+}
+
+/* Centred one-step import progress. The bar is determinate: the local service
+   reports measured rows per phase, and the dialog stays while the guarded apply
+   is in flight so the overview cannot look idle mid-save. */
+.collection-import-progress-dialog {
+  box-sizing: border-box;
+  width: min(22rem, calc(var(--layout-viewport-width) - 1.5rem));
+  margin: auto;
+  padding: 1.25rem;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.2);
+  border-radius: var(--radius-dialog);
+  background: var(--grey-20);
+  color: var(--warm-ef);
+  box-shadow: 0 24px 80px rgb(from var(--shade) r g b / 55%);
+}
+
+.collection-import-progress-dialog::backdrop {
+  background: rgb(0 0 0 / 65%);
+}
+
+.collection-import-progress-dialog h2 {
+  margin: 0 0 0.35rem;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: var(--text-heading);
+  font-weight: 400;
+}
+
+.collection-import-progress-dialog:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.collection-import-progress-stage {
+  margin: 0 0 0.9rem;
+  color: var(--accent-text-soft);
+  font-size: var(--text-label);
+}
+
+.collection-import-progress-percent {
+  margin: 0 0 0.55rem;
+  color: var(--accent-text);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 2.1rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.collection-import-progress-track {
+  position: relative;
+  overflow: hidden;
+  height: 8px;
+  margin-bottom: 0.8rem;
+  border-radius: 999px;
+  background: rgb(from var(--warm-ef) r g b / 0.12);
+}
+
+.collection-import-progress-bar {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0;
+  border-radius: inherit;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 35%, transparent), var(--accent));
+  transition: width 180ms linear;
+}
+
+/* Legacy Main imports have no progress channel yet; keep the honest old motion. */
+.collection-import-progress-bar--indeterminate {
+  width: 35%;
+  animation: collection-import-progress 1.1s ease-in-out infinite;
+  transition: none;
+}
+
+@keyframes collection-import-progress {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(300%);
+  }
+}
+
+.collection-import-progress-note {
+  margin: 0 0 1rem;
+  color: var(--grey-be);
+  font-size: var(--text-label);
+  line-height: 1.45;
+}
+
+.collection-import-progress-dialog button {
+  min-height: 38px;
+  padding: 7px 14px;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.24);
+  border-radius: var(--radius-control);
+  color: #e8dfce;
+  background: rgb(from var(--grey-34) r g b / 72%);
+  cursor: var(--cursor-pointer, pointer);
+  font: inherit;
+  font-size: var(--text-label);
+}
+
+.collection-import-progress-dialog button:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--accent) 72%, transparent);
+}
+
+.collection-import-progress-dialog button:disabled {
+  cursor: var(--cursor-progress, progress);
+  opacity: 0.6;
+}
+
+.collection-import-progress-dialog button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion="always"]) .collection-import-progress-bar {
+    transition: none;
+  }
+
+  :root:not([data-motion="always"]) .collection-import-progress-bar--indeterminate {
+    width: 100%;
+    animation: none;
+    opacity: 0.55;
+  }
+}

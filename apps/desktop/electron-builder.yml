@@ -1,0 +1,82 @@
+# The installed app: one per-user NSIS installer (#777). The appId and GUID are
+# permanent once shipped.
+appId: com.mtgtool.theinfinitearchive
+productName: The Infinite Archive
+# A per-user install names its default folder after package.json "name"
+# ("@mtg-tool/desktop" becomes "@mtg-tooldesktop"); this keeps it at
+# %LOCALAPPDATA%\Programs\The Infinite Archive. The shell's data root is unaffected.
+extraMetadata:
+  name: The Infinite Archive
+copyright: Copyright © 2026 NthPhantom10
+
+directories:
+  output: ${env.MTG_INSTALLER_OUTPUT}
+  buildResources: build
+
+files:
+  - dist/**/*
+  - static/**/*
+  - package.json
+
+# #774 stages the production bundle outside the checkout; this ships it unpacked
+# beside app.asar so the shell can spawn its own runtime/node.exe. The second
+# entry is required because electron-builder always skips a top-level
+# node_modules in an extraResources source; addressing that folder directly
+# keeps every locked vendor package, as the bundle's notice inventory expects.
+extraResources:
+  - from: ${env.MTG_INSTALLER_BUNDLE}
+    to: bundle
+    filter:
+      - "**/*"
+  - from: ${env.MTG_INSTALLER_BUNDLE}/node_modules
+    to: bundle/node_modules
+    filter:
+      - "**/*"
+  # #901: the prebuilt card database (pnpm bundled-catalog:build), read only by the app's first run.
+  - from: ${env.MTG_INSTALLER_CATALOG}
+    to: catalog-bundle
+    filter:
+      - "**/*"
+
+extraFiles:
+  - from: ${env.MTG_INSTALLER_BUNDLE}/THIRD-PARTY-NOTICES.txt
+    to: THIRD-PARTY-NOTICES.txt
+  - from: ../../LICENSE
+    to: LICENSE.txt
+
+asar: true
+npmRebuild: false
+
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+
+# Linux x64: one AppImage that needs no install. The shell stays Electron;
+# the same staged bundle ships beside app.asar, with runtime/node in place of runtime/node.exe.
+linux:
+  icon: build/icon.png
+  category: Game
+  executableName: the-infinite-archive
+  synopsis: "Magic: The Gathering collection, card search and deck building"
+  target:
+    - target: AppImage
+      arch:
+        - x64
+  artifactName: The-Infinite-Archive-${version}-linux-x64.AppImage
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: The Infinite Archive
+  guid: 1C1E0D3E-E410-4C54-A360-4C4A00745D33
+  include: build/installer.nsh
+  artifactName: The-Infinite-Archive-Setup-${version}.exe
+  deleteAppDataOnUninstall: false
+  runAfterFinish: true

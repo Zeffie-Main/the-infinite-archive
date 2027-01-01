@@ -1,0 +1,1142 @@
+{
+  "version": "6",
+  "dialect": "sqlite",
+  "id": "3bd25192-82cf-47b2-89f6-407020480bc7",
+  "prevId": "00000000-0000-0000-0000-000000000000",
+  "tables": {
+    "app_metadata": {
+      "name": "app_metadata",
+      "columns": {
+        "key": {
+          "name": "key",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "value": {
+          "name": "value",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {}
+    },
+    "card_faces": {
+      "name": "card_faces",
+      "columns": {
+        "oracle_id": {
+          "name": "oracle_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "face_index": {
+          "name": "face_index",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "facts_json": {
+          "name": "facts_json",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "card_faces_name_idx": {
+          "name": "card_faces_name_idx",
+          "columns": [
+            "name"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "card_faces_oracle_id_oracle_cards_oracle_id_fk": {
+          "name": "card_faces_oracle_id_oracle_cards_oracle_id_fk",
+          "tableFrom": "card_faces",
+          "tableTo": "oracle_cards",
+          "columnsFrom": [
+            "oracle_id"
+          ],
+          "columnsTo": [
+            "oracle_id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "cascade"
+        }
+      },
+      "compositePrimaryKeys": {
+        "card_faces_oracle_id_face_index_pk": {
+          "columns": [
+            "oracle_id",
+            "face_index"
+          ],
+          "name": "card_faces_oracle_id_face_index_pk"
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "card_faces_index_check": {
+          "name": "card_faces_index_check",
+          "value": "\"card_faces\".\"face_index\" >= 0"
+        }
+      }
+    },
+    "import_batches": {
+      "name": "import_batches",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "source_namespace": {
+          "name": "source_namespace",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "content_sha256": {
+          "name": "content_sha256",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "adapter_version": {
+          "name": "adapter_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "applied_at": {
+          "name": "applied_at",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "import_batches_source_hash_unique": {
+          "name": "import_batches_source_hash_unique",
+          "columns": [
+            "source_namespace",
+            "content_sha256"
+          ],
+          "isUnique": true
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "import_batches_status_check": {
+          "name": "import_batches_status_check",
+          "value": "\"import_batches\".\"status\" in ('preview', 'applied', 'incomplete', 'rejected', 'reversed')"
+        },
+        "import_batches_hash_check": {
+          "name": "import_batches_hash_check",
+          "value": "length(\"import_batches\".\"content_sha256\") = 64 and \"import_batches\".\"content_sha256\" = lower(\"import_batches\".\"content_sha256\")"
+        }
+      }
+    },
+    "import_rows": {
+      "name": "import_rows",
+      "columns": {
+        "batch_id": {
+          "name": "batch_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "row_ordinal": {
+          "name": "row_ordinal",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "raw_values_json": {
+          "name": "raw_values_json",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "resolution_state": {
+          "name": "resolution_state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "resolution_json": {
+          "name": "resolution_json",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "resolved_oracle_id": {
+          "name": "resolved_oracle_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "resolved_printing_id": {
+          "name": "resolved_printing_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "import_rows_batch_id_import_batches_id_fk": {
+          "name": "import_rows_batch_id_import_batches_id_fk",
+          "tableFrom": "import_rows",
+          "tableTo": "import_batches",
+          "columnsFrom": [
+            "batch_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "cascade"
+        },
+        "import_rows_resolved_oracle_id_oracle_cards_oracle_id_fk": {
+          "name": "import_rows_resolved_oracle_id_oracle_cards_oracle_id_fk",
+          "tableFrom": "import_rows",
+          "tableTo": "oracle_cards",
+          "columnsFrom": [
+            "resolved_oracle_id"
+          ],
+          "columnsTo": [
+            "oracle_id"
+          ],
+          "onDelete": "restrict",
+          "onUpdate": "cascade"
+        },
+        "import_rows_resolved_printing_id_printings_printing_id_fk": {
+          "name": "import_rows_resolved_printing_id_printings_printing_id_fk",
+          "tableFrom": "import_rows",
+          "tableTo": "printings",
+          "columnsFrom": [
+            "resolved_printing_id"
+          ],
+          "columnsTo": [
+            "printing_id"
+          ],
+          "onDelete": "restrict",
+          "onUpdate": "cascade"
+        },
+        "import_rows_printing_oracle_fk": {
+          "name": "import_rows_printing_oracle_fk",
+          "tableFrom": "import_rows",
+          "tableTo": "printings",
+          "columnsFrom": [
+            "resolved_printing_id",
+            "resolved_oracle_id"
+          ],
+          "columnsTo": [
+            "printing_id",
+            "oracle_id"
+          ],
+          "onDelete": "restrict",
+          "onUpdate": "cascade"
+        }
+      },
+      "compositePrimaryKeys": {
+        "import_rows_batch_id_row_ordinal_pk": {
+          "columns": [
+            "batch_id",
+            "row_ordinal"
+          ],
+          "name": "import_rows_batch_id_row_ordinal_pk"
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "import_rows_ordinal_check": {
+          "name": "import_rows_ordinal_check",
+          "value": "\"import_rows\".\"row_ordinal\" > 0"
+        },
+        "import_rows_resolution_state_check": {
+          "name": "import_rows_resolution_state_check",
+          "value": "\"import_rows\".\"resolution_state\" in ('matched', 'ambiguous', 'invalid', 'unresolved')"
+        }
+      }
+    },
+    "inventory_lots": {
+      "name": "inventory_lots",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "oracle_id": {
+          "name": "oracle_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "printing_id": {
+          "name": "printing_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "finish": {
+          "name": "finish",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "condition": {
+          "name": "condition",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "language": {
+          "name": "language",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "quantity": {
+          "name": "quantity",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "source_kind": {
+          "name": "source_kind",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "source_namespace": {
+          "name": "source_namespace",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "import_batch_id": {
+          "name": "import_batch_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "import_row_ordinal": {
+          "name": "import_row_ordinal",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "purchase_price_amount": {
+          "name": "purchase_price_amount",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "purchase_price_currency": {
+          "name": "purchase_price_currency",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "acquired_at": {
+          "name": "acquired_at",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "inventory_lots_oracle_idx": {
+          "name": "inventory_lots_oracle_idx",
+          "columns": [
+            "oracle_id"
+          ],
+          "isUnique": false
+        },
+        "inventory_lots_printing_idx": {
+          "name": "inventory_lots_printing_idx",
+          "columns": [
+            "printing_id"
+          ],
+          "isUnique": false
+        },
+        "inventory_lots_source_idx": {
+          "name": "inventory_lots_source_idx",
+          "columns": [
+            "source_namespace"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "inventory_lots_oracle_id_oracle_cards_oracle_id_fk": {
+          "name": "inventory_lots_oracle_id_oracle_cards_oracle_id_fk",
+          "tableFrom": "inventory_lots",
+          "tableTo": "oracle_cards",
+          "columnsFrom": [
+            "oracle_id"
+          ],
+          "columnsTo": [
+            "oracle_id"
+          ],
+          "onDelete": "restrict",
+          "onUpdate": "cascade"
+        },
+        "inventory_lots_printing_id_printings_printing_id_fk": {
+          "name": "inventory_lots_printing_id_printings_printing_id_fk",
+          "tableFrom": "inventory_lots",
+          "tableTo": "printings",
+          "columnsFrom": [
+            "printing_id"
+          ],
+          "columnsTo": [
+            "printing_id"
+          ],
+          "onDelete": "restrict",
+          "onUpdate": "cascade"
+        },
+        "inventory_lots_printing_oracle_fk": {
+          "name": "inventory_lots_printing_oracle_fk",
+          "tableFrom": "inventory_lots",
+          "tableTo": "printings",
+          "columnsFrom": [
+            "printing_id",
+            "oracle_id"
+          ],
+          "columnsTo": [
+            "printing_id",
+            "oracle_id"
+          ],
+          "onDelete": "restrict",
+          "onUpdate": "cascade"
+        },
+        "inventory_lots_printing_finish_fk": {
+          "name": "inventory_lots_printing_finish_fk",
+          "tableFrom": "inventory_lots",
+          "tableTo": "printing_finishes",
+          "columnsFrom": [
+            "printing_id",
+            "finish"
+          ],
+          "columnsTo": [
+            "printing_id",
+            "finish"
+          ],
+          "onDelete": "restrict",
+          "onUpdate": "cascade"
+        },
+        "inventory_lots_import_row_fk": {
+          "name": "inventory_lots_import_row_fk",
+          "tableFrom": "inventory_lots",
+          "tableTo": "import_rows",
+          "columnsFrom": [
+            "import_batch_id",
+            "import_row_ordinal"
+          ],
+          "columnsTo": [
+            "batch_id",
+            "row_ordinal"
+          ],
+          "onDelete": "restrict",
+          "onUpdate": "cascade"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "inventory_lots_quantity_check": {
+          "name": "inventory_lots_quantity_check",
+          "value": "\"inventory_lots\".\"quantity\" > 0"
+        },
+        "inventory_lots_finish_check": {
+          "name": "inventory_lots_finish_check",
+          "value": "\"inventory_lots\".\"finish\" is null or \"inventory_lots\".\"finish\" in ('nonfoil', 'foil', 'etched')"
+        },
+        "inventory_lots_identity_check": {
+          "name": "inventory_lots_identity_check",
+          "value": "\"inventory_lots\".\"oracle_id\" is not null or \"inventory_lots\".\"printing_id\" is not null"
+        },
+        "inventory_lots_import_provenance_check": {
+          "name": "inventory_lots_import_provenance_check",
+          "value": "(\"inventory_lots\".\"source_kind\" = 'manual' and \"inventory_lots\".\"import_batch_id\" is null and \"inventory_lots\".\"import_row_ordinal\" is null)\n        or (\"inventory_lots\".\"source_kind\" = 'import' and \"inventory_lots\".\"import_batch_id\" is not null and \"inventory_lots\".\"import_row_ordinal\" is not null)"
+        },
+        "inventory_lots_purchase_price_check": {
+          "name": "inventory_lots_purchase_price_check",
+          "value": "(\"inventory_lots\".\"purchase_price_amount\" is null and \"inventory_lots\".\"purchase_price_currency\" is null)\n        or (\"inventory_lots\".\"purchase_price_amount\" is not null and \"inventory_lots\".\"purchase_price_currency\" is not null)"
+        },
+        "inventory_lots_source_kind_check": {
+          "name": "inventory_lots_source_kind_check",
+          "value": "\"inventory_lots\".\"source_kind\" in ('import', 'manual')"
+        }
+      }
+    },
+    "oracle_cards": {
+      "name": "oracle_cards",
+      "columns": {
+        "oracle_id": {
+          "name": "oracle_id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "layout": {
+          "name": "layout",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "color_identity_json": {
+          "name": "color_identity_json",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "schema_version": {
+          "name": "schema_version",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "source_snapshot_id": {
+          "name": "source_snapshot_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "oracle_cards_name_idx": {
+          "name": "oracle_cards_name_idx",
+          "columns": [
+            "name"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "oracle_cards_source_snapshot_id_source_snapshots_id_fk": {
+          "name": "oracle_cards_source_snapshot_id_source_snapshots_id_fk",
+          "tableFrom": "oracle_cards",
+          "tableTo": "source_snapshots",
+          "columnsFrom": [
+            "source_snapshot_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "restrict",
+          "onUpdate": "cascade"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {}
+    },
+    "price_observations": {
+      "name": "price_observations",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "integer",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": true
+        },
+        "printing_id": {
+          "name": "printing_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "finish": {
+          "name": "finish",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "condition": {
+          "name": "condition",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "currency": {
+          "name": "currency",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "amount_text": {
+          "name": "amount_text",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "amount_state": {
+          "name": "amount_state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "amount_reason": {
+          "name": "amount_reason",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "provider": {
+          "name": "provider",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "basis": {
+          "name": "basis",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "provider_item_id": {
+          "name": "provider_item_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "purchase_uri": {
+          "name": "purchase_uri",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "availability_state": {
+          "name": "availability_state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "available": {
+          "name": "available",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "availability_reason": {
+          "name": "availability_reason",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "observed_at": {
+          "name": "observed_at",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "source_snapshot_id": {
+          "name": "source_snapshot_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "price_observations_lookup_idx": {
+          "name": "price_observations_lookup_idx",
+          "columns": [
+            "printing_id",
+            "finish",
+            "currency",
+            "provider",
+            "observed_at"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "price_observations_source_snapshot_id_source_snapshots_id_fk": {
+          "name": "price_observations_source_snapshot_id_source_snapshots_id_fk",
+          "tableFrom": "price_observations",
+          "tableTo": "source_snapshots",
+          "columnsFrom": [
+            "source_snapshot_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "restrict",
+          "onUpdate": "cascade"
+        },
+        "price_observations_printing_finish_fk": {
+          "name": "price_observations_printing_finish_fk",
+          "tableFrom": "price_observations",
+          "tableTo": "printing_finishes",
+          "columnsFrom": [
+            "printing_id",
+            "finish"
+          ],
+          "columnsTo": [
+            "printing_id",
+            "finish"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "cascade"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "price_observations_amount_state_check": {
+          "name": "price_observations_amount_state_check",
+          "value": "(\"price_observations\".\"amount_state\" = 'known' and \"price_observations\".\"amount_text\" is not null and \"price_observations\".\"currency\" is not null and \"price_observations\".\"amount_reason\" is null)\n        or (\"price_observations\".\"amount_state\" = 'unknown' and \"price_observations\".\"amount_text\" is null and \"price_observations\".\"amount_reason\" is not null)"
+        },
+        "price_observations_availability_state_check": {
+          "name": "price_observations_availability_state_check",
+          "value": "(\"price_observations\".\"availability_state\" = 'known' and \"price_observations\".\"available\" is not null and \"price_observations\".\"availability_reason\" is null)\n        or (\"price_observations\".\"availability_state\" = 'unknown' and \"price_observations\".\"available\" is null and \"price_observations\".\"availability_reason\" is not null)"
+        }
+      }
+    },
+    "printing_finishes": {
+      "name": "printing_finishes",
+      "columns": {
+        "printing_id": {
+          "name": "printing_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "finish": {
+          "name": "finish",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "printing_finishes_printing_id_printings_printing_id_fk": {
+          "name": "printing_finishes_printing_id_printings_printing_id_fk",
+          "tableFrom": "printing_finishes",
+          "tableTo": "printings",
+          "columnsFrom": [
+            "printing_id"
+          ],
+          "columnsTo": [
+            "printing_id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "cascade"
+        }
+      },
+      "compositePrimaryKeys": {
+        "printing_finishes_printing_id_finish_pk": {
+          "columns": [
+            "printing_id",
+            "finish"
+          ],
+          "name": "printing_finishes_printing_id_finish_pk"
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "printing_finishes_finish_check": {
+          "name": "printing_finishes_finish_check",
+          "value": "\"printing_finishes\".\"finish\" in ('nonfoil', 'foil', 'etched')"
+        }
+      }
+    },
+    "printings": {
+      "name": "printings",
+      "columns": {
+        "printing_id": {
+          "name": "printing_id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "oracle_id": {
+          "name": "oracle_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "oracle_id_state": {
+          "name": "oracle_id_state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "oracle_id_reason": {
+          "name": "oracle_id_reason",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "set_code": {
+          "name": "set_code",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "collector_number": {
+          "name": "collector_number",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "language": {
+          "name": "language",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "released_at": {
+          "name": "released_at",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "released_at_state": {
+          "name": "released_at_state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "released_at_reason": {
+          "name": "released_at_reason",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "games_json": {
+          "name": "games_json",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "schema_version": {
+          "name": "schema_version",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "source_snapshot_id": {
+          "name": "source_snapshot_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "printings_oracle_idx": {
+          "name": "printings_oracle_idx",
+          "columns": [
+            "oracle_id"
+          ],
+          "isUnique": false
+        },
+        "printings_printing_oracle_unique": {
+          "name": "printings_printing_oracle_unique",
+          "columns": [
+            "printing_id",
+            "oracle_id"
+          ],
+          "isUnique": true
+        },
+        "printings_set_collector_language_idx": {
+          "name": "printings_set_collector_language_idx",
+          "columns": [
+            "set_code",
+            "collector_number",
+            "language"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "printings_oracle_id_oracle_cards_oracle_id_fk": {
+          "name": "printings_oracle_id_oracle_cards_oracle_id_fk",
+          "tableFrom": "printings",
+          "tableTo": "oracle_cards",
+          "columnsFrom": [
+            "oracle_id"
+          ],
+          "columnsTo": [
+            "oracle_id"
+          ],
+          "onDelete": "restrict",
+          "onUpdate": "cascade"
+        },
+        "printings_source_snapshot_id_source_snapshots_id_fk": {
+          "name": "printings_source_snapshot_id_source_snapshots_id_fk",
+          "tableFrom": "printings",
+          "tableTo": "source_snapshots",
+          "columnsFrom": [
+            "source_snapshot_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "restrict",
+          "onUpdate": "cascade"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "printings_oracle_state_check": {
+          "name": "printings_oracle_state_check",
+          "value": "(\"printings\".\"oracle_id_state\" = 'known' and \"printings\".\"oracle_id\" is not null and \"printings\".\"oracle_id_reason\" is null)\n        or (\"printings\".\"oracle_id_state\" = 'unknown' and \"printings\".\"oracle_id\" is null and \"printings\".\"oracle_id_reason\" is not null)"
+        },
+        "printings_release_state_check": {
+          "name": "printings_release_state_check",
+          "value": "(\"printings\".\"released_at_state\" = 'known' and \"printings\".\"released_at\" is not null and \"printings\".\"released_at_reason\" is null)\n        or (\"printings\".\"released_at_state\" = 'unknown' and \"printings\".\"released_at\" is null and \"printings\".\"released_at_reason\" is not null)"
+        }
+      }
+    },
+    "source_snapshots": {
+      "name": "source_snapshots",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "provider": {
+          "name": "provider",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "feed": {
+          "name": "feed",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "provider_updated_at": {
+          "name": "provider_updated_at",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "provider_updated_state": {
+          "name": "provider_updated_state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "provider_updated_reason": {
+          "name": "provider_updated_reason",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "retrieved_at": {
+          "name": "retrieved_at",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "content_sha256": {
+          "name": "content_sha256",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "source_schema": {
+          "name": "source_schema",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "source_snapshots_active_feed_unique": {
+          "name": "source_snapshots_active_feed_unique",
+          "columns": [
+            "provider",
+            "feed"
+          ],
+          "isUnique": true,
+          "where": "\"source_snapshots\".\"status\" = 'active'"
+        },
+        "source_snapshots_feed_idx": {
+          "name": "source_snapshots_feed_idx",
+          "columns": [
+            "provider",
+            "feed",
+            "retrieved_at"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "source_snapshots_status_check": {
+          "name": "source_snapshots_status_check",
+          "value": "\"source_snapshots\".\"status\" in ('staging', 'active', 'failed', 'superseded')"
+        },
+        "source_snapshots_provider_time_state_check": {
+          "name": "source_snapshots_provider_time_state_check",
+          "value": "(\"source_snapshots\".\"provider_updated_state\" = 'known' and \"source_snapshots\".\"provider_updated_at\" is not null and \"source_snapshots\".\"provider_updated_reason\" is null)\n        or (\"source_snapshots\".\"provider_updated_state\" = 'unknown' and \"source_snapshots\".\"provider_updated_at\" is null and \"source_snapshots\".\"provider_updated_reason\" is not null)"
+        },
+        "source_snapshots_hash_check": {
+          "name": "source_snapshots_hash_check",
+          "value": "length(\"source_snapshots\".\"content_sha256\") = 64 and \"source_snapshots\".\"content_sha256\" = lower(\"source_snapshots\".\"content_sha256\")"
+        }
+      }
+    }
+  },
+  "views": {},
+  "enums": {},
+  "_meta": {
+    "schemas": {},
+    "tables": {},
+    "columns": {}
+  },
+  "internal": {
+    "indexes": {}
+  }
+}

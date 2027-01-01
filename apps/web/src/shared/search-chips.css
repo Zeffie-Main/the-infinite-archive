@@ -1,0 +1,53 @@
+.search-chips {
+  display: grid;
+  gap: 6px;
+}
+.search-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.search-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 6px 5px 10px;
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-radius: var(--radius-control);
+  color: var(--accent-text);
+  background: color-mix(in srgb, var(--accent-muted) 10%, transparent);
+  font-size: var(--text-small);
+}
+.search-chip--unsupported {
+  border-color: rgba(230, 120, 90, 0.7);
+  border-style: dashed;
+  color: var(--danger-text);
+  background: rgba(200, 80, 50, 0.12);
+}
+.search-chip-source {
+  overflow-wrap: anywhere;
+}
+.search-chip-note {
+  font-weight: 600;
+  font-size: var(--text-tiny);
+}
+.search-chip button {
+  display: grid;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  color: inherit;
+  background: rgb(from var(--warm-ef) r g b / 0.08);
+  cursor: var(--cursor-pointer, pointer);
+}
+.search-chip-warning {
+  margin: 0;
+  color: var(--danger-text);
+  font-size: var(--text-small);
+}

@@ -1,0 +1,179 @@
+.precon-explore {
+  display: grid;
+  gap: 18px;
+}
+
+.precon-set {
+  min-width: 0;
+}
+
+.precon-set h3 {
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--accent);
+}
+
+.precon-set + .precon-set h3 {
+  margin-top: 16px;
+}
+
+.precon-sort {
+  display: grid;
+  gap: 6px;
+  color: var(--grey-c9);
+  font-size: var(--text-small);
+  font-weight: 600;
+}
+
+.precon-sort select {
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 1px solid rgb(from var(--grey-e6) r g b / 0.18);
+  border-radius: var(--radius-control);
+  color: var(--grey-ec);
+  background: var(--grey-0f);
+  font: inherit;
+  text-transform: none;
+}
+
+.precon-search input {
+  min-height: 34px;
+  padding: 5px 8px;
+  border: 1px solid rgb(from var(--grey-e6) r g b / 0.14);
+  border-radius: var(--radius-control);
+  color: var(--grey-ec);
+  background: rgb(from var(--grey-0f) r g b / 0.82);
+  font: inherit;
+}
+
+.precon-search input:focus-visible,
+.precon-sort select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.precon-explore-message {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid rgb(from var(--danger) r g b / 0.45);
+  border-radius: var(--radius-tile);
+  color: var(--danger-text);
+  background: rgba(196, 72, 58, 0.1);
+}
+
+.precon-explore-message p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.precon-tile-placeholder {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 10px;
+  padding: 24px;
+  color: var(--grey-c9);
+  background: var(--grey-15);
+  text-align: center;
+}
+
+.precon-tile-placeholder::before {
+  width: 48px;
+  height: 48px;
+  border: 1px dashed rgb(from var(--grey-e6) r g b / 0.28);
+  border-radius: 50%;
+  content: "";
+}
+
+.precon-tile-placeholder-name {
+  max-width: 90%;
+  overflow-wrap: anywhere;
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+
+.precon-detail {
+  display: grid;
+  gap: 22px;
+  min-width: 0;
+}
+
+.precon-detail-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.precon-detail-header {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid rgb(from var(--grey-e6) r g b / 0.13);
+  border-radius: var(--radius-tile);
+  background: rgb(from var(--grey-15) r g b / 0.78);
+}
+
+.precon-detail-header h2 {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font:
+    500 clamp(1.5rem, calc(var(--layout-viewport-width) * 0.03), 2.1rem) / 1.15 "Segoe UI",
+    system-ui,
+    sans-serif;
+}
+
+.precon-detail-meta {
+  margin: 0;
+  color: var(--grey-b3);
+  font-size: var(--text-label);
+  overflow-wrap: anywhere;
+}
+
+.precon-copy {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+
+.precon-copy-error {
+  margin: 0;
+  color: var(--danger-text);
+  font-size: var(--text-label);
+  overflow-wrap: anywhere;
+}
+
+/* The facts placeholder reuses the real rows' heights, so the footer keeps its
+   place when the card list replaces it (#1321). */
+.deck-card-list--placeholder .deck-entry-thumbnail {
+  border-style: dashed;
+  background: rgb(from var(--grey-e6) r g b / 0.03);
+}
+
+.deck-placeholder-toolbar {
+  display: block;
+  width: 280px;
+  max-width: 100%;
+  /* The real toolbar's 34px search plus its 8px block padding. */
+  height: 50px;
+  margin-left: auto;
+  border-radius: var(--radius-tile);
+  background: rgb(from var(--grey-e6) r g b / 0.04);
+}
+
+@media (max-width: 760px) {
+  .precon-sort select {
+    width: 100%;
+  }
+
+  .precon-detail-header {
+    padding: 14px;
+  }
+}

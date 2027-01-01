@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "printingId": "20000000-0000-4000-8000-000000000001",
+  "oracleId": { "state": "known", "value": "10000000-0000-4000-8000-000000000001" },
+  "name": "Fixture Dawn // Fixture Dusk",
+  "setCode": "tst",
+  "setName": "Test Fixture Set",
+  "collectorNumber": "001★",
+  "language": "ja",
+  "releasedAt": { "state": "unknown", "reason": "not-in-source" },
+  "rarity": { "state": "known", "value": "rare" },
+  "finishes": ["nonfoil", "foil", "etched"],
+  "games": ["paper"],
+  "images": [
+    {
+      "faceIndex": -1,
+      "status": "highres_scan",
+      "smallUri": { "state": "known", "value": "https://cards.scryfall.io/small/front/2/0/20000000-0000-4000-8000-000000000001.jpg" },
+      "normalUri": { "state": "known", "value": "https://cards.scryfall.io/normal/front/2/0/20000000-0000-4000-8000-000000000001.jpg" }
+    }
+  ],
+  "textFaces": [
+    {
+      "faceIndex": 0,
+      "printedText": { "state": "known", "value": "Synthetic printed rules text." },
+      "flavorText": { "state": "known", "value": "Synthetic fixture flavor text." }
+    }
+  ],
+  "prices": [
+    {
+      "schemaVersion": 1,
+      "printingId": "20000000-0000-4000-8000-000000000001",
+      "finish": "foil",
+      "currency": "USD",
+      "price": { "state": "known", "value": { "amount": "12.3400", "currency": "USD" } },
+      "provider": "fixture",
+      "basis": "daily-estimate",
+      "observedAt": "2026-09-12T00:00:00-04:00"
+    },
+    {
+      "schemaVersion": 1,
+      "printingId": "20000000-0000-4000-8000-000000000001",
+      "finish": "etched",
+      "currency": "USD",
+      "price": { "state": "unknown", "reason": "not-in-source" },
+      "provider": "fixture",
+      "basis": "daily-estimate",
+      "observedAt": "2026-09-12T00:00:00-04:00"
+    }
+  ],
+  "source": {
+    "schemaVersion": 1,
+    "snapshotId": "30000000-0000-4000-8000-000000000001",
+    "provider": "fixture",
+    "feed": "authored-card-contracts",
+    "providerUpdatedAt": { "state": "unknown", "reason": "not-applicable" },
+    "retrievedAt": "2026-09-12T00:00:00-04:00",
+    "contentSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "sourceSchema": "fixture-v1"
+  }
+}

@@ -1,0 +1,124 @@
+.deck-text-export-dialog {
+  width: min(46rem, calc(var(--layout-viewport-width) - 2rem));
+  max-height: calc(var(--layout-viewport-dynamic-height) - 2rem);
+  overflow: auto;
+  box-sizing: border-box;
+  padding: 1.5rem;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.2);
+  border-radius: var(--radius-dialog);
+  background: var(--grey-20);
+  color: var(--warm-ef);
+}
+.deck-text-export-dialog::backdrop {
+  background: rgb(0 0 0 / 65%);
+}
+.deck-text-export-option,
+.deck-text-export-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.deck-text-export-option {
+  width: fit-content;
+  margin: 0.75rem 0 1.25rem;
+  cursor: var(--cursor-pointer, pointer);
+}
+.deck-text-export-switch {
+  position: relative;
+  display: inline-flex;
+  width: 48px;
+  height: 28px;
+  flex: 0 0 auto;
+}
+.deck-text-export-switch input {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: var(--cursor-pointer, pointer);
+}
+.deck-text-export-switch-track {
+  width: 100%;
+  height: 100%;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  border-radius: 999px;
+  background: var(--grey-15);
+}
+.deck-text-export-switch-track::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--accent);
+  transition: transform 140ms ease;
+}
+.deck-text-export-switch input:checked + .deck-text-export-switch-track {
+  background: var(--grey-34);
+  border-color: var(--accent-muted);
+}
+.deck-text-export-switch input:checked + .deck-text-export-switch-track::before {
+  transform: translateX(20px);
+}
+.deck-text-export-switch input:focus-visible + .deck-text-export-switch-track {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 3px;
+}
+.deck-text-export-preview {
+  position: relative;
+}
+.deck-text-export-loading {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  color: var(--grey-be);
+}
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion="always"]) .deck-text-export-switch-track::before {
+    transition: none;
+  }
+}
+.deck-text-export-dialog textarea {
+  width: 100%;
+  height: 18rem;
+  max-height: calc(var(--layout-viewport-dynamic-height) * 0.45);
+  box-sizing: border-box;
+  resize: vertical;
+  white-space: pre;
+  font-family: monospace;
+  background: var(--grey-15);
+  color: var(--warm-ef);
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.2);
+  border-radius: var(--radius-control);
+  padding: 0.75rem;
+}
+.deck-text-export-actions {
+  margin-top: 1rem;
+}
+.deck-text-export-actions .primary-button {
+  min-height: 40px;
+  padding: 9px 13px;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  border-radius: var(--radius-control);
+  background: color-mix(in srgb, var(--accent-muted) 15%, transparent);
+  color: var(--accent-text);
+  cursor: var(--cursor-pointer, pointer);
+}
+.deck-text-export-actions .primary-button:disabled {
+  opacity: 0.45;
+  cursor: var(--cursor-not-allowed, not-allowed);
+}
+.deck-text-export-option select {
+  padding: 0.35rem 0.5rem;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.2);
+  border-radius: var(--radius-control);
+  background: var(--grey-15);
+  color: inherit;
+  font: inherit;
+}

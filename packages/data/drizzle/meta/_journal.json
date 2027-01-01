@@ -1,0 +1,223 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1789223958005,
+      "tag": "0000_cloudy_magus",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1789227269792,
+      "tag": "0001_wonderful_giant_girl",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1789244256181,
+      "tag": "0002_mute_bloodaxe",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1789251585122,
+      "tag": "0003_motionless_titania",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1789270942156,
+      "tag": "0004_medical_omega_red",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1789305783087,
+      "tag": "0005_living_archangel",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1789401600000,
+      "tag": "0006_rare_miracle",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1789478929281,
+      "tag": "0007_short_dormammu",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1789613357538,
+      "tag": "0008_p2_sideboard",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1789680562218,
+      "tag": "0009_illegal_thunderball",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1789764240645,
+      "tag": "0010_nosy_eternity",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1789771634776,
+      "tag": "0011_reflective_magus",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1790179200000,
+      "tag": "0012_deck_mana_value",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "6",
+      "when": 1790385635926,
+      "tag": "0013_confused_firebird",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "6",
+      "when": 1790387162795,
+      "tag": "0014_graceful_mephisto",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "6",
+      "when": 1791003830297,
+      "tag": "0015_colossal_roughhouse",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "6",
+      "when": 1791090230297,
+      "tag": "0016_wishlist",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "6",
+      "when": 1794093180398,
+      "tag": "0017_dark_lightspeed",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "6",
+      "when": 1794352508418,
+      "tag": "0018_futuristic_crystal",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "6",
+      "when": 1795905816272,
+      "tag": "0019_commander_profile_activations",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "6",
+      "when": 1795968398286,
+      "tag": "0020_material_maelstrom",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "6",
+      "when": 1796169324179,
+      "tag": "0021_demonic_forgotten_one",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "6",
+      "when": 1796180296741,
+      "tag": "0022_boring_morbius",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "6",
+      "when": 1796280923618,
+      "tag": "0023_deck_entry_category",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "6",
+      "when": 1796774064164,
+      "tag": "0024_printing_flags",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "6",
+      "when": 1797054309251,
+      "tag": "0025_deck_version_tokens",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "6",
+      "when": 1797143121998,
+      "tag": "0026_deck_version_checks",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "6",
+      "when": 1798021156045,
+      "tag": "0027_rules_profile_formats",
+      "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "6",
+      "when": 1798039529801,
+      "tag": "0028_wishlist_lists",
+      "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "6",
+      "when": 1798059808721,
+      "tag": "0029_deck_version_formats",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "6",
+      "when": 1798594053680,
+      "tag": "0030_trades",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+.collection-retirement-dialog {
+  box-sizing: border-box;
+  width: min(32rem, calc(var(--layout-viewport-width) - 1.5rem));
+  max-width: calc(var(--layout-viewport-width) - 1.5rem);
+  max-height: calc(var(--layout-viewport-dynamic-height) - 1.5rem);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.2);
+  border-radius: var(--radius-dialog);
+  background: var(--grey-20);
+  color: var(--warm-ef);
+  box-shadow: 0 24px 80px rgb(from var(--shade) r g b / 55%);
+}
+.collection-retirement-dialog::backdrop {
+  background: rgb(0 0 0 / 65%);
+}
+.collection-retirement-dialog-head {
+  padding: 1.1rem 1.25rem 0;
+}
+.collection-retirement-dialog-head h2 {
+  margin: 0 0 0.5rem;
+  color: var(--warm-ef);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: clamp(1.25rem, calc(var(--layout-viewport-width) * 0.04), 1.6rem);
+  font-weight: 400;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.collection-retirement-dialog-body {
+  padding: 0 1.25rem;
+  color: var(--grey-d2);
+  font-size: var(--text-body);
+  line-height: 1.5;
+}
+.collection-retirement-dialog-body p {
+  margin: 0.6rem 0;
+}
+.collection-retirement-dialog-body fieldset {
+  display: grid;
+  gap: 10px;
+  margin: 14px 0;
+  padding: 0;
+  border: 0;
+}
+.collection-retirement-dialog-body fieldset label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.collection-retirement-dialog-body fieldset input {
+  margin: 0;
+  accent-color: var(--accent);
+}
+.collection-retirement-dialog-body fieldset small {
+  margin-left: 21px;
+  color: var(--grey-be);
+}
+.collection-retirement-dialog-error {
+  color: var(--danger-text);
+}
+.collection-retirement-dialog-status {
+  color: var(--grey-be);
+}
+.collection-retirement-dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  padding: 1rem 1.25rem 1.25rem;
+}
+.collection-retirement-dialog-actions button:where(:not(.primary-button, .secondary-button)),
+.collection-retirement-notice button {
+  min-height: 38px;
+  padding: 7px 12px;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.24);
+  border-radius: var(--radius-control);
+  color: #e8dfce;
+  background: rgb(from var(--grey-34) r g b / 72%);
+  cursor: var(--cursor-pointer, pointer);
+  font: inherit;
+  font-size: var(--text-label);
+}
+.collection-retirement-dialog-actions button:where(:not(.primary-button, .secondary-button)):hover:not(:disabled),
+.collection-retirement-dialog-actions button:where(:not(.primary-button, .secondary-button)):focus-visible,
+.collection-retirement-notice button:hover:not(:disabled),
+.collection-retirement-notice button:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent-text);
+  outline: none;
+}
+.collection-retirement-dialog-actions button:where(:not(.primary-button, .secondary-button)):disabled,
+.collection-retirement-notice button:disabled {
+  opacity: 0.5;
+  cursor: var(--cursor-progress, progress);
+}
+.collection-retirement-dialog-actions .collection-retirement-danger {
+  border-color: rgb(from var(--danger) r g b / 0.55);
+  color: var(--danger-text);
+  background: rgb(from var(--danger-panel) r g b / 0.32);
+}
+
+.collection-retirement-notices {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0;
+}
+.collection-retirement-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 12px 14px;
+  border: 1px solid rgb(from var(--grey-b3) r g b / 0.32);
+  border-radius: var(--radius-tile);
+  color: var(--grey-dd);
+  background: rgb(from var(--grey-58) r g b / 0.16);
+  font-size: var(--text-label);
+  line-height: 1.4;
+}
+.collection-retirement-notice p {
+  flex: 1 1 16rem;
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.collection-retirement-notice--error {
+  border-color: rgb(from var(--danger) r g b / 0.35);
+  color: var(--danger-text);
+  background: rgb(from var(--danger-panel) r g b / 0.2);
+}
+.collection-lot-transfer-quantity {
+  display: grid;
+  gap: 0.25rem;
+  margin-top: 0.9rem;
+  color: var(--warm-d9);
+  font-size: var(--text-label);
+}
+.collection-lot-transfer-quantity input {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  min-height: 38px;
+  padding: 7px 9px;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.24);
+  border-radius: var(--radius-control);
+  color: var(--warm-ef);
+  background: var(--grey-15);
+  color-scheme: dark;
+  font: inherit;
+}
+.collection-lot-transfer-quantity input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 420px) {
+  .collection-retirement-dialog-actions {
+    justify-content: stretch;
+  }
+  .collection-retirement-dialog-actions button {
+    flex: 1 1 100%;
+  }
+  .collection-retirement-notice button {
+    flex: 1 1 auto;
+  }
+}

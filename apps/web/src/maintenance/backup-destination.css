@@ -1,0 +1,56 @@
+.backup-destination-dialog {
+  width: min(38rem, calc(var(--layout-viewport-width) - 2rem));
+  overflow-wrap: anywhere;
+}
+.backup-destination-dialog label {
+  display: block;
+  margin: 1rem 0 0.4rem;
+}
+.backup-destination-dialog input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  min-height: 40px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  border-radius: var(--radius-control);
+  background: var(--grey-15);
+  color: var(--warm-ef);
+  font: inherit;
+}
+.backup-destination-dialog button {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--accent-muted);
+  border-radius: var(--radius-control);
+  background: var(--grey-34);
+  color: var(--warm-ef);
+  font: inherit;
+  cursor: var(--cursor-pointer, pointer);
+}
+.backup-destination-dialog button:disabled {
+  opacity: 0.5;
+  cursor: var(--cursor-not-allowed, not-allowed);
+}
+.backup-destination-path-row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: stretch;
+}
+.backup-destination-path-row button {
+  flex: none;
+  white-space: nowrap;
+}
+.backup-destination-dialog :is(button, input):focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 3px;
+}
+.backup-destination-hint,
+.backup-capacity-summary {
+  font-size: var(--text-body);
+  color: var(--grey-d2);
+  overflow-wrap: anywhere;
+}
+/* The empty advisory live region must not add space before its answer. */
+.backup-destination-dialog [role="status"]:empty {
+  margin: 0;
+}

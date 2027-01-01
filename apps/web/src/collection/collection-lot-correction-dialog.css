@@ -1,0 +1,264 @@
+.collection-lot-correction {
+  width: min(52rem, calc(var(--layout-viewport-width) - 1.5rem));
+}
+
+.collection-lot-correction[open] {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.collection-lot-correction .collection-retirement-dialog-head,
+.collection-lot-correction .collection-retirement-dialog-actions {
+  flex: 0 0 auto;
+}
+
+.collection-lot-correction .collection-retirement-dialog-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+}
+
+.collection-lot-correction-head {
+  padding-bottom: 0.6rem;
+}
+
+.collection-lot-correction-head h2 {
+  margin: 0;
+}
+
+.collection-lot-correction-eyebrow {
+  margin: 0 0 0.2rem;
+  color: rgb(from var(--warm-ef) r g b / 0.6);
+  font-size: var(--text-small);
+  font-weight: 600;
+}
+
+.collection-lot-correction-layout {
+  container-type: inline-size;
+}
+
+.collection-lot-correction-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 14rem) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@container (max-width: 560px) {
+  .collection-lot-correction-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.collection-lot-correction-preview {
+  display: grid;
+  gap: 0.4rem;
+  justify-items: start;
+  min-width: 0;
+}
+
+.collection-lot-correction-art {
+  grid-area: auto;
+  width: 100%;
+  max-width: 14rem;
+  background: var(--grey-0f);
+}
+
+.collection-lot-correction-print-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.collection-lot-correction .collection-lot-correction-print-line p {
+  margin: 0;
+}
+
+.collection-lot-correction-print-meta,
+.collection-lot-correction-current-price {
+  font-size: var(--text-label);
+}
+
+.collection-lot-correction-print-meta {
+  color: #e8dfce;
+  font-weight: 600;
+}
+
+.collection-lot-correction-current-price {
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.collection-lot-correction-controls {
+  display: grid;
+  gap: 0;
+  min-width: 0;
+}
+
+.collection-lot-correction .collection-lot-correction-printing {
+  width: 100%;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+  text-align: left;
+}
+
+.collection-lot-correction .search-filter-row {
+  grid-template-columns: 132px minmax(0, 1fr);
+}
+
+@media (max-width: 520px) {
+  .collection-lot-correction .search-filter-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .collection-lot-correction .search-filter-row__message {
+    grid-column: 1;
+  }
+}
+
+.collection-lot-correction-printing-value {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: var(--text-label);
+  font-weight: 600;
+}
+
+.collection-lot-correction-printing-change {
+  flex: 0 0 auto;
+  color: var(--accent-text);
+  font-size: var(--text-label);
+  font-weight: 600;
+}
+
+.collection-lot-correction .collection-lot-correction-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-height: 46vh;
+  gap: 12px 10px;
+  margin: 10px 0 0;
+  padding: 4px 3px 6px;
+}
+
+.collection-lot-correction-grid .card-view-caption {
+  gap: 3px;
+  font-size: var(--text-tiny);
+}
+
+.collection-lot-correction-grid .card-view-caption b,
+.collection-lot-correction-grid .card-view-caption em,
+.collection-lot-correction-grid .collection-lot-correction-current-mark {
+  flex: 0 0 auto;
+}
+
+.collection-lot-correction-current-mark {
+  overflow: visible;
+  color: var(--accent-text);
+  font-size: 9px;
+  font-weight: 600;
+}
+
+@media (max-width: 860px) {
+  .collection-lot-correction .collection-lot-correction-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-height: 60vh;
+  }
+}
+
+.collection-lot-correction .search-filter-row__control > input,
+.collection-lot-correction .search-filter-row__control > select,
+.collection-lot-correction-quantity input {
+  width: 100%;
+  min-width: 0;
+  min-height: 38px;
+  padding: 0 11px;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.16);
+  border-radius: var(--radius-control);
+  color: rgb(from var(--warm-ef) r g b / 0.92);
+  background: rgb(from var(--grey-0f) r g b / 0.85);
+  color-scheme: dark;
+  font: inherit;
+  font-size: var(--text-label);
+}
+
+.collection-lot-correction .search-filter-row__control > input:focus-visible,
+.collection-lot-correction .search-filter-row__control > select:focus-visible,
+.collection-lot-correction-quantity input:focus-visible {
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.collection-lot-correction-quantity {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.collection-lot-correction-quantity input {
+  width: 4.5rem;
+  padding: 0 6px;
+  appearance: textfield;
+  text-align: center;
+}
+
+.collection-lot-correction-quantity input::-webkit-inner-spin-button,
+.collection-lot-correction-quantity input::-webkit-outer-spin-button {
+  margin: 0;
+  -webkit-appearance: none;
+}
+
+.collection-lot-correction-quantity button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  min-height: 38px;
+  padding: 0;
+  border: 1px solid rgb(from var(--warm-ef) r g b / 0.24);
+  border-radius: var(--radius-control);
+  color: #e8dfce;
+  background: rgb(from var(--grey-34) r g b / 72%);
+  cursor: var(--cursor-pointer, pointer);
+  font: inherit;
+  font-size: 1rem;
+}
+
+.collection-lot-correction-quantity button:hover:not(:disabled),
+.collection-lot-correction-quantity button:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent-text);
+  outline: none;
+}
+
+.collection-lot-correction-quantity button:disabled {
+  opacity: 0.5;
+  cursor: var(--cursor-progress, progress);
+}
+
+.collection-lot-correction-marks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+
+.collection-lot-correction-marks label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--warm-d9);
+  cursor: var(--cursor-pointer, pointer);
+  font-size: var(--text-label);
+}
+
+.collection-lot-correction input[type="checkbox"] {
+  color-scheme: dark;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--accent);
+  cursor: var(--cursor-pointer, pointer);
+}

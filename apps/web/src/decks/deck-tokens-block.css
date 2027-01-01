@@ -1,0 +1,21 @@
+.deck-tokens-block {
+  margin-block-start: 16px;
+}
+
+.deck-tokens-block h2 {
+  margin: 0 0 8px;
+  font-size: var(--text-large);
+}
+
+/* The tools button is a disclosure: its open state gets the same lit look as a pressed tools button. */
+.deck-tokens-toggle[aria-expanded="true"],
+.deck-tokens-toggle[aria-expanded="true"]:hover {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--grey-0f);
+}
+
+.deck-tokens-block h3 {
+  margin: 12px 0 6px;
+  font-size: var(--text-body);
+}

@@ -1,0 +1,194 @@
+/* The deck image editor follows ManaBox's order inside the shared sheet. */
+.deck-image-sheet {
+  display: flex;
+  width: min(40rem, calc(var(--layout-viewport-width) - 1.5rem));
+  max-height: calc(var(--layout-viewport-dynamic-height) - 1.5rem);
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.deck-image-preview {
+  flex: 0 0 auto;
+  min-height: 8rem;
+}
+
+.deck-image-preview-copy {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.15rem;
+  padding-right: 7rem;
+}
+
+.deck-image-preview-copy > span {
+  color: var(--grey-dd);
+  font-size: var(--text-label);
+}
+
+.deck-image-preview-colors {
+  position: absolute;
+  z-index: 2;
+  right: 0.8rem;
+  bottom: 0.75rem;
+}
+
+.deck-image-preview-colors .commander-colors {
+  gap: 4px;
+}
+
+.deck-image-name {
+  flex: 0 0 auto;
+  margin-top: 0.9rem;
+}
+
+.deck-image-controls {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.9rem;
+}
+
+.deck-image-search {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.deck-image-search input {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.deck-image-versions {
+  flex: 0 0 auto;
+  min-height: 44px;
+  white-space: nowrap;
+}
+
+.deck-image-grid {
+  display: grid;
+  flex: 1 1 auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+  min-height: 0;
+  margin-top: 0.9rem;
+  padding: 0.15rem 0.15rem 0.4rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.deck-image-card {
+  display: grid;
+  align-content: start;
+  gap: 0.3rem;
+  min-width: 0;
+  padding: 0.3rem;
+  border: 2px solid transparent;
+  border-radius: var(--radius-tile);
+  color: inherit;
+  background: var(--grey-20);
+  cursor: var(--cursor-pointer, pointer);
+  font: inherit;
+  text-align: left;
+}
+
+.deck-image-card:hover {
+  border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+}
+
+.deck-image-card:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+
+.deck-image-card[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--grey-2c);
+}
+
+.deck-image-card-frame {
+  display: block;
+  aspect-ratio: 488 / 680;
+  overflow: hidden;
+  border-radius: 0.35rem;
+  background: var(--grey-15);
+}
+
+.deck-image-card-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.deck-image-card-name {
+  overflow-wrap: anywhere;
+  color: var(--warm-e6);
+  font-size: var(--text-small);
+  line-height: 1.25;
+}
+
+.deck-image-card-meta {
+  color: var(--grey-a9);
+  font-size: var(--text-tiny);
+  line-height: 1.2;
+}
+
+.deck-image-message,
+.deck-image-no-match {
+  flex: 0 0 auto;
+  margin: 0.75rem 0 0;
+  color: var(--grey-b3);
+  font-size: var(--text-label);
+}
+
+.deck-image-no-match {
+  padding: 0.55rem 0.7rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 42%, transparent);
+  border-radius: var(--radius-tile);
+  color: var(--accent-text);
+  background: color-mix(in srgb, var(--accent-ink) 42%, transparent);
+}
+
+.deck-image-error {
+  flex: 0 0 auto;
+}
+
+.deck-image-load-error {
+  display: grid;
+  flex: 0 0 auto;
+  justify-items: start;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid rgb(from var(--danger) r g b / 0.66);
+  border-radius: var(--radius-tile);
+  color: var(--danger);
+  background: rgba(107, 28, 22, 0.38);
+}
+
+.deck-image-load-error p {
+  margin: 0;
+}
+
+.deck-image-actions {
+  flex: 0 0 auto;
+  justify-content: flex-end;
+}
+
+@media (max-width: 480px) {
+  .deck-image-sheet {
+    width: calc(100vw - 1rem);
+  }
+
+  .deck-image-controls {
+    flex-wrap: wrap;
+  }
+
+  .deck-image-search {
+    flex-basis: 100%;
+  }
+
+  .deck-image-grid {
+    gap: 0.45rem;
+  }
+}

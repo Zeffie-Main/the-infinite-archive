@@ -1,0 +1,81 @@
+/* Replacement enrollment row inside the Backups panel. Every value wraps so
+   long local paths never widen the Settings dialog or add horizontal scrolling. */
+.backup-replacement {
+  display: block;
+  min-width: 0;
+}
+
+.backup-replacement p,
+.backup-replacement small {
+  min-width: 0;
+  margin: 6px 0 0;
+  overflow-wrap: anywhere;
+  font-size: var(--text-small);
+  line-height: 1.45;
+}
+
+.backup-replacement__outcome,
+.backup-replacement__state {
+  color: var(--warm-ef);
+}
+
+.backup-replacement__reason,
+.backup-replacement__busy {
+  color: var(--grey-d2);
+}
+
+.backup-replacement__problem {
+  display: grid;
+  min-width: 0;
+  justify-items: start;
+  gap: 5px;
+}
+
+.backup-replacement__paths {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+  color: var(--grey-99);
+  font-size: var(--text-small);
+  line-height: 1.4;
+}
+
+.backup-replacement__paths span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.backup-replacement__confirm-label {
+  display: flex;
+  min-width: 0;
+  max-width: 320px;
+  align-items: flex-start;
+  gap: 6px;
+  color: var(--grey-be);
+  font-size: var(--text-small);
+  line-height: 1.4;
+}
+
+.backup-replacement__confirm-label input {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  margin: 0.1rem 0 0;
+  accent-color: var(--accent);
+}
+
+.backup-replacement__confirm-label input:focus-visible {
+  outline: 2px solid var(--accent-bright);
+  outline-offset: 3px;
+}
+
+.backup-replacement .settings-row__control {
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+@media (max-width: 760px) {
+  .backup-replacement .settings-row__control {
+    align-items: flex-start;
+  }
+}

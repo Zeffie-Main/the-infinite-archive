@@ -1,0 +1,2193 @@
+{
+  "schema_version": 1,
+  "rule_version": "reviewed-social-flags-1",
+  "reviewer": "The Infinite Archive maintainers",
+  "date": "2026-12-17",
+  "source": "Rows derive from card rules text and Commander Spellbook combo records.",
+  "cards": [
+    {
+      "oracle_id": "0004ebd0-dfd6-4276-b4a6-de0003e94237",
+      "flag": "mass_land_denial",
+      "evidence": "\"As long as this artifact is untapped, players can't untap more than two permanents during their untap steps.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "052838cb-dcf0-46f5-82b1-c3ed863b42b7",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all creatures and lands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "057fa60b-10b0-4612-be0d-157076c82241",
+      "flag": "mass_land_denial",
+      "evidence": "\"Islands don't untap during their controllers' untap steps.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "05c2dec2-d2f7-4036-b91f-4fccba10a8bb",
+      "flag": "mass_land_denial",
+      "evidence": "\"Nonbasic lands don't untap during their controllers' untap steps.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "0cdc86c4-8c68-4ba6-8165-511f32156a4c",
+      "flag": "mass_land_denial",
+      "evidence": "\"When this creature becomes monstrous, each player sacrifices three lands of their choice.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "0da68ca2-07fd-4359-95a9-fb2f815e6ed0",
+      "flag": "mass_land_denial",
+      "evidence": "\"Each player sacrifices four lands of their choice.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "14062abe-14df-4dbe-ad7b-530e5f6c4988",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all Plains.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "15232fee-094f-4a6b-9511-c8e2e7a8c520",
+      "flag": "mass_land_denial",
+      "evidence": "\"Exile all lands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "17fa98cd-ed8f-483f-9525-7e989a82ebb2",
+      "flag": "mass_land_denial",
+      "evidence": "\"Each player chooses a number of lands they control equal to the number of lands controlled by the player who controls the fewest, then sacrifices the rest.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "18994c4c-9b5d-4b58-a5c3-646fbc92f9c7",
+      "flag": "mass_land_denial",
+      "evidence": "\"Each player sacrifices X lands of their choice.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "1d45f248-5b83-4377-a3ba-4eae48e63ca1",
+      "flag": "mass_land_denial",
+      "evidence": "\"Each player chooses six lands they control, then sacrifices the rest.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "1d9b8859-14e3-4bbe-ad92-916b25a37b31",
+      "flag": "mass_land_denial",
+      "evidence": "\"Then destroy all Plains that weren't chosen this way by any player.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "1dcbd583-3388-4b34-a7cd-131648aa6abd",
+      "flag": "mass_land_denial",
+      "evidence": "\"As long as this artifact is untapped, players can't untap more than one land during their untap steps.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "221d0305-94db-4791-9dc7-89ee96c7fcd6",
+      "flag": "mass_land_denial",
+      "evidence": "\"Whenever a player casts a spell, that player returns a land they control to its owner's hand.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "230ee0b4-eb75-457f-b171-72d585cfb5aa",
+      "flag": "mass_land_denial",
+      "evidence": "\"Exile all nontoken permanents.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "262dd956-d90d-4782-91b6-6d183ec08b6c",
+      "flag": "mass_land_denial",
+      "evidence": "\"Whenever a creature dies, that creature's controller sacrifices a land of their choice.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "264cb7f6-6d36-4e58-87f4-83ccaa998a32",
+      "flag": "mass_land_denial",
+      "evidence": "\"Threshold — Each player sacrifices all lands they control instead if there are seven or more cards in your graveyard.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "265236d1-d96c-4424-835e-a0fe91c41170",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all lands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "285ecbd5-ff7c-4919-ab0b-7fc05e5a0a0a",
+      "flag": "mass_land_denial",
+      "evidence": "\"Return all permanents to their owners' hands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "31be715f-9ad3-435c-9e52-e108fe96b969",
+      "flag": "mass_land_denial",
+      "evidence": "\"Whenever equipped creature deals combat damage to a player, destroy all permanents other than this Equipment.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "341803d9-fd29-4721-81bf-ae9b7f1c01d2",
+      "flag": "mass_land_denial",
+      "evidence": "\"I — Destroy all lands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "35064a72-c052-496f-8f1a-6dbc5e617d3f",
+      "flag": "mass_land_denial",
+      "evidence": "\"Whenever a player taps a land for mana, if it's not that player's turn, destroy that land.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "3a51485b-31b2-4fa5-824a-a919f9d28ca8",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all Islands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "3e229329-65e4-4240-959a-b97b26908c0e",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all nonbasic lands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "4013b4c2-c9ed-4d14-90f0-97214ec1fded",
+      "flag": "mass_land_denial",
+      "evidence": "\"If a land is tapped for mana, it produces {B} instead of any other type and amount.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "46b83657-1699-4162-a4bb-b792da396fe6",
+      "flag": "mass_land_denial",
+      "evidence": "\"For each land, destroy that land unless any player pays 1 life.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "47496941-8007-45a0-a981-76c683cbddc1",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all artifacts, creatures, and lands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "4a3c6d0e-6d77-4434-95f4-737879de026f",
+      "flag": "mass_land_denial",
+      "evidence": "\"Each player sacrifices X lands of their choice.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "4a7b89b2-5fe9-4d39-9d42-3ca78bcf6d40",
+      "flag": "mass_land_denial",
+      "evidence": "\"Each player chooses from the lands they control a land of each basic land type, then sacrifices the rest.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "4c68282b-776f-463a-9652-f611538c53ee",
+      "flag": "mass_land_denial",
+      "evidence": "\"…ayer chooses a number of permanents they control equal to the number of permanents controlled by the player who controls the fewest, then sacrifices the rest\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "514fdac0-95f4-4034-b891-283fe0fb6da6",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all lands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "539d7c1a-b5e9-4204-9109-ddb2e8dec168",
+      "flag": "mass_land_denial",
+      "evidence": "\"…then discards a third of the cards in their hand, then sacrifices a third of the creatures they control of their choice, then sacrifices a third of the lands\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5458689c-48e0-48b6-bda8-048fa4718734",
+      "flag": "mass_land_denial",
+      "evidence": "\"At the beginning of each player's end step, that player sacrifices an untapped land of their choice.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "54e86bc8-ff48-49be-902c-4923d59901a7",
+      "flag": "mass_land_denial",
+      "evidence": "\"When this creature dies, destroy all permanents at the beginning of the next end step.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5843bf12-27db-4e7d-81ee-98874bea72c7",
+      "flag": "mass_land_denial",
+      "evidence": "\"−15: Exile all other permanents.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5935e9b3-b9b9-413c-ba17-103f5792131a",
+      "flag": "mass_land_denial",
+      "evidence": "\"Return all Islands to their owners' hands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "59dbc873-72d9-4e7b-9442-2c7b8e8523e1",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all nonbasic lands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5a51b168-02d1-4eb4-8ccc-614ab6f6cffa",
+      "flag": "mass_land_denial",
+      "evidence": "\"Whenever a land is tapped for mana, return it to its owner's hand.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5b287dcc-f853-4df1-8ddf-5b8b2adc2873",
+      "flag": "mass_land_denial",
+      "evidence": "\"When this enchantment enters, each player chooses five lands they control and sacrifices the rest.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5b33bfbf-e4e1-43de-9c96-ccdc2916510a",
+      "flag": "mass_land_denial",
+      "evidence": "\"−7: You get an emblem with \"Your opponents can't untap more than two permanents during their untap steps.\"\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5e958212-6a5b-4288-8d31-f1572619d7dc",
+      "flag": "mass_land_denial",
+      "evidence": "\"−9: Each opponent chooses a permanent they control of each permanent type and sacrifices the rest.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "60e95faf-1496-4298-9588-52b50b05fc6b",
+      "flag": "mass_land_denial",
+      "evidence": "\"Each player chooses three permanents they control, then sacrifices the rest.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "6679b462-3c90-418c-8727-acd1a61d988b",
+      "flag": "mass_land_denial",
+      "evidence": "\"When you cycle this card, destroy all lands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "6800d01c-345d-4932-a2a4-8df0fb1902f2",
+      "flag": "mass_land_denial",
+      "evidence": "\"Nonbasic lands are Mountains.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "680f5eca-b98e-4f73-a852-ab629d94297e",
+      "flag": "mass_land_denial",
+      "evidence": "\"Each player loses X life, discards X cards, sacrifices X creatures of their choice, then sacrifices X lands of their choice.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "6ae3c3a2-bd17-4fea-ae27-9d2d1eaf8cc0",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all Forests.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "6fde4790-4186-4786-aa1a-b6a53bfadc1c",
+      "flag": "mass_land_denial",
+      "evidence": "\"Islands don't untap during their controllers' untap steps.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "70d4f764-fca1-477a-9b0f-bbfcc1f7dfb1",
+      "flag": "mass_land_denial",
+      "evidence": "\"Exile all permanents.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "7421b711-81a4-4042-b024-f55bf9ff203f",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all Islands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "7bdfe368-353c-4f8d-851f-05b7ea9f905d",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all artifacts, creatures, and lands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+      "flag": "mass_land_denial",
+      "evidence": "\"Return all permanents to their owners' hands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "82c8f5dd-563d-4fd0-bd43-7ee2001d3777",
+      "flag": "mass_land_denial",
+      "evidence": "\"Exile all permanents.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "84910453-e5dc-4bff-8554-86a5f4ab2746",
+      "flag": "mass_land_denial",
+      "evidence": "\"Nonbasic lands are Islands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "87f82107-eaba-484a-800d-e61a0cc5e1f2",
+      "flag": "mass_land_denial",
+      "evidence": "\"If it was kicked, destroy all lands instead.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "885c2943-8f47-4faa-9953-4ea045ab7eea",
+      "flag": "mass_land_denial",
+      "evidence": "\"Your opponents can't untap more than two permanents during their untap steps.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "90646d77-9b35-4f87-94ee-255c9f150456",
+      "flag": "mass_land_denial",
+      "evidence": "\"When this creature enters, exile all lands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "94c64d41-d756-42b6-b0e7-0a351d64a68c",
+      "flag": "mass_land_denial",
+      "evidence": "\"As long as Zhao has a conqueror counter on him, nonbasic lands are Mountains.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+      "flag": "mass_land_denial",
+      "evidence": "\"Nonbasic lands are Mountains.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "96a4e515-2b4e-4c2d-aa1a-963597484723",
+      "flag": "mass_land_denial",
+      "evidence": "\"Each land with an activated ability that isn't a mana ability doesn't untap during its controller's untap step.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "98b88734-09e2-4209-a787-9b5b345391f9",
+      "flag": "mass_land_denial",
+      "evidence": "\"At the beginning of each player's upkeep, that player sacrifices a land of their choice.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "9b02fc38-d155-4bde-b8c3-e3b92975cfc5",
+      "flag": "mass_land_denial",
+      "evidence": "\"3 — Destroy all lands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a04d05ed-1b9b-4407-8780-c75c102a94dd",
+      "flag": "mass_land_denial",
+      "evidence": "\"Players skip their untap steps.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a24e05fb-dffb-4400-b4ca-22fdde45e7a7",
+      "flag": "mass_land_denial",
+      "evidence": "\"All Mountains are Plains.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a4a9c2bb-e6d0-4665-8b2f-e90c78784303",
+      "flag": "mass_land_denial",
+      "evidence": "\"All Mountains are Plains.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a8cf1379-0195-4e11-b994-481ef1284245",
+      "flag": "mass_land_denial",
+      "evidence": "\"Players skip their untap steps.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "aba1d01e-c340-47a3-8432-9d8c4a5cdfe0",
+      "flag": "mass_land_denial",
+      "evidence": "\"Remove a divinity counter from Myojin of Infinite Rage: Destroy all lands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "ae0b8c13-0a71-4a60-bf9f-6e2da9503e9c",
+      "flag": "mass_land_denial",
+      "evidence": "\"Exile all permanents.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "b0479ca4-e925-4aa7-a4fa-f7e01f899ac5",
+      "flag": "mass_land_denial",
+      "evidence": "\"Each player chooses from among the permanents they control an artifact, a creature, an enchantment, and a land, then sacrifices the rest.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "b0967525-554b-41eb-b639-75fe36e0fe57",
+      "flag": "mass_land_denial",
+      "evidence": "\"Each player sacrifices five lands of their choice.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "b922f057-1c91-43eb-b74a-8a933b1be2d2",
+      "flag": "mass_land_denial",
+      "evidence": "\"Players can't untap more than one nonbasic land during their untap steps.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "bb9e1d12-ebcc-4a8a-baef-9f69638a51cd",
+      "flag": "mass_land_denial",
+      "evidence": "\"Each player sacrifices a land of their choice for each card in your hand.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "c281f436-8c77-48f7-b31c-d40cd7f9ed6a",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all Plains.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "c6e4a5c6-3c9b-49d5-8288-1be46be657dc",
+      "flag": "mass_land_denial",
+      "evidence": "\"Whenever a creature dies, that creature's controller sacrifices a land of their choice.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all lands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "ca79d130-6387-47b0-bde8-f45dd93f9221",
+      "flag": "mass_land_denial",
+      "evidence": "\"Each player chooses a number of lands they control equal to the number of lands controlled by the player who controls the fewest, then sacrifices the rest.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "cf0799f3-ef64-4fcc-924a-5265e52c9727",
+      "flag": "mass_land_denial",
+      "evidence": "\"At the beginning of your upkeep, if there are seven or more lands on the battlefield, sacrifice this enchantment and destroy all lands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d2aaf485-8c74-4a27-b80b-f600c20d8b9c",
+      "flag": "mass_land_denial",
+      "evidence": "\"Lands don't untap during their controllers' untap steps.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d4cbf380-1a05-48ea-9187-de931b00866d",
+      "flag": "mass_land_denial",
+      "evidence": "\"Lands don't untap during their controllers' untap steps.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d5e02fa5-827e-414b-acb5-932de4bb3ee3",
+      "flag": "mass_land_denial",
+      "evidence": "\"When this creature enters, each player sacrifices all lands they control except for three.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d7644325-8a0f-4f40-bab6-518df7ac1d14",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all nonartifact permanents.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "da286f5d-6fc9-498f-9629-b4dcb02d1a01",
+      "flag": "mass_land_denial",
+      "evidence": "\"Exile all permanents and all cards from all graveyards.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "dd821fca-79a0-48a9-b1cf-5a496bc04f65",
+      "flag": "mass_land_denial",
+      "evidence": "\"If a land is tapped for mana, it produces {B} instead of any other type.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "e0587218-206e-41ed-af3c-f06b7a668e90",
+      "flag": "mass_land_denial",
+      "evidence": "\"If a land is tapped for mana, it produces colorless mana instead of any other type.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "e78673c4-a969-443f-b1a4-0eb37b8111af",
+      "flag": "mass_land_denial",
+      "evidence": "\"Permanents don't untap during their controllers' untap steps.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "ed450f48-e69d-48d7-82cc-79cf89b2a1fb",
+      "flag": "mass_land_denial",
+      "evidence": "\"Each player chooses a number of lands they control equal to the number of lands controlled by the player who controls the fewest, then sacrifices the rest\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "ed68160e-5e3d-44f2-ac7a-3749fda10119",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all lands or all creatures.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "ef2b1565-7b02-4cab-9031-beb1701ee929",
+      "flag": "mass_land_denial",
+      "evidence": "\"Destroy all Islands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "f7544a96-46b3-4cdc-8b14-c7b6daecdabd",
+      "flag": "mass_land_denial",
+      "evidence": "\"At the beginning of each player's upkeep, that player sacrifices a nonbasic land of their choice.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "fb4d99c2-daec-430a-9ca2-5a178a96618b",
+      "flag": "mass_land_denial",
+      "evidence": "\"{2}{W}{W}, {T}, Exile Urza's Sylex: Each player chooses six lands they control. Destroy all other permanents.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "fddc93a2-912e-402a-9d0e-34f778e659ea",
+      "flag": "mass_land_denial",
+      "evidence": "\"Return all lands to their owners' hands.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "04dc2e9c-312c-4af8-950c-6a7ed859c9be",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "0ec36301-6282-49d4-85ea-6a46708e2f60",
+      "flag": "long_turn",
+      "evidence": "\"Target player takes an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "0efbf29c-09a0-4472-83ad-8d692c0232a5",
+      "flag": "long_turn",
+      "evidence": "\"If it had seven or more verse counters on it, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "0fb9ea76-9065-4870-9256-d9fdb88fac85",
+      "flag": "long_turn",
+      "evidence": "\"• C — Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "13da5255-2fc5-43a4-a44c-13a5d9ff77c3",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "17abf8c6-70b6-4877-a0f2-a87b22fb2828",
+      "flag": "long_turn",
+      "evidence": "\"When this creature leaves the battlefield, you take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "201b8936-18f4-4881-a1d4-c308cf3832bf",
+      "flag": "long_turn",
+      "evidence": "\"Exhaust — Waterbend {20}: Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "271d8db6-8606-46d7-9812-75aa22fcfd8e",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "29e3371d-aa41-46a9-921a-96565be47eff",
+      "flag": "long_turn",
+      "evidence": "\"Whenever chaos ensues, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "324af60d-142b-4b6c-afe9-6aa36267d5ee",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "34e1477a-c0fb-4364-bb93-04a85c0c2517",
+      "flag": "long_turn",
+      "evidence": "\"You take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "360039a5-1cbd-4ee3-8f94-21b5348e106a",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "3ba50802-57d0-450e-9e2f-a46a09d2f6bb",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one if an opponent cast a blue spell this turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "3da5977a-36d4-4f32-ab9b-8b93809d818d",
+      "flag": "long_turn",
+      "evidence": "\"{T}, Sacrifice five artifacts: Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "402ba90d-6c41-49ee-ab50-7f0a466f66fe",
+      "flag": "long_turn",
+      "evidence": "\"When you set this scheme in motion, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "487485a6-cf79-48c0-bea9-0ec6b3ee253c",
+      "flag": "long_turn",
+      "evidence": "\"{T}, Remove three charge counters from this artifact: Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "4bdffa67-e6b3-4588-b76e-c11db6f043ca",
+      "flag": "long_turn",
+      "evidence": "\"{T}, Remove an eon counter from this land and return it to its owner's hand: Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "54dd35ee-6f89-460d-9370-72bc3fa6840a",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "574044cf-2e2f-4b5c-b4d1-cf05ba814ab2",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "58e7e904-a925-48fb-998a-17c647a2c448",
+      "flag": "long_turn",
+      "evidence": "\"Remove 121 charge counters from this Vehicle: Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "59b2a90e-542f-4fb0-b290-ac79dc2892a4",
+      "flag": "long_turn",
+      "evidence": "\"If you win the flip, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5afbd367-19c7-418f-994d-a7958fb1c4ae",
+      "flag": "long_turn",
+      "evidence": "\"Target player takes an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5c58b8e6-c572-461e-893e-a8c05f20ba17",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "69428825-3c40-486d-b051-14e97a598ce6",
+      "flag": "long_turn",
+      "evidence": "\"Pay eight {E}, Exile Gonti's Aether Heart: Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "6b6ac99a-7548-4cad-9fe5-ea611618ab9e",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "6c1d22d4-f28e-4041-a9b6-1575e8929b61",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "70773879-b773-4e81-99ca-8f4bba478962",
+      "flag": "long_turn",
+      "evidence": "\"Time Compression — When this creature transforms into Ultimecia, Omnipotent, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "72e56963-a9dd-44dc-a4d3-992b4d89dd28",
+      "flag": "long_turn",
+      "evidence": "\"Target player takes two extra turns after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "75ed6946-e7b1-4bf8-a05c-62a2ba5a6c79",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one for each coin that comes up heads.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "761bb894-d3f9-4248-af76-1559c502e342",
+      "flag": "long_turn",
+      "evidence": "\"−9: Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "85909caa-d2ad-4487-b9b7-6ac60a14b833",
+      "flag": "long_turn",
+      "evidence": "\"Target player takes an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "89aa65d9-2502-40b0-90b6-b25a8e9f6155",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "8b886623-5c96-48dd-a3d2-fd5865c58ff5",
+      "flag": "long_turn",
+      "evidence": "\"If time gets more votes, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "8d0adc5c-3fdd-4e22-b783-5651f8e57b65",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "900ca697-ad38-4b2b-bc74-2ff7eb6ea951",
+      "flag": "long_turn",
+      "evidence": "\"When you cast this spell, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "982f70af-077f-40df-b2fe-7c80ebcc7712",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "99d4d99d-cf56-45aa-aa39-a250695612f2",
+      "flag": "long_turn",
+      "evidence": "\"{T}: Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "9ab36915-b600-4970-961a-403f5da0dba1",
+      "flag": "long_turn",
+      "evidence": "\"If you do, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "9fc7aba7-eda2-4134-9c10-31ee35201b72",
+      "flag": "long_turn",
+      "evidence": "\"Planeswalkers you control have \"[0]: Proliferate\" and \"[−12]: Take an extra turn after this one.\"\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a1e691f3-a3e9-4cfa-a761-d7e020364dfa",
+      "flag": "long_turn",
+      "evidence": "\"When you do, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a69265b2-0e37-4d86-866e-e4a923233b4d",
+      "flag": "long_turn",
+      "evidence": "\"For each time vote, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "aa19bbf0-7de3-4ec3-a98b-2ac7533c6b0b",
+      "flag": "long_turn",
+      "evidence": "\"At the beginning of your upkeep, if you have 5 or less life, sacrifice this enchantment and take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "b1461f2a-2f12-49ae-8821-d934dddcb567",
+      "flag": "long_turn",
+      "evidence": "\"If this spell's prowl cost was paid, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "b19ff0dd-2041-461f-aa62-6dc273e4bbe5",
+      "flag": "long_turn",
+      "evidence": "\"At the beginning of each end step, if it's not your turn, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "b6b91ea7-a22c-4835-8c62-3360b0fd3a8b",
+      "flag": "long_turn",
+      "evidence": "\"Whenever Medomai deals combat damage to a player, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "bc842838-1993-4480-b8fe-f9d9f2dee7a4",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "bdbf70da-af38-4827-9b8b-39f553ebd34a",
+      "flag": "long_turn",
+      "evidence": "\"Remove all +1/+1 counters from this creature: For each five counters removed this way, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "bdf4c82b-b3bd-4d57-8c2c-c99f1270577a",
+      "flag": "long_turn",
+      "evidence": "\"If this spell's intensity is 4, instead take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "c216b924-88ac-4853-9e95-0c345c09eeb6",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d0209d3f-3f7e-4fd5-bce5-10bce6f29c86",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d0896996-ee31-402e-b642-4e7cca4929fe",
+      "flag": "long_turn",
+      "evidence": "\"{2}{U}{U}, {T}, Put this creature on the bottom of its owner's library: Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d5b9b75d-4bf0-4328-9bb3-7b260a0c46af",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d899b1a6-8c85-4996-a4c3-13f939afa955",
+      "flag": "long_turn",
+      "evidence": "\"When you set this scheme in motion, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "da6e24a4-8adc-41a1-b5eb-3e31dc1250c9",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "dbd6a94b-62ff-4a10-9d52-bdd90b26e425",
+      "flag": "long_turn",
+      "evidence": "\"Target player takes an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "df33f381-ff74-4ef2-8396-443019590006",
+      "flag": "long_turn",
+      "evidence": "\"If you win the flip, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "e802fb53-7cf5-46bc-8a0b-f99cf5c20f74",
+      "flag": "long_turn",
+      "evidence": "\"−10: Take two extra turns after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "eaa47a9b-79ad-4f42-a98b-dcf76138207c",
+      "flag": "long_turn",
+      "evidence": "\"If you control a Whale and haven't begun an extra turn this game, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "f3b10d09-50d5-4c79-9dff-6c194ac119f1",
+      "flag": "long_turn",
+      "evidence": "\"Take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "fe1b0b19-0994-4bc7-ab6c-d1419d274f40",
+      "flag": "long_turn",
+      "evidence": "\"If you do, take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "fe2afa18-54d0-4595-af27-256398793a42",
+      "flag": "long_turn",
+      "evidence": "\"If Ugin's Nexus would be put into a graveyard from the battlefield, instead exile it and take an extra turn after this one.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "33017203-233e-498e-806e-94b1dccf5c35",
+      "flag": "stax_lock",
+      "evidence": "\"Each player can't cast more than one spell each turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "3c8cbf0f-0288-4b5e-bd4f-0f208670b6b5",
+      "flag": "stax_lock",
+      "evidence": "\"Each player can't cast more than one spell each turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "4c77de57-29fd-45ba-b2c7-eef231c6b7c7",
+      "flag": "stax_lock",
+      "evidence": "\"Each player can't cast more than one non-Phyrexian spell each turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "53e88e64-6f82-4154-a66e-6aeb0154b368",
+      "flag": "stax_lock",
+      "evidence": "\"Each player can't cast more than one spell each turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "6284ef01-d17d-4584-aecb-1b841ae638e5",
+      "flag": "stax_lock",
+      "evidence": "\"Each player can't cast more than one noncreature spell each turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "bf77c996-df58-45d8-bce7-6de3e4fa20da",
+      "flag": "stax_lock",
+      "evidence": "\"Each opponent can't cast more than one spell each turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+      "flag": "stax_lock",
+      "evidence": "\"Each player can't cast more than one spell each turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "dc9da00f-7624-4926-8d75-fd945f1b8a29",
+      "flag": "stax_lock",
+      "evidence": "\"Each player can't cast more than one spell each turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "ec3471ad-b65c-4e35-a7d1-68da9555a9ec",
+      "flag": "stax_lock",
+      "evidence": "\"Each player who has cast a nonartifact spell this turn can't cast additional nonartifact spells.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "f5e3c26c-c28c-455f-a682-2597e4b92d10",
+      "flag": "stax_lock",
+      "evidence": "\"Each player can't cast more than one spell each turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "188da0ad-8524-4fb2-915e-1876dc9df89f",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 1575-4321: Peregrin Took + Nuka-Cola Vending Machine, 2 cards, speed 5",
+      "source": "Commander Spellbook combo record 1575-4321, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "1915a311-209b-4628-8122-af3055a78fed",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 3966-4789: Exquisite Blood + Cliffhaven Vampire, 2 cards, no extra mana needed, speed 5; features Infinite lifegain triggers, Infinite lifeloss, Infinite lifegain",
+      "source": "Commander Spellbook combo record 3966-4789, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "1c857fa4-e823-494d-9ea4-7eb9e719c9b6",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 1526-2645: Staff of Domination + Circle of Dreams Druid, 2 cards, speed 5",
+      "source": "Commander Spellbook combo record 1526-2645, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "1d725121-e50c-42f0-9128-56802f07c89e",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 527-2645: Staff of Domination + Selvala, Heart of the Wilds, 2 cards, speed 5",
+      "source": "Commander Spellbook combo record 527-2645, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "6cfb03e5-aca6-4fe2-a3f1-93e1f0cbf9e1",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 1575-4321: Peregrin Took + Nuka-Cola Vending Machine, 2 cards, speed 5",
+      "source": "Commander Spellbook combo record 1575-4321, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "6e2c2423-d854-4478-99e6-64f29851f026",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 2645-3151: Staff of Domination + Elvish Archdruid, 2 cards, speed 5",
+      "source": "Commander Spellbook combo record 2645-3151, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "73089a39-a2f6-4aa2-a058-e6551475153d",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 690-3966: Sanguine Bond + Exquisite Blood, 2 cards, no extra mana needed, speed 5; features Infinite lifegain triggers, Infinite lifeloss, Infinite lifegain",
+      "source": "Commander Spellbook combo record 690-3966, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "7336a541-3ae9-4ab2-acb8-f574c0a5b3a9",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 314-3966: Vito, Thorn of the Dusk Rose + Exquisite Blood, 2 cards, no extra mana needed, speed 5; features Infinite lifegain triggers, Infinite lifeloss, Infinite lifegain",
+      "source": "Commander Spellbook combo record 314-3966, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "7bf5196d-a16c-418f-943c-2128e40c55da",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 2939-3966: Defiant Bloodlord + Exquisite Blood, 2 cards, speed 5",
+      "source": "Commander Spellbook combo record 2939-3966, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "8f933fae-6c0c-42d7-a817-14760d8285cd",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 2939-3966: Defiant Bloodlord + Exquisite Blood, 2 cards, speed 5",
+      "source": "Commander Spellbook combo record 2939-3966, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "9ac57a10-3402-4656-9079-f713884cde35",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 2868-4629: Ojer Axonil, Deepest Might // Temple of Power + Pyrohemia, 2 cards, speed 5",
+      "source": "Commander Spellbook combo record 2868-4629, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "d3b7b541-6f05-46c1-8031-c848c4bd4635",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 2868-4629: Ojer Axonil, Deepest Might // Temple of Power + Pyrohemia, 2 cards, speed 5",
+      "source": "Commander Spellbook combo record 2868-4629, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "d7888719-647d-4022-a211-822fa09f0791",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 1526-2645: Staff of Domination + Circle of Dreams Druid, 2 cards, speed 5",
+      "source": "Commander Spellbook combo record 1526-2645, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "da46904c-8fb8-44c2-b2ab-775a1cc12ec3",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 4821-5261: Dramatic Reversal + Isochron Scepter, 2 cards, speed 5",
+      "source": "Commander Spellbook combo record 4821-5261, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "ddd649f4-dbaf-48ec-8ff7-95581257772d",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 4821-5261: Dramatic Reversal + Isochron Scepter, 2 cards, speed 5",
+      "source": "Commander Spellbook combo record 4821-5261, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "ee35de1c-aef1-4bd4-85fd-fe77bc927790",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 2436-2645: Staff of Domination + Marwyn, the Nurturer, 2 cards, speed 5",
+      "source": "Commander Spellbook combo record 2436-2645, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "f122624f-f30d-444e-a62a-939829241045",
+      "flag": "fast_combo",
+      "evidence": "Commander Spellbook combo 81-2645: Staff of Domination + Kami of Whispered Hopes, 2 cards, speed 5",
+      "source": "Commander Spellbook combo record 81-2645, cached in data/spellbook-brackets.json",
+      "date": "2026-11-17"
+    },
+    {
+      "oracle_id": "00b9d3a3-fd64-4757-9159-b3af06b5f5b1",
+      "flag": "theft",
+      "evidence": "\"When Sauron enters, gain control of target creature an opponent controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "00bf9859-d5bf-455a-a4be-965ea4250c7e",
+      "flag": "theft",
+      "evidence": "\"At the beginning of combat on your turn, if two or more players have lost the game, gain control of all goaded and/or suspected creatures until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "010e0d5c-e751-4f67-b305-8a598cc1f0de",
+      "flag": "theft",
+      "evidence": "\"Enchanted land has \"{T}, Discard a card: Gain control of target creature until end of turn.\"\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "03a0f7ac-de8a-43cf-be15-07d31e9d6188",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "060e7187-0c7d-4022-9a1f-36a6f75314ca",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "07190a8b-2a59-45b3-9fbf-505161698a9c",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature. Untap that creature. It gains haste until end of turn. Sacrifice it at the beginning of the next end step.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "092ceffb-1ee4-452c-b15e-5b79267d42a6",
+      "flag": "theft",
+      "evidence": "\"−3: Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "09a32aff-13fc-4699-90ca-3c9e0271beec",
+      "flag": "theft",
+      "evidence": "\"When you set this scheme in motion, gain control of target creature an opponent controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "0b1f6e77-55db-4638-9030-3f4e4d37eb1b",
+      "flag": "theft",
+      "evidence": "\"Whenever this creature or another Dinosaur you control with flying enters, gain control of target creature an opponent controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "1049bc06-83de-4ed6-ae38-f259e5038a95",
+      "flag": "theft",
+      "evidence": "\"{3}{R}: Gain control of target creature an opponent controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "140b58b9-7e82-4feb-99d7-5e8b707b845c",
+      "flag": "theft",
+      "evidence": "\"When this creature enters, gain control of target creature an opponent controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "145ef633-a2e0-4bd9-a866-5767821eb44f",
+      "flag": "theft",
+      "evidence": "\"When this creature enters, gain control of target creature with mana value less than or equal to the number of Vampires you control until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "15d794f4-7789-40e3-9ee0-b09250c0516d",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "169c468e-0e17-450b-8954-df47d78ad8f8",
+      "flag": "theft",
+      "evidence": "\"Whenever you cast a Spirit or Arcane spell, you may gain control of target creature with that spell's mana value until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "170adfe9-ffbe-40b1-b665-e756e7eb0302",
+      "flag": "theft",
+      "evidence": "\"When this creature is turned face up, if it's your turn, gain control of another target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "17c0cf45-a031-40e8-a37f-eda98a8f785b",
+      "flag": "theft",
+      "evidence": "\"Gain control of that Equipment until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "1afb9ce6-658e-40e4-a4a2-9a68182a1e73",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "1b1dc78b-0102-49d6-8e54-89bc18a1628f",
+      "flag": "theft",
+      "evidence": "\"When this creature enters, if it was kicked, gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "1dae6f39-2cbd-485c-b190-017a26401fd4",
+      "flag": "theft",
+      "evidence": "\"When this creature enters, gain control of target permanent until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "1e9053b5-5cca-486c-9dd8-b198a7b666bf",
+      "flag": "theft",
+      "evidence": "\"When you cast this spell, gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "1f139012-fa71-4f5f-8c57-6847bff95678",
+      "flag": "theft",
+      "evidence": "\"When you do, until end of turn, gain control of target nonlegendary creature an opponent controls with power less than or equal to the amassed Army's power.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "20a6d576-a5b2-43b4-8be9-75be001e567d",
+      "flag": "theft",
+      "evidence": "\"Whenever an opponent taps an artifact for mana, gain control of that artifact until the end of your next turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "22249955-0741-470e-bc2b-f32d4510849b",
+      "flag": "theft",
+      "evidence": "\"At the beginning of the next combat this turn, gain control of that creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "22fa2860-d746-4429-b7e3-3403bef27f7b",
+      "flag": "theft",
+      "evidence": "\"or you gain control of a creature of your choice that player controls until end of turn\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "276114c5-87bb-4279-ba74-230ac60c5411",
+      "flag": "theft",
+      "evidence": "\"gain control of target creature an opponent controls with power less than or equal to the number of creature cards in its controller's graveyard until end of \"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "2ac11645-1290-4026-af19-e47e59c277b2",
+      "flag": "theft",
+      "evidence": "\"At the beginning of your upkeep, you may untap target creature and gain control of it until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "2f0dec6c-797f-4dc3-9994-066c00cbf1a4",
+      "flag": "theft",
+      "evidence": "\"When this creature exploits a creature, gain control of target artifact or creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "344cdec9-60b3-42ec-a3d5-41ee1d4f7c6c",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "3466e0be-3e59-4f5e-812e-3250c8bf19aa",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "3ceda405-8175-416a-beda-9a95f5acc60c",
+      "flag": "theft",
+      "evidence": "\"• Until end of turn, you gain control of target creature and it gains haste.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "3d1b09a3-f151-4218-974b-02bb6159247a",
+      "flag": "theft",
+      "evidence": "\"For each player who chose fame, gain control of a creature that player controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "3d416f83-32b8-4dad-8e4d-3acd182bbe44",
+      "flag": "theft",
+      "evidence": "\"Remove a ki counter from Azamuki: Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "3dc8d15a-3ca7-4d1f-a819-c1b7f947a59e",
+      "flag": "theft",
+      "evidence": "\"Untap target creature and gain control of it until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "484b3586-c0ed-4793-a3c0-e99f265e092d",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "494b642c-b2b5-40a0-b741-dca1aa9bdb59",
+      "flag": "theft",
+      "evidence": "\"{2}{R}, Sacrifice this creature: Gain control of target creature with power 3 or less until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "4c9d9d47-1eb6-4981-ba83-d5ec04906e71",
+      "flag": "theft",
+      "evidence": "\"Gain control of target artifact or creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "4cf3fb65-9107-428a-8853-029ec97112b5",
+      "flag": "theft",
+      "evidence": "\"Untap target creature you don't control and gain control of it. It gains haste until end of turn. At the beginning of the next end step, sacrifice it.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "4f815ca4-0197-48c7-bfa2-5eb937c615e6",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "4f9c66f9-f5d4-499d-9325-e779e6612bca",
+      "flag": "theft",
+      "evidence": "\"Untap target creature with power less than the number of cards in your graveyard and gain control of it until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "54216953-c575-4e08-9bee-384721c0bc4d",
+      "flag": "theft",
+      "evidence": "\"Heroic — Whenever you cast a spell that targets this creature, gain control of another target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5599ddb6-1404-4884-b6ca-c1852a521079",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5b33f3f0-80d3-4ea2-b73b-74510c9f6071",
+      "flag": "theft",
+      "evidence": "\"You and target opponent each gain control of all creatures the other controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5b7abe71-0be3-4dd4-880e-88b65b47ea4d",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5bf1c26b-12eb-4be7-b9d6-f8ad75a778aa",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5bf88cac-5997-4254-8349-2473de854c50",
+      "flag": "theft",
+      "evidence": "\"Enthralling Performance — When this creature enters, gain control of target creature you don't control until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5c615c99-77b7-4bea-9286-1e8d257153fb",
+      "flag": "theft",
+      "evidence": "\"20 | Gain control of it until the end of your next turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5cca85e0-43e8-4b97-a43b-1b8f23f541d1",
+      "flag": "theft",
+      "evidence": "\"If this spell was kicked, gain control of that creature until end of turn, untap it, and it gains haste until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "5f8941d8-f8f7-4ec3-86c3-88af8829080b",
+      "flag": "theft",
+      "evidence": "\"When Loki's Scepter enters, gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "634d6357-af76-4e25-8c63-81522bc726f5",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "653f9ae6-6b81-4368-a9f8-d155eb2ef9f6",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature, planeswalker, or equipment until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "6875839a-9815-4ed2-adcf-b4d097c9bafd",
+      "flag": "theft",
+      "evidence": "\"When this creature enters, untap target Goat and gain control of it until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "6c7d8b6b-9890-4a94-85fc-f7545c4b1cf7",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature with power 4 or less until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "6d650eef-1156-4e3b-8fa8-90a6ee04d9a8",
+      "flag": "theft",
+      "evidence": "\"Gain control of all creatures target opponent controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "6f72ce67-3c17-4338-904b-26e2bf4aecdc",
+      "flag": "theft",
+      "evidence": "\"Whenever you cast a spell that targets only a single creature, gain control of that creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "71668016-cefb-43d2-a84c-47956cffd71e",
+      "flag": "theft",
+      "evidence": "\"{3}{U}, {T}, Discard a card: Untap target creature and gain control of it until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "73d71731-f694-471c-b2ad-a36854bb06a1",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "75dc0995-f89e-4a2c-b30b-9b5a07c21183",
+      "flag": "theft",
+      "evidence": "\"gain control of target creature an opponent controls with power less than Yasova Dragonclaw's power until end of turn\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "7beb7505-b765-486d-a205-78325922a10f",
+      "flag": "theft",
+      "evidence": "\"At the beginning of combat on your turn, gain control of target creature an opponent controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "7c6d213b-448a-4231-9f6f-65c8ad49a5f1",
+      "flag": "theft",
+      "evidence": "\"When this creature enters, if you control two or more Gates, gain control of target creature an opponent controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "7de034a4-a42a-4e60-9ec9-5e9bb9987cfa",
+      "flag": "theft",
+      "evidence": "\"Gain control of target artifact until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "7e86fb1e-9987-43ba-b59e-0cb03bbdedb6",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "7f1a9248-8e7b-46a8-942b-ca18c7da8c4a",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "7f7c204f-be1a-47e4-91c6-ba6f906d9012",
+      "flag": "theft",
+      "evidence": "\"Untap all creatures and gain control of them until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "7fa1430f-cd2e-4071-a161-e32a61e33714",
+      "flag": "theft",
+      "evidence": "\"Gain control of target artifact or creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "81b61770-2ed5-4a50-84d0-97790002fc5a",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "826f9f42-f2ff-4b9e-be79-a9de6b5b7b38",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "8650bd97-ecf6-420f-9b72-a749970afcd4",
+      "flag": "theft",
+      "evidence": "\"When this Aura enters, gain control of enchanted land until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "8ae1bda5-8f70-48ec-9df0-89e58a4ab21c",
+      "flag": "theft",
+      "evidence": "\"gain control of target noncreature, nonland permanent that player controls until the end of your next turn\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "8af798a9-2198-4f39-aa6d-5420a0f1203c",
+      "flag": "theft",
+      "evidence": "\"You gain control of that creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "8c7e2596-6c21-4ce0-95dc-5b4dccb4090a",
+      "flag": "theft",
+      "evidence": "\"Gain control of any number of target creatures until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "8d8c9f7b-92c7-4284-ad9c-304ce42edba5",
+      "flag": "theft",
+      "evidence": "\"When this creature enters, for each opponent, gain control of up to one target creature that player controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "8f48c43e-fa70-4c4f-bb88-be0526303453",
+      "flag": "theft",
+      "evidence": "\"When you cast this spell, for each opponent, gain control of up to one target creature that player controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "92d2df7e-9f5c-4c28-a891-b69010bc0001",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "96381388-1e82-411c-8290-1f3e909d3b5f",
+      "flag": "theft",
+      "evidence": "\"You and that opponent each gain control of all creatures the other controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "97913c3c-eec0-4510-921a-d70c022f7961",
+      "flag": "theft",
+      "evidence": "\"Untap target nonlegendary creature and gain control of it until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "97e77cbf-1461-4137-b92f-4ad363b2b473",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "99473461-3c6f-4f7f-8ba2-d6c090ddb567",
+      "flag": "theft",
+      "evidence": "\"I — Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature with mana value 3 or less until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "9d08af23-9f4a-4097-9abc-3b17475ab744",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "9d7624ea-ffff-470b-928b-bbac66ddbd1c",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature an opponent controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "9fdd445a-c8e1-4309-9d74-374676fcac1d",
+      "flag": "theft",
+      "evidence": "\"Then gain control of all creatures until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a097ca92-c032-481c-8447-582c4ad50d02",
+      "flag": "theft",
+      "evidence": "\"If you activate the crew or saddle ability of a permanent this way, gain control of it until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a12a66b5-ea4a-4a58-b0f0-13152598b7e6",
+      "flag": "theft",
+      "evidence": "\"gain control of that creature until end of turn\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a2019c23-09b8-4b0f-8b91-d8137804cb95",
+      "flag": "theft",
+      "evidence": "\"Untap target creature and gain control of it until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a2184c37-ee92-40f2-b7d1-97c39ce5f277",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a2743cb6-564d-43f1-99cc-4ba3ceb2e282",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a483b1fd-751a-447e-8e4f-a54b1c194d2c",
+      "flag": "theft",
+      "evidence": "\"Whenever this creature attacks, gain control of target Equipment an opponent controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a5ae75de-0dff-44bf-9dc6-5895ab3ae731",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a729a684-9171-4ca9-83ad-1d199afad7bb",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a7b28e04-7a82-43cc-b14e-6f1bc1cf0adb",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "a7df5dc0-2564-4288-bc53-59affd896f79",
+      "flag": "theft",
+      "evidence": "\"Gain control of target permanent until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "acca2128-6ebb-48a5-a6a2-1bc5e4aa86ce",
+      "flag": "theft",
+      "evidence": "\"• Gain control of all creatures with power 4 or greater until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "ad33530c-a8df-4c1c-a863-501e583290b6",
+      "flag": "theft",
+      "evidence": "\"Whenever this creature or another Pirate you control enters, gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "adf41d29-403d-4936-9689-3148d103e700",
+      "flag": "theft",
+      "evidence": "\"Untap target creature an opponent controls and gain control of it until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "ae3da0be-2a3f-498a-8854-73d0a5526ec2",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "af069271-2806-489d-818c-565d57b10a26",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "b26a2875-c704-491a-b82d-07c316e53611",
+      "flag": "theft",
+      "evidence": "\"When Eriette's Tempting Apple enters, gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "b2d74afb-90bf-49fd-8280-7fddf8700174",
+      "flag": "theft",
+      "evidence": "\"When Wyll enters, gain control of target artifact or creature an opponent controls with mana value 4 or less until the end of your next turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "b3f9bd29-8dd6-4915-8ffd-02e02f26fed8",
+      "flag": "theft",
+      "evidence": "\"When this Aura enters and at the beginning of your upkeep, gain control of enchanted permanent until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "b5a2ada4-6142-4f0b-9dff-265aac440eac",
+      "flag": "theft",
+      "evidence": "\"When you set this scheme in motion, gain control of all nonland permanents your opponents control until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "b623e61a-cdb9-46b0-a443-547be05db877",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "b7ff27b6-7591-44b9-86b9-ee12f795ec25",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+      "flag": "theft",
+      "evidence": "\"Untap target permanent and gain control of it until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "b8f05217-1f61-4d6d-be17-7fb15f1d1e32",
+      "flag": "theft",
+      "evidence": "\"Gain control of target artifact. Untap it. It gains haste. At the beginning of the next end step, sacrifice it.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "bc59977f-b3a7-4bc1-9f20-0a1e36d418ae",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature you don't control until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "c8689a83-cefa-4ef3-8ec1-58b4c64e332b",
+      "flag": "theft",
+      "evidence": "\"IV — For each opponent, gain control of up to one target creature that player controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "ca187570-3634-4296-92b2-1fcd99d150e3",
+      "flag": "theft",
+      "evidence": "\"When you cast this spell, gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "cd83f886-c651-4ad7-82ca-2446c60c8f94",
+      "flag": "theft",
+      "evidence": "\"−9: Gain control of all creatures until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d09402cb-cf64-493e-a82d-244b31700710",
+      "flag": "theft",
+      "evidence": "\"If you do, gain control of target creature until end of turn, untap that creature, and it gains haste until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d326de4d-6157-4586-91b8-5668e1381ac3",
+      "flag": "theft",
+      "evidence": "\"−11: Gain control of all nonland permanents until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d4df1710-7402-45a7-966f-b51ddc087fbe",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d74de74f-be0f-4809-8b7a-1bd58ee85551",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d7562f89-4808-44ab-8dc9-fc4078e8a47b",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d8366080-dd0c-40cf-84e9-f628dfe8f45c",
+      "flag": "theft",
+      "evidence": "\"When Grilka enters, gain control of target creature an opponent controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d8857977-c8a5-4703-9aaa-331b17c7a713",
+      "flag": "theft",
+      "evidence": "\"{1}{U}, {T}: Untap target artifact an opponent controls and gain control of it until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d902074a-2a2b-42b7-a1e5-750862c64fbe",
+      "flag": "theft",
+      "evidence": "\"−2: Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "d96763a0-6a6e-4520-899a-468b4bb307c8",
+      "flag": "theft",
+      "evidence": "\"For each opponent, gain control of up to one target creature that player controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "dfff6f8f-b038-4619-8190-7a6918afab1e",
+      "flag": "theft",
+      "evidence": "\"When Worf enters, for each opponent, gain control of up to one target creature that player controls with mana value 3 or less until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "e0d221da-16cd-4399-830f-eecc9a0912eb",
+      "flag": "theft",
+      "evidence": "\"Gain control of all artifacts your opponents control until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "e0de0121-6185-45c5-9d88-a415b07347e0",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature or Vehicle until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "e1105d84-86b5-44ef-9efc-d994ee1c35cc",
+      "flag": "theft",
+      "evidence": "\"−3: Gain control of target creature or planeswalker until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "e516cfb5-7584-4c6b-af2b-a4f2df5d64ab",
+      "flag": "theft",
+      "evidence": "\"Whenever another Donkey enters, untap target creature and gain control of it until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "e51f49d9-eb81-41dc-bef0-40a733e4061d",
+      "flag": "theft",
+      "evidence": "\"Command Codes — {4}: Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "ec73863f-417b-45d7-a6b7-97a69ce0196a",
+      "flag": "theft",
+      "evidence": "\"gain control of target creature an opponent controls until end of turn\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "ee9c57c6-41ef-4328-8417-e5a433eadf17",
+      "flag": "theft",
+      "evidence": "\"−6: Gain control of all creatures until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "f25b97f9-8ca2-40f7-9d55-47fa8bb2054e",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "f267fb54-1881-464c-81af-9e03c3f3b41d",
+      "flag": "theft",
+      "evidence": "\"When Zidane enters, gain control of target creature an opponent controls until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "f4497af5-8b81-46b3-bb52-eaed1999809b",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "f5e18b27-c5cc-4f5e-b767-4b1b43e00fd0",
+      "flag": "theft",
+      "evidence": "\"At the beginning of your upkeep, you may gain control of target permanent until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "fa58591b-240f-4527-8308-7b87263e784f",
+      "flag": "theft",
+      "evidence": "\"When this creature enters, gain control of target creature an opponent controls with power 2 or less until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "fb9d7439-2108-4407-9c85-943efe71b106",
+      "flag": "theft",
+      "evidence": "\"Gain control of target creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "fc4f1aa1-e252-4454-9ad9-d41682dff13b",
+      "flag": "theft",
+      "evidence": "\"Gain control of that creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "fc80380c-7d75-4556-aaf2-bf7b2c757e75",
+      "flag": "theft",
+      "evidence": "\"Until end of turn, gain control of target creature and it gains haste.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    },
+    {
+      "oracle_id": "fd5651f7-52f8-4845-8a1b-32e5d2e9b00e",
+      "flag": "theft",
+      "evidence": "\"Gain control of target artifact or creature until end of turn.\"",
+      "source": "Card rules text (Scryfall Oracle data)",
+      "date": "2026-12-17"
+    }
+  ]
+}

@@ -1,0 +1,1034 @@
+.deck-playtest-trigger {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.playtest {
+  /* One stacking order for the whole table: zones < field cards < hand < pile popover < chrome < the card being dragged. */
+  --layer-zones: 0;
+  --layer-field: 1;
+  --layer-hand: 2;
+  --layer-pile: 3;
+  --layer-chrome: 4;
+  --layer-drag: 5;
+  /* The one accent of the table: hover ring, selection, counters, coin. */
+  --playtest-accent: var(--accent-bright);
+  /* The card images are square JPEGs with their own black corners; this clips the white that shows outside them (Alpha's are the widest). */
+  --card-corner: 7% / 5%;
+  /* 0.8 is the base scale: the slider's 100% is 0.8 of the first version's 100%. */
+  --playtest-card-width: calc(clamp(6.5rem, min(10vw, 21dvh), 16rem) * var(--playtest-size) * 0.8);
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  /* clip, not hidden: focusing a card tucked below the edge must not scroll the table. */
+  overflow: clip;
+  overscroll-behavior: contain;
+  background: var(--grey-15);
+  color: var(--warm-ef);
+}
+
+.playtest:has(.playtest-opening) {
+  /* The opening hand screen scrolls on a phone, where nine-rem cards are wider than the screen. */
+  overflow: auto;
+}
+
+.playtest::backdrop {
+  background: var(--grey-15);
+}
+
+.playtest h2,
+.playtest h3,
+.playtest-notice {
+  margin: 0;
+}
+
+.playtest-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* Minimal chrome: small floating buttons over the whole table. */
+.playtest-icon-button {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  border: 1px solid var(--grey-34);
+  border-radius: var(--radius-control);
+  background: rgb(from var(--grey-15) r g b / 0.85);
+  color: inherit;
+  font: inherit;
+  font-size: 1.15rem;
+  cursor: var(--cursor-pointer, pointer);
+}
+
+.playtest-icon-button:hover:not(:disabled) {
+  border-color: var(--playtest-accent);
+}
+
+.playtest-icon-button:disabled {
+  opacity: 0.55;
+  cursor: var(--cursor-default, default);
+}
+
+.playtest-menu-button {
+  position: absolute;
+  inset: 0.75rem 0.75rem auto auto;
+  z-index: var(--layer-chrome);
+}
+
+.playtest-turn-button {
+  position: absolute;
+  inset: 3.55rem 0.75rem auto auto;
+  z-index: var(--layer-chrome);
+  font-weight: 600;
+}
+
+.playtest-name {
+  position: absolute;
+  inset: 0.75rem auto auto 50%;
+  z-index: var(--layer-chrome);
+  max-width: 40vw;
+  overflow: hidden;
+  font-size: var(--text-body);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transform: translateX(-50%);
+  opacity: 0.8;
+}
+
+.playtest-life {
+  position: absolute;
+  inset: 0.75rem auto auto 0.75rem;
+  z-index: var(--layer-chrome);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: var(--text-heading);
+  font-weight: 600;
+}
+
+.playtest-life > span {
+  min-width: 2.5ch;
+  text-align: center;
+}
+
+.playtest-notice:not(:empty),
+.playtest-changed {
+  position: absolute;
+  inset: 3.5rem auto auto 50%;
+  z-index: var(--layer-chrome);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-tile);
+  background: var(--grey-15);
+  font-size: var(--text-body);
+  transform: translateX(-50%);
+}
+
+.playtest-notice:not(:empty) {
+  animation: playtest-fade 4s ease-out forwards;
+  pointer-events: none;
+}
+
+.playtest-notice.playtest-notice--pick {
+  animation: none;
+}
+
+.playtest-changed {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  inset-block-start: 3.5rem;
+}
+
+@keyframes playtest-fade {
+  0%,
+  70% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.playtest-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.playtest-opening {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  height: 100dvh;
+  padding: 3rem 0 1rem;
+  gap: 1rem;
+  text-align: center;
+}
+
+.playtest-mulligan {
+  --playtest-card-width: clamp(9rem, min(35dvh, 16vw), 28rem);
+}
+
+.playtest-opening h2 {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  font-size: clamp(1.75rem, 3.75vw, 4rem);
+}
+
+.playtest-opening-actions {
+  justify-content: center;
+}
+
+.playtest-opening-actions button {
+  min-width: 13rem;
+  min-height: 3rem;
+  font-weight: 600;
+}
+
+.playtest-opening-actions kbd {
+  margin-inline-start: 0.35rem;
+  padding: 0.1rem 0.25rem;
+  border: 1px solid currentColor;
+  border-radius: var(--radius-small);
+}
+
+.playtest-mulligan-button {
+  border-color: var(--playtest-accent);
+}
+
+.playtest-board {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  isolation: isolate;
+  touch-action: none;
+  background: var(--grey-1a) radial-gradient(circle, var(--grey-2c) 1px, transparent 1.5px) 0 0 / 1.5rem 1.5rem;
+  animation: playtest-board-in 250ms ease-out backwards;
+}
+
+/* The whole screen is the table: a card stays exactly where it is dropped (fractions of this box). */
+.playtest-battlefield {
+  position: absolute;
+  inset: 0;
+  z-index: var(--layer-field);
+  isolation: isolate;
+  /* The zones sit below it and stay clickable; only the cards catch the pointer. */
+  pointer-events: none;
+}
+
+.playtest-battlefield > .playtest-card-slot {
+  position: absolute;
+  z-index: var(--card-z);
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+}
+
+/* A dragged card (and the marked cards following it) stays above every other card on the field, in its own stack order. */
+.playtest-battlefield > .playtest-card-slot:has(.playtest-card--dragging, .playtest-card--following) {
+  z-index: calc(var(--card-z) + 1000000000);
+}
+
+.playtest-card--dragging[data-stack-hint="true"] {
+  opacity: 0.55;
+}
+
+/* The dashed outline of where the dragged card will land behind the stack target. */
+.playtest-battlefield > .playtest-stack-hint {
+  position: absolute;
+  box-sizing: border-box;
+  width: var(--playtest-card-width);
+  aspect-ratio: 5 / 7;
+  border: 2px dashed var(--playtest-accent);
+  border-radius: var(--radius-small);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+
+.playtest-stack-hint > span {
+  position: absolute;
+  inset: 0 auto auto 50%;
+  padding: 0.1rem 0.35rem;
+  border: 1px solid var(--playtest-accent);
+  border-radius: var(--radius-small);
+  background: var(--grey-15);
+  color: var(--playtest-accent);
+  font-size: var(--text-tiny);
+  line-height: 1.2;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+}
+
+/* Marquee select: a translucent cyan rectangle over the table, as in EDHPlay. */
+.playtest-marquee {
+  position: absolute;
+  z-index: var(--layer-hand);
+  border: 1px solid #22d3ee;
+  background: rgba(34, 211, 238, 0.18);
+  pointer-events: none;
+}
+
+.playtest-card[data-marked="true"] .playtest-card-face {
+  outline: 2px solid var(--playtest-accent);
+}
+
+.playtest-card[data-marked="true"] .playtest-card-face::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: color-mix(in srgb, var(--playtest-accent) 18%, transparent);
+  pointer-events: none;
+}
+
+.playtest-card.playtest-card--following {
+  pointer-events: none;
+  transition: none;
+}
+
+/* Whatever holds the dragged card (field, hand, zone or pile) rises above the rest of the table. */
+.playtest-board:has(.playtest-card--dragging),
+.playtest-board > :has(.playtest-card--dragging) {
+  z-index: var(--layer-drag);
+}
+
+.playtest-zone-slot:has(.playtest-card--dragging) {
+  clip-path: none;
+}
+
+.playtest-return {
+  position: absolute;
+  inset: auto auto 1rem 50%;
+  z-index: var(--layer-chrome);
+  transform: translateX(-50%);
+}
+
+@keyframes playtest-board-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes playtest-deal {
+  from {
+    opacity: 0;
+    transform: translateY(2.5rem) scale(0.85);
+  }
+}
+
+/* The hand: the fan's middle sits one third of the way across the screen whatever the hand size (the box spans 0 to two thirds and centres the fan) and tucked a little below the edge, as in EDHPlay; hovering lifts the whole card. */
+.playtest-hand {
+  --hand-tuck: -0.45;
+  --hand-lift: 0px;
+  position: absolute;
+  inset: auto auto calc(var(--playtest-card-width) * var(--hand-tuck) + var(--hand-lift)) 0;
+  z-index: var(--layer-hand);
+  width: calc(100% * 2 / 3);
+  container-type: inline-size;
+  pointer-events: none;
+}
+
+.playtest-hand .playtest-fan {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  padding-inline: calc(var(--playtest-card-width) * 0.35);
+  padding-top: calc(var(--playtest-card-width) * 0.75);
+}
+
+.playtest-hand .playtest-card-slot {
+  --step: min(
+    calc(var(--playtest-card-width) * 0.48),
+    calc((100cqw - var(--playtest-card-width) * 1.7) / max(var(--count) - 1, 1))
+  );
+  position: relative;
+  flex: 0 0 auto;
+  margin-inline-end: calc(var(--step) - var(--playtest-card-width));
+  pointer-events: auto;
+}
+
+.playtest-hand .playtest-card-slot:last-child {
+  margin-inline-end: 0;
+}
+
+.playtest-hand .playtest-card-slot:has(.playtest-card--dragging) {
+  z-index: var(--layer-drag) !important;
+  pointer-events: none;
+}
+
+/* A smooth arc: every card turns by an even step and drops on one circle, both from its distance to the centre (set in fanPosition), so the hand glides when its count changes. */
+.playtest-fan .playtest-card {
+  --fan-drop: calc(var(--fan-curve) * var(--playtest-card-width));
+  transform: translateY(var(--fan-drop)) rotate(var(--fan-angle));
+  transform-origin: center 120%;
+}
+
+/* A card dragged out of the hand straightens out: no tilt, no hover scale. */
+.playtest-fan .playtest-card.playtest-card--dragging,
+.playtest-fan .playtest-card.playtest-card--following {
+  transform: translateY(var(--fan-drop));
+  transition: none;
+}
+
+.playtest-hand .playtest-card-slot:is(:hover, :has(:focus-visible)) .playtest-card:not(.playtest-card--dragging) {
+  transform: translateY(calc(var(--fan-drop) - 0.9rem)) rotate(var(--fan-angle)) scale(1.04);
+}
+
+/* Mulligan: the opening hand is the whole screen, one row, a quarter overlap, never clipped. */
+.playtest-mulligan .playtest-fan {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  max-width: 100%;
+  padding: 0.85rem 1rem 1.6rem;
+}
+
+.playtest-mulligan .playtest-fan .playtest-card-slot {
+  position: relative;
+  margin-inline-end: calc(var(--playtest-card-width) * -0.25);
+  animation: playtest-deal 250ms ease-out backwards;
+}
+
+.playtest-mulligan .playtest-fan .playtest-card-slot:last-child {
+  margin-inline-end: 0;
+}
+
+.playtest-mulligan .playtest-fan .playtest-card-slot:is(:hover, :has(:focus-visible)) {
+  z-index: 100 !important;
+}
+
+.playtest-mulligan .playtest-fan .playtest-card:is(:hover, :focus-visible):not([aria-pressed="true"]) {
+  transform: translateY(calc(var(--fan-drop) - 0.9rem)) rotate(var(--fan-angle)) scale(1.04);
+}
+
+.playtest-mulligan .playtest-fan .playtest-card[aria-pressed="true"] {
+  transform: translateY(calc(var(--fan-drop) - 1.25rem)) rotate(var(--fan-angle)) scale(1.04);
+}
+
+/* The zones sit at the bottom right, as big as a hand card, and the screen edge cuts off about a quarter of each. */
+.playtest-zones {
+  position: absolute;
+  inset: auto 0.6rem 0 auto;
+  z-index: var(--layer-zones);
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.playtest-zone {
+  position: relative;
+  /* The slot's dashed border is one pixel a side, so the card inside is exactly the card width. */
+  width: calc(var(--playtest-card-width) + 2px);
+}
+
+.playtest-zone:has(.playtest-card--dragging) {
+  z-index: var(--layer-drag);
+}
+
+.playtest-zone h3 {
+  font-size: var(--text-tiny);
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0.75;
+}
+
+.playtest-zone[data-zone="command"] h3 {
+  display: flex;
+  justify-content: center;
+}
+
+.playtest-pile-toggle {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: var(--cursor-pointer, pointer);
+}
+
+.playtest-zone-slot {
+  position: relative;
+  height: calc(var(--playtest-card-width) * 1.4 * 0.75);
+  /* Cut at the bottom only, so the hover ring is not clipped at the sides. */
+  clip-path: inset(-1rem -1rem 0);
+  border: 1px dashed var(--grey-34);
+  border-bottom: 0;
+  border-radius: var(--radius-small) var(--radius-small) 0 0;
+}
+
+/* The library shows its hover ring while it is hovered or focused (R shuffles then). */
+.playtest-zone[data-zone="library"]:is(:hover, :focus-within) .playtest-zone-slot {
+  border-color: var(--playtest-accent);
+  box-shadow:
+    0 0 0 2px var(--playtest-accent),
+    0 0 0.75rem color-mix(in srgb, var(--playtest-accent) 45%, transparent);
+}
+
+.playtest-library-next {
+  position: absolute;
+  inset: 0 auto auto 0;
+  box-sizing: border-box;
+  border: 1px solid var(--grey-70);
+}
+
+.playtest-zone-slot .playtest-card-slot {
+  display: block;
+}
+
+.playtest-pile {
+  position: absolute;
+  inset: auto 0.6rem calc(var(--playtest-card-width) * 1.05 + 1.6rem) auto;
+  z-index: var(--layer-pile);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.4rem;
+  max-width: 55vw;
+  max-height: 55dvh;
+  overflow: auto;
+  padding: 0.5rem;
+  border: 1px solid var(--grey-34);
+  border-radius: var(--radius-tile);
+  background: rgb(from var(--grey-15) r g b / 0.95);
+}
+
+.playtest-pile .playtest-card-slot {
+  width: calc(var(--playtest-card-width) * 0.9);
+}
+
+/* Commander tax: a small tilted gold coin with a rook, its count to the right, centred above the command zone label (EDHPlay's layout). */
+.playtest-tax {
+  position: absolute;
+  inset: auto auto calc(100% - 0.1rem) 50%;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-bottom: 0.85rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #fff;
+  font: inherit;
+  font-size: var(--text-large);
+  font-weight: 600;
+  text-shadow: 0 1px 2px #000;
+  cursor: var(--cursor-pointer, pointer);
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.playtest-tax:disabled {
+  opacity: 0.55;
+  cursor: var(--cursor-default, default);
+}
+
+.playtest-coin {
+  width: 1.2rem;
+  height: 1.2rem;
+  overflow: visible;
+}
+
+.playtest-coin > g > * {
+  stroke: color-mix(in srgb, var(--playtest-accent) 35%, #000);
+  stroke-width: 0.8;
+}
+
+.playtest-coin .coin-edge {
+  fill: color-mix(in srgb, var(--playtest-accent) 60%, #000);
+}
+
+/* The ridges (reeding) are short dashes around the rim. */
+.playtest-coin .coin-reeding {
+  fill: none;
+  stroke: color-mix(in srgb, var(--playtest-accent) 35%, #000);
+  stroke-width: 2.2;
+  stroke-dasharray: 0.9 1.3;
+}
+
+.playtest-coin .coin-face {
+  fill: var(--playtest-accent);
+}
+
+.playtest-coin .coin-inner {
+  fill: none;
+  stroke: color-mix(in srgb, var(--playtest-accent) 55%, #000);
+  stroke-width: 0.9;
+}
+
+/* The commander mark: a chess rook in one darker gold, inside the inner ring. */
+.playtest-coin > g > .coin-rook {
+  fill: color-mix(in srgb, var(--playtest-accent) 55%, #000);
+  stroke: none;
+}
+
+.playtest-coin .coin-shine {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  opacity: 0.6;
+}
+
+.playtest-preview {
+  position: fixed;
+  inset: 50% 1rem auto auto;
+  z-index: var(--layer-chrome);
+  width: min(22rem, 26vw);
+  border-radius: var(--card-corner);
+  pointer-events: none;
+  box-shadow: 0 0.5rem 2rem rgba(0, 0, 0, 0.7);
+  transform: translateY(-50%);
+}
+
+.playtest-preview[data-side="left"] {
+  inset-inline: 1rem auto;
+}
+
+.playtest-preview img {
+  display: block;
+  width: 100%;
+  border-radius: inherit;
+}
+
+.sheet.playtest-game-menu {
+  position: fixed;
+  inset: 0 0 0 auto;
+  width: min(21rem, 85vw);
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  border-radius: var(--radius-dialog) 0 0 var(--radius-dialog);
+}
+
+.playtest-menu-options,
+.playtest-preferences {
+  display: grid;
+  gap: 0.65rem;
+  margin-block: 1rem;
+}
+
+.playtest-menu-options {
+  gap: 0;
+}
+
+.sheet-option.playtest-menu-item {
+  min-height: 2.75rem;
+  margin-top: 0.4rem;
+  padding-block: 0.4rem;
+}
+
+.sheet-option--danger.playtest-menu-item {
+  margin-top: 1rem;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.sheet.playtest-shortcuts {
+  width: min(48rem, calc(var(--layout-viewport-width) - 1.5rem));
+}
+
+.playtest-shortcut-group h3 {
+  margin: 0.85rem 0 0.25rem;
+  font-size: var(--text-body);
+  opacity: 0.8;
+}
+
+.playtest-shortcut-group .build-key-list > div {
+  padding-block: 2px;
+}
+
+.playtest-shortcut-group .build-key-list kbd {
+  font-size: var(--text-label);
+}
+
+.sheet.playtest-library[open] {
+  display: flex;
+  flex-direction: column;
+  width: min(48rem, calc(var(--layout-viewport-width) - 1.5rem));
+}
+
+.playtest-library-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 0.5rem;
+}
+
+.playtest-library-filters .sheet-field {
+  min-width: 0;
+  margin: 0.5rem 0 0;
+}
+
+.playtest-library-filters .secondary-button {
+  margin: 0.5rem 0 0;
+}
+
+.playtest-library-count {
+  margin: 0.5rem 0 0;
+  font-size: var(--text-body);
+  opacity: 0.85;
+}
+
+.playtest-library-grid {
+  display: grid;
+  grid-auto-rows: max-content;
+  grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr));
+  gap: 0.75rem;
+  max-height: min(60dvh, 36rem);
+  overflow: auto;
+  margin-block: 0.75rem;
+  padding: 0.25rem;
+}
+
+.playtest-library-card {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 5 / 7;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--card-corner);
+  background: var(--grey-20);
+  color: inherit;
+  font: inherit;
+  font-size: 0.8rem;
+  text-align: center;
+  overflow-wrap: anywhere;
+  cursor: var(--cursor-pointer, pointer);
+}
+
+.playtest-library-card img {
+  display: block;
+  width: 100%;
+  border-radius: inherit;
+}
+
+.playtest-library-card:is(:hover, :focus-visible) {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+
+/* Create token dialog: deck token grid above the custom form. */
+.sheet.playtest-token-dialog {
+  width: min(40rem, calc(var(--layout-viewport-width) - 1.5rem));
+}
+
+.playtest-token-section h3 {
+  margin: 0.9rem 0 0.45rem;
+  font-size: var(--text-body);
+  opacity: 0.8;
+}
+
+.playtest-token-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+  gap: 0.65rem;
+  max-height: min(34dvh, 18rem);
+  overflow: auto;
+  padding: 0.15rem;
+}
+
+.playtest-token-pick {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-small);
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: var(--cursor-pointer, pointer);
+}
+
+.playtest-token-pick img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 7;
+  border-radius: var(--card-corner);
+  object-fit: cover;
+}
+
+.playtest-token-pick .playtest-token-face {
+  padding: 6% 5%;
+  border-radius: var(--card-corner);
+  font-size: 0.62rem;
+}
+
+.playtest-token-pick:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+
+.playtest-token-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.playtest-token-hint {
+  margin: -0.25rem 0 0.5rem;
+  color: #f4b6c2;
+  font-size: var(--text-label);
+}
+
+.playtest-preferences label {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.playtest-preferences .playtest-snap {
+  grid-template-columns: auto 1fr;
+}
+
+.playtest-preferences input[type="range"] {
+  width: 100%;
+}
+
+.playtest-card {
+  position: relative;
+  touch-action: none;
+  transition: transform 200ms ease-out;
+  display: grid;
+  width: var(--playtest-card-width);
+  max-width: 100%;
+  aspect-ratio: 5 / 7;
+  border: 0;
+  border-radius: 0.35rem;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  background: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.playtest-card:focus-visible {
+  outline: none;
+}
+
+.playtest-card:focus-visible:not([aria-pressed="true"]) .playtest-card-face {
+  outline: 2px solid var(--playtest-accent);
+  outline-offset: 2px;
+}
+
+.playtest-card[aria-pressed="true"] {
+  outline: 3px dashed var(--playtest-accent);
+  outline-offset: 2px;
+}
+
+.playtest-card.playtest-card--dragging {
+  pointer-events: none;
+  transition: none;
+}
+
+.playtest-card-face {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  border: 1px solid var(--grey-70);
+  border-radius: var(--card-corner);
+  overflow: hidden;
+  background: var(--grey-20);
+  font-size: 0.75rem;
+  overflow-wrap: anywhere;
+  transition: rotate 160ms ease-out;
+}
+
+/* Hover: a thin ring and a faint glow of the accent on the card under the pointer (hand, field, command zone, piles). */
+.playtest-card:is(:hover, :focus-visible):not(.playtest-card--dragging, :disabled) .playtest-card-face {
+  box-shadow:
+    0 0 0 2px var(--playtest-accent),
+    0 0 0.75rem color-mix(in srgb, var(--playtest-accent) 45%, transparent);
+}
+
+/* A stack target keeps its 3px accent ring even under the pointer. */
+.playtest-card[data-stack-target="true"]:is(:hover, :focus-visible) .playtest-card-face,
+.playtest-card[data-stack-target="true"] .playtest-card-face {
+  box-shadow: 0 0 0 3px var(--playtest-accent);
+}
+
+.playtest-card-face[data-tapped="true"] {
+  rotate: 90deg;
+}
+
+.playtest-card-face img {
+  display: block;
+  width: 100%;
+  border-radius: inherit;
+}
+
+/* A token's own text face: the card's shape with its colour frame, name, type line and power/toughness. */
+.playtest-token-face {
+  --token-color: var(--mana-color, var(--grey-8e));
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto;
+  justify-items: center;
+  align-items: center;
+  box-sizing: border-box;
+  width: 100%;
+  aspect-ratio: 5 / 7;
+  padding: 8% 7% 8%;
+  border: 2px solid color-mix(in srgb, var(--token-color) 70%, var(--grey-1a));
+  border-radius: var(--card-corner);
+  background: color-mix(in srgb, var(--token-color) 32%, var(--grey-1a));
+  color: #fff;
+  font-size: clamp(0.55rem, calc(var(--playtest-card-width) * 0.105), 0.95rem);
+  line-height: 1.15;
+  text-align: center;
+  overflow: hidden;
+  white-space: normal;
+}
+
+.playtest-token-face--multicolor {
+  --token-color: var(--playtest-accent);
+}
+
+.playtest-token-name {
+  width: 100%;
+  min-width: 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.playtest-token-type {
+  width: 100%;
+  min-width: 0;
+  font-size: 0.82em;
+  opacity: 0.92;
+  overflow-wrap: anywhere;
+}
+
+.playtest-token-stats {
+  justify-self: end;
+  align-self: end;
+  padding: 0.08em 0.35em;
+  border-radius: 0.25em;
+  background: rgb(0 0 0 / 0.45);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.playtest-preview .playtest-token-face {
+  --playtest-card-width: min(22rem, 26vw);
+  font-size: clamp(1.05rem, 1.4vw, 1.5rem);
+}
+
+/* A copy of a deck card keeps its picture and wears a Token tag at the top centre. */
+.playtest-token-tag {
+  position: absolute;
+  inset: 2% auto auto 50%;
+  padding: 0.12rem 0.4rem;
+  border-radius: var(--radius-small);
+  background: rgb(0 0 0 / 0.78);
+  color: #fff;
+  font-size: clamp(0.5rem, calc(var(--playtest-card-width) * 0.11), 0.75rem);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  pointer-events: none;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.playtest-card-back {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 7;
+  border-radius: var(--card-corner);
+  object-fit: cover;
+}
+
+/* The mana cost sits above the card's top-left corner and tilts and lifts with it. */
+.playtest-pips {
+  position: absolute;
+  inset: auto auto calc(100% + 2px) 0;
+  display: flex;
+  pointer-events: none;
+}
+
+.playtest-pips .deck-mana-cost {
+  min-height: 0;
+  gap: 1px;
+}
+
+.playtest-pips .deck-mana-cost .mana-symbol {
+  width: 13px;
+  height: 13px;
+}
+
+.playtest-counters {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem;
+  justify-content: center;
+  pointer-events: none;
+}
+
+/* Above the power/toughness a text token prints in the same corner. */
+.playtest-token-face ~ .playtest-counters {
+  bottom: 20%;
+}
+
+.playtest-counters > span {
+  padding: 0.15rem;
+  border-radius: 0.25rem;
+  color: var(--grey-0f);
+  background: var(--playtest-accent);
+}
+
+@media (max-width: 36rem) {
+  .playtest-library-filters {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .playtest-library-filters .sheet-field:first-child,
+  .playtest-library-filters .secondary-button {
+    grid-column: 1 / -1;
+  }
+
+  .playtest-library-filters .secondary-button {
+    justify-self: start;
+  }
+}
+
+/* A phone is too narrow for the zones and the hand side by side: the hand rides just above the zone cards. */
+@media (max-width: 52rem) {
+  .playtest-hand {
+    --hand-tuck: 0;
+    --hand-lift: calc(var(--playtest-card-width) * 1.25 + 1.3rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .playtest-mulligan .playtest-fan .playtest-card-slot,
+  .playtest-notice,
+  .playtest-board {
+    animation: none;
+  }
+
+  .playtest-card,
+  .playtest-card-face {
+    transition: none !important;
+  }
+}

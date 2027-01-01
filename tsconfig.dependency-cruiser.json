@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "@mtg-tool/shared": ["./packages/shared/src/index.ts"],
+      "@mtg-tool/data": ["./packages/data/src/index.ts"]
+    }
+  }
+}

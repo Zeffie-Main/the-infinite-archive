@@ -1,0 +1,6 @@
+.deck-buildability-control {
+  margin: 0.5rem 0 1rem;
+}
+.deck-buildability-control > button {
+  font-size: var(--text-label);
+}

@@ -1,0 +1,11 @@
+.collection-copies-dialog {
+  width: min(60rem, calc(var(--layout-viewport-width) - 1.5rem));
+}
+.collection-copies-dialog .collection-copies-list {
+  max-height: min(60vh, 32rem);
+  overflow-y: auto;
+  padding-right: 4px;
+}
+.collection-copies-dialog .sheet-actions {
+  justify-content: flex-end;
+}

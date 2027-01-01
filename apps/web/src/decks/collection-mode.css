@@ -1,0 +1,264 @@
+.deck-collection-entry {
+  display: grid;
+  grid-template-columns: max-content minmax(2ch, max-content);
+  justify-content: end;
+  align-items: center;
+  column-gap: 0.5rem;
+  width: max-content;
+  max-width: 100%;
+  min-width: 0;
+}
+.deck-collection-pill {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ui-icon-gap);
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--border, var(--grey-58));
+  border-radius: var(--radius-control);
+  background: var(--grey-2c);
+  color: var(--grey-f3);
+  font-size: var(--text-small);
+  white-space: nowrap;
+  overflow-wrap: normal;
+  min-width: 48px;
+}
+.deck-collection-pill--owned {
+  color: var(--grey-f3);
+  background: var(--grey-3a);
+  border-color: var(--grey-70);
+}
+.deck-collection-pill--partial {
+  color: var(--accent-text);
+  background: var(--accent-deep);
+  border-color: var(--accent-muted);
+}
+.deck-collection-pill:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.deck-collection-edit-hidden {
+  display: none !important;
+}
+.deck-entry-right--collection {
+  flex-shrink: 1;
+  min-width: 0;
+}
+@media (max-width: 480px) {
+  .deck-collection-pill {
+    padding-inline: 0.4rem;
+  }
+}
+
+/* The pair is one right-aligned grid: the pill keeps its content width and the
+   count has a fixed column, so neither paints past the row's right edge. */
+.deck-collection-entry > .deck-entry-quantity {
+  min-width: 2ch;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+/* Collection rows give the count its content width and let the name shrink. */
+.deck-board li.deck-entry-row:has(.deck-entry-right--collection) {
+  grid-template-columns: 88px minmax(0, 1fr) max-content;
+  padding-right: 0;
+}
+.deck-content--list .deck-board li.deck-entry-row:has(.deck-entry-right--collection) {
+  grid-template-columns: 104px minmax(0, 1fr) max-content;
+  padding-right: 0;
+}
+.deck-content--list .deck-board li.deck-entry-row--commander:has(.deck-entry-right--collection) {
+  grid-template-columns: 150px minmax(0, 1fr) max-content !important;
+}
+@media (max-width: 760px) {
+  .deck-content--list .deck-board li.deck-entry-row:has(.deck-entry-right--collection) {
+    grid-template-columns: 66px minmax(0, 1fr) max-content;
+  }
+  .deck-content--list .deck-board li.deck-entry-row--commander:has(.deck-entry-right--collection) {
+    grid-template-columns: 82px minmax(0, 1fr) max-content !important;
+  }
+}
+.deck-list-toolbar:has(.deck-collection-toggle),
+.deck-list-actions:has(.deck-collection-toggle) {
+  flex-wrap: wrap;
+}
+/* styles.css owns the later Columns row rule, so match through the row to keep
+   the pill at the card's bottom-right instead of the card's top-left. */
+.deck-content--columns .deck-entry-row .deck-entry-right--collection {
+  inset: auto 4px 4px;
+  display: flex;
+  justify-content: flex-end;
+  pointer-events: auto;
+}
+@media (max-width: 480px) {
+  .deck-content--list .deck-board li.deck-entry-row:has(.deck-entry-right--collection) {
+    grid-template-columns: 66px minmax(0, 1fr);
+  }
+  .deck-content--list .deck-board li.deck-entry-row--commander:has(.deck-entry-right--collection) {
+    grid-template-columns: 82px minmax(0, 1fr) !important;
+  }
+  .deck-content--list .deck-entry-row:has(.deck-entry-right--collection) .deck-entry-thumbnail {
+    grid-row: 1 / span 2;
+  }
+  .deck-content--list .deck-entry-right--collection {
+    grid-column: 2;
+    grid-row: 2;
+    width: 100%;
+    max-width: none;
+  }
+}
+.deck-content:has(.deck-entry-right--collection) .view-switch button[aria-pressed="false"] {
+  color: var(--grey-b3);
+}
+.deck-construction-controls .deck-collection-toggle,
+.build-bar .deck-collection-toggle {
+  min-height: 44px;
+  width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  padding: 0.5rem;
+  flex-shrink: 0;
+}
+.deck-collection-toggle .ui-icon {
+  width: var(--ui-icon-size-button);
+  height: var(--ui-icon-size-button);
+  stroke-width: 2.5;
+}
+.deck-collection-toggle[aria-pressed="true"] {
+  color: var(--accent-ink);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.deck-collection-panel {
+  padding: 0.5rem 0.75rem;
+  margin: 0;
+  width: min(100%, 44rem);
+  border: 1px solid var(--border, var(--grey-58));
+  border-radius: var(--radius-tile);
+  background: var(--panel, var(--grey-25));
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+/* Headings are centered; the toggle rows form one centered column with left-aligned labels. */
+.deck-collection-panel h2,
+.deck-collection-panel h3,
+.deck-collection-panel > p {
+  text-align: center;
+}
+.deck-collection-panel > .deck-collection-options {
+  width: min(100%, 22rem);
+  margin-inline: auto;
+}
+.deck-collection-panel h2,
+.deck-collection-panel h3 {
+  margin: 0 0 0.3rem;
+}
+.deck-collection-panel h3 {
+  margin-top: 0.45rem;
+}
+.deck-collection-panel p {
+  margin: 0 0 0.25rem;
+}
+.deck-collection-options {
+  display: grid;
+  gap: 0;
+}
+.deck-collection-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  min-height: 34px;
+  min-width: 0;
+  line-height: 1.25;
+  cursor: var(--cursor-pointer, pointer);
+}
+.deck-collection-row:has(input:disabled) {
+  cursor: var(--cursor-default, default);
+}
+.deck-collection-row input:disabled + .deck-text-export-switch-track {
+  opacity: 0.55;
+}
+/* One search field lives in the bar; key it by its class so the back arrow can
+   stay first. The three controls share one 44 px row at every width, so their
+   tops align. */
+.deck-construction-controls:has(> .deck-collection-toggle) > .deck-construction-search-field {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.deck-construction-controls:has(> .deck-collection-toggle) > .deck-construction-search-field input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+}
+
+.deck-collection-panel > .primary-button {
+  display: block;
+  margin: 0.5rem auto 0;
+  min-height: 44px;
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-control);
+  color: var(--accent-ink);
+  background: var(--accent);
+  font: inherit;
+  font-weight: 500;
+  cursor: var(--cursor-pointer, pointer);
+}
+.deck-collection-panel > .primary-button:disabled {
+  opacity: 0.5;
+  cursor: var(--cursor-default, default);
+}
+
+/* The pinned top boxes trade breathing room for height: smaller type, tighter
+   rows, and two toggle columns once the box is wide enough. */
+.deck-top-panels .deck-collection-panel,
+.deck-top-panels .deck-stats-pinned {
+  padding: 0.4rem 0.6rem;
+}
+.deck-top-panels .deck-collection-panel h3,
+.deck-top-panels .deck-stats h2 {
+  font-size: var(--text-label);
+}
+.deck-top-panels .deck-collection-panel h3 {
+  margin: 0.15rem 0 0.1rem;
+}
+.deck-top-panels .deck-collection-row {
+  min-height: 26px;
+  gap: 0.35rem;
+  font-size: var(--text-label);
+}
+.deck-top-panels .deck-collection-panel > .deck-collection-options {
+  width: 100%;
+  gap: 0.15rem 0.6rem;
+}
+.deck-top-panels .deck-collection-panel > .deck-collection-options:nth-of-type(1) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (min-width: 761px) {
+  .deck-top-panels .deck-collection-panel > .deck-collection-options:nth-of-type(2) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.deck-top-panels .deck-text-export-switch {
+  width: 40px;
+  height: 24px;
+}
+.deck-top-panels .deck-text-export-switch-track::before {
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+}
+.deck-top-panels .deck-text-export-switch input:checked + .deck-text-export-switch-track::before {
+  transform: translateX(16px);
+}
+.deck-top-panels .deck-collection-panel > .primary-button {
+  margin: 0.3rem auto 0;
+  min-height: 36px;
+  padding: 0.35rem 0.9rem;
+}

@@ -1,0 +1,23 @@
+name: Something is broken
+description: The app does something wrong, or doesn't start.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version and system
+      description: You find the version under Settings, About. For example "0.5.3, Windows 11".
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Screenshot or log file (helps a lot)
+      description: "Windows log: %LOCALAPPDATA%\\The Infinite Archive\\logs\\desktop.log. It can contain folder names from your PC, so look through it first."

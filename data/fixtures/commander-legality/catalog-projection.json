@@ -1,0 +1,492 @@
+[
+  {
+    "case": "ordinary-single-face",
+    "card": {
+      "object": "card",
+      "id": "10000000-0000-4000-8000-000000000001",
+      "oracle_id": "20000000-0000-4000-8000-000000000001",
+      "name": "Archive Captain",
+      "layout": "normal",
+      "color_identity": ["W", "U"],
+      "produced_mana": ["W", "U"],
+      "mana_cost": "{2}{W}{U}",
+      "cmc": 4,
+      "type_line": "Legendary Creature — Human Advisor",
+      "oracle_text": "Vigilance",
+      "colors": ["W", "U"],
+      "power": "3",
+      "toughness": "4",
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "1",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "permission-pair-and-copy",
+    "card": {
+      "object": "card",
+      "id": "10000000-0000-4000-8000-000000000002",
+      "oracle_id": "20000000-0000-4000-8000-000000000002",
+      "name": "Archive Twin",
+      "layout": "normal",
+      "color_identity": ["R"],
+      "mana_cost": "{2}{R}",
+      "cmc": 3,
+      "type_line": "Creature — Goblin",
+      "oracle_text": "Archive Twin can be one of your commanders.\nPartner with Exact Counterpart (When this creature enters, target player may put Exact Counterpart into their hand from their library, then shuffle.)\nA deck can have up to four cards named Archive Twin.",
+      "colors": ["R"],
+      "power": "2",
+      "toughness": "2",
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "2",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "modal-double-face",
+    "card": {
+      "object": "card",
+      "id": "10000000-0000-4000-8000-000000000003",
+      "oracle_id": "20000000-0000-4000-8000-000000000003",
+      "name": "Day Archive // Night Archive",
+      "layout": "modal_dfc",
+      "color_identity": ["W", "B"],
+      "cmc": 3,
+      "card_faces": [
+        {
+          "name": "Day Archive",
+          "mana_cost": "{2}{W}",
+          "cmc": 3,
+          "type_line": "Legendary Creature — Human",
+          "oracle_text": "Day Archive can be your commander.",
+          "colors": ["W"],
+          "color_indicator": [],
+          "power": "3",
+          "toughness": "3"
+        },
+        {
+          "name": "Night Archive",
+          "mana_cost": "",
+          "cmc": 0,
+          "type_line": "Legendary Creature — Spirit",
+          "oracle_text": "Flying",
+          "colors": ["B"],
+          "color_indicator": ["B"],
+          "power": "2",
+          "toughness": "2"
+        }
+      ],
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "3",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "split-card",
+    "card": {
+      "object": "card",
+      "id": "10000000-0000-4000-8000-000000000004",
+      "oracle_id": "20000000-0000-4000-8000-000000000004",
+      "name": "Index // Retrieve",
+      "layout": "split",
+      "color_identity": ["U", "B"],
+      "cmc": 5,
+      "card_faces": [
+        { "name": "Index", "mana_cost": "{1}{U}", "cmc": 2, "type_line": "Instant", "oracle_text": "Draw a card.", "colors": ["U"] },
+        { "name": "Retrieve", "mana_cost": "{2}{B}", "cmc": 3, "type_line": "Sorcery", "oracle_text": "Return a card from your graveyard to your hand.", "colors": ["B"] }
+      ],
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "4",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "adventure-card",
+    "card": {
+      "object": "card",
+      "id": "10000000-0000-4000-8000-000000000005",
+      "oracle_id": "20000000-0000-4000-8000-000000000005",
+      "name": "Shelf Wanderer // Browse",
+      "layout": "adventure",
+      "color_identity": ["G"],
+      "cmc": 4,
+      "card_faces": [
+        { "name": "Shelf Wanderer", "mana_cost": "{3}{G}", "cmc": 4, "type_line": "Creature — Elf", "oracle_text": "Reach", "colors": ["G"], "power": "4", "toughness": "4" },
+        { "name": "Browse", "mana_cost": "{1}{G}", "cmc": 2, "type_line": "Sorcery — Adventure", "oracle_text": "Search your library for a basic land card.", "colors": ["G"] }
+      ],
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "5",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "meld-part",
+    "card": {
+      "object": "card",
+      "id": "10000000-0000-4000-8000-000000000006",
+      "oracle_id": "20000000-0000-4000-8000-000000000006",
+      "name": "Archive Half",
+      "layout": "meld",
+      "color_identity": [],
+      "mana_cost": "{3}",
+      "cmc": 3,
+      "type_line": "Artifact Creature — Construct",
+      "oracle_text": "Vigilance",
+      "colors": [],
+      "power": "2",
+      "toughness": "3",
+      "all_parts": [
+        { "id": "10000000-0000-4000-8000-000000000006", "component": "meld_part", "name": "Archive Half", "type_line": "Artifact Creature — Construct" },
+        { "id": "10000000-0000-4000-8000-000000000007", "component": "meld_part", "name": "Other Half", "type_line": "Artifact Creature — Construct" },
+        { "id": "10000000-0000-4000-8000-000000000008", "component": "meld_result", "name": "Whole Archive", "type_line": "Legendary Artifact Creature — Construct" }
+      ],
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "6",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "pregame-and-companion",
+    "card": {
+      "object": "card",
+      "id": "10000000-0000-4000-8000-000000000009",
+      "oracle_id": "20000000-0000-4000-8000-000000000009",
+      "name": "Chromatic Archivist",
+      "layout": "normal",
+      "color_identity": ["U"],
+      "mana_cost": "{2}{U}",
+      "cmc": 3,
+      "type_line": "Legendary Creature — Bird",
+      "oracle_text": "Companion — Each nonland card in your starting deck has mana value 3 or less.\nBefore the game begins, choose a color.",
+      "colors": ["U"],
+      "power": "2",
+      "toughness": "3",
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "9",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "meld-result",
+    "card": {
+      "object": "card",
+      "id": "10000000-0000-4000-8000-000000000008",
+      "oracle_id": "20000000-0000-4000-8000-000000000008",
+      "name": "Whole Archive",
+      "layout": "meld",
+      "color_identity": [],
+      "mana_cost": "",
+      "cmc": 0,
+      "type_line": "Legendary Artifact Creature — Construct",
+      "oracle_text": "Vigilance, trample",
+      "colors": [],
+      "color_indicator": [],
+      "power": "7",
+      "toughness": "7",
+      "all_parts": [
+        { "id": "10000000-0000-4000-8000-000000000006", "component": "meld_part", "name": "Archive Half", "type_line": "Artifact Creature — Construct" },
+        { "id": "10000000-0000-4000-8000-000000000007", "component": "meld_part", "name": "Other Half", "type_line": "Artifact Creature — Construct" },
+        { "id": "10000000-0000-4000-8000-000000000008", "component": "meld_result", "name": "Whole Archive", "type_line": "Legendary Artifact Creature — Construct" }
+      ],
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "8",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "basic-land",
+    "card": {
+      "object": "card",
+      "id": "10000000-0000-4000-8000-000000000011",
+      "oracle_id": "20000000-0000-4000-8000-000000000011",
+      "name": "Fixture Plains",
+      "layout": "normal",
+      "color_identity": ["W"],
+      "produced_mana": ["W"],
+      "mana_cost": "",
+      "cmc": 0,
+      "type_line": "Basic Land — Plains",
+      "oracle_text": "{T}: Add {W}.",
+      "colors": [],
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "11",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "missing-fields",
+    "card": {
+      "object": "card",
+      "id": "10000000-0000-4000-8000-000000000010",
+      "oracle_id": "20000000-0000-4000-8000-000000000010",
+      "name": "Incomplete Archive",
+      "layout": "normal",
+      "color_identity": [],
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "10",
+      "lang": "fr",
+      "printed_name": "Archive incomplète",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "partner-survivors-rick",
+    "card": {
+      "object": "card",
+      "id": "10000001-0000-4000-8000-000000000091",
+      "oracle_id": "20000001-0000-4000-8000-000000000091",
+      "name": "Rick, Steadfast Leader",
+      "layout": "normal",
+      "color_identity": ["W"],
+      "mana_cost": "{2}",
+      "cmc": 2,
+      "type_line": "Legendary Creature \u2014 Human",
+      "oracle_text": "Partner\u2014Survivors (You can have two commanders if both have this ability.)",
+      "colors": ["W"],
+      "power": "2",
+      "toughness": "2",
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "91",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "partner-survivors-daryl",
+    "card": {
+      "object": "card",
+      "id": "10000002-0000-4000-8000-000000000092",
+      "oracle_id": "20000002-0000-4000-8000-000000000092",
+      "name": "Daryl, Hunter of Walkers",
+      "layout": "normal",
+      "color_identity": ["R", "G"],
+      "mana_cost": "{2}",
+      "cmc": 2,
+      "type_line": "Legendary Creature \u2014 Human",
+      "oracle_text": "Partner\u2014Survivors (You can have two commanders if both have this ability.)",
+      "colors": ["R", "G"],
+      "power": "2",
+      "toughness": "2",
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "92",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "friends-forever",
+    "card": {
+      "object": "card",
+      "id": "10000003-0000-4000-8000-000000000093",
+      "oracle_id": "20000003-0000-4000-8000-000000000093",
+      "name": "Friends Forever Fixture",
+      "layout": "normal",
+      "color_identity": ["U"],
+      "mana_cost": "{2}",
+      "cmc": 2,
+      "type_line": "Legendary Creature \u2014 Human",
+      "oracle_text": "Friends forever (You can have two commanders if both have friends forever.)",
+      "colors": ["U"],
+      "power": "2",
+      "toughness": "2",
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "93",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "partner-unmodeled",
+    "card": {
+      "object": "card",
+      "id": "10000004-0000-4000-8000-000000000094",
+      "oracle_id": "20000004-0000-4000-8000-000000000094",
+      "name": "Unmodeled Partner Fixture",
+      "layout": "normal",
+      "color_identity": ["B"],
+      "mana_cost": "{2}",
+      "cmc": 2,
+      "type_line": "Legendary Creature \u2014 Human",
+      "oracle_text": "Partner or else (You can have two commanders if both have this ability.)",
+      "colors": ["B"],
+      "power": "2",
+      "toughness": "2",
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "94",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "partner-flavour-text",
+    "card": {
+      "object": "card",
+      "id": "10000005-0000-4000-8000-000000000095",
+      "oracle_id": "20000005-0000-4000-8000-000000000095",
+      "name": "Flavour Text Partner Fixture",
+      "layout": "normal",
+      "color_identity": ["W"],
+      "mana_cost": "{2}",
+      "cmc": 2,
+      "type_line": "Legendary Creature \u2014 Human",
+      "oracle_text": "Vigilance",
+      "flavor_text": "Partner\u2014Survivors (A flavour quotation, not an ability.)",
+      "colors": ["W"],
+      "power": "2",
+      "toughness": "2",
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "95",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "prepare-card",
+    "card": {
+      "object": "card",
+      "id": "10000006-0000-4000-8000-000000000096",
+      "oracle_id": "20000006-0000-4000-8000-000000000096",
+      "name": "Grove Preparer // Grove Invocation",
+      "layout": "prepare",
+      "color_identity": ["G"],
+      "cmc": 4,
+      "colors": ["G"],
+      "card_faces": [
+        {
+          "name": "Grove Preparer",
+          "mana_cost": "{3}{G}",
+          "cmc": 4,
+          "type_line": "Legendary Creature — Elf Wizard",
+          "oracle_text": "When Grove Preparer enters, prepare Grove Invocation.",
+          "power": "3",
+          "toughness": "3"
+        },
+        {
+          "name": "Grove Invocation",
+          "mana_cost": "",
+          "cmc": 0,
+          "type_line": "Sorcery",
+          "oracle_text": "Search your library for a basic land card."
+        }
+      ],
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "96",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "adventure-card-root-colors",
+    "card": {
+      "object": "card",
+      "id": "10000007-0000-4000-8000-000000000097",
+      "oracle_id": "20000007-0000-4000-8000-000000000097",
+      "name": "Stalwart Companion // Field Study",
+      "layout": "adventure",
+      "color_identity": ["G"],
+      "cmc": 3,
+      "colors": ["G"],
+      "card_faces": [
+        {
+          "name": "Stalwart Companion",
+          "mana_cost": "{2}{G}",
+          "cmc": 3,
+          "type_line": "Legendary Creature — Human Scout",
+          "oracle_text": "Doctor's companion (You can have two commanders if the other is the Doctor.)\nTrample",
+          "power": "3",
+          "toughness": "3"
+        },
+        {
+          "name": "Field Study",
+          "mana_cost": "{1}{G}",
+          "cmc": 2,
+          "type_line": "Sorcery — Adventure",
+          "oracle_text": "Search your library for a basic land card."
+        }
+      ],
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "97",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  },
+  {
+    "case": "adventure-card-no-colors",
+    "card": {
+      "object": "card",
+      "id": "10000008-0000-4000-8000-000000000098",
+      "oracle_id": "20000008-0000-4000-8000-000000000098",
+      "name": "Uncolored Companion // Uncolored Study",
+      "layout": "adventure",
+      "color_identity": ["G"],
+      "cmc": 3,
+      "card_faces": [
+        {
+          "name": "Uncolored Companion",
+          "mana_cost": "{2}{G}",
+          "cmc": 3,
+          "type_line": "Legendary Creature — Human Scout",
+          "oracle_text": "Doctor's companion (You can have two commanders if the other is the Doctor.)\nTrample",
+          "power": "3",
+          "toughness": "3"
+        },
+        {
+          "name": "Uncolored Study",
+          "mana_cost": "{1}{G}",
+          "cmc": 2,
+          "type_line": "Sorcery — Adventure",
+          "oracle_text": "Search your library for a basic land card."
+        }
+      ],
+      "set": "tst",
+      "set_name": "Commander Projection Fixtures",
+      "collector_number": "98",
+      "lang": "en",
+      "finishes": ["nonfoil"],
+      "games": ["paper"]
+    }
+  }
+]

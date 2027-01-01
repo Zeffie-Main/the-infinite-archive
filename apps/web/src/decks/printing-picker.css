@@ -1,0 +1,8 @@
+.deck-printing-owned {
+  min-height: 1em;
+  margin-top: 2px;
+  color: var(--accent-text);
+  font-size: 0.72em;
+  font-weight: 600;
+  white-space: nowrap;
+}

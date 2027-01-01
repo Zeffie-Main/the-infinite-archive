@@ -1,0 +1,23 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "object": "bulk_data",
+      "id": "40000000-0000-4000-8000-000000000001",
+      "type": "oracle_cards",
+      "name": "Synthetic Oracle Cards",
+      "updated_at": "2026-09-12T12:00:00.000Z",
+      "jsonl_download_uri": "https://data.scryfall.io/fixture-oracle-cards.jsonl.gz",
+      "compressed_size": 99
+    },
+    {
+      "object": "bulk_data",
+      "id": "40000000-0000-4000-8000-000000000002",
+      "type": "all_cards",
+      "name": "Synthetic All Cards",
+      "updated_at": "2026-09-12T12:00:00.000Z",
+      "jsonl_download_uri": "https://data.scryfall.io/fixture-all-cards.jsonl.gz",
+      "compressed_size": 123
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+MTGJSON official precon decklists
+Source: https://mtgjson.com/ (DeckList and deck files, https://mtgjson.com/api/v5/DeckList.json)
+Used by: The Infinite Archive installer's deck-builder reference decks (bundled deck-kit/)
+Licence: MIT. See https://mtgjson.com/ and https://github.com/mtgjson/mtgjson for the project's MIT licence.
+
+The bundled reference decks include deck names, commanders and card lists from MTGJSON's
+Commander precon deck files, normalized to card names and quantities.

@@ -1,0 +1,16 @@
+.card-directory-image-unavailable {
+  display: grid;
+  width: 34px;
+  max-width: 80%;
+  aspect-ratio: 1;
+  margin: auto;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-radius: 50%;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+.card-directory-image-unavailable .ui-icon {
+  width: 20px;
+  height: 20px;
+}

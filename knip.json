@@ -1,0 +1,37 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "ignoreDependencies": ["@types/react", "@types/react-dom", "@vitejs/plugin-react"],
+  "ignoreBinaries": ["icacls", "pwsh.exe", "subst", "whoami.exe"],
+  "workspaces": {
+    ".": {
+      "entry": [
+        "playwright.named.config.ts",
+        "playwright.registered-decks.config.ts",
+        "tests/e2e/**/*.ts",
+        "scripts/**/*.{mjs,js}"
+      ],
+      "project": ["*.ts", "tests/**/*.ts", "scripts/**/*.{mjs,js}"]
+    },
+    "apps/api": {
+      "entry": ["src/index.ts", "src/maintenance-worker.ts", "scripts/**/*.ts"],
+      "project": ["src/**/*.ts", "scripts/**/*.ts"]
+    },
+    "apps/web": {
+      "project": ["src/**/*.{ts,tsx}"]
+    },
+    "apps/desktop": {
+      "project": ["src/**/*.ts"]
+    },
+    "packages/data": {
+      "entry": [
+        "scripts/**/*.ts",
+        "src/catalog-deep-verify-worker.ts",
+        "src/catalog-production-table-digest-worker.ts"
+      ],
+      "project": ["src/**/*.ts", "scripts/**/*.ts"]
+    },
+    "packages/shared": {
+      "project": ["src/**/*.ts"]
+    }
+  }
+}

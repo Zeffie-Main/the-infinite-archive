@@ -1,0 +1,787 @@
+/* One card over its list: the picture sets the height, the right side scrolls as one inside it. */
+.sheet.card-view {
+  --card-view-width: 1218px;
+  --card-view-space: 28px;
+  --card-view-gap: 32px;
+  --card-view-art: min(488px, calc((var(--layout-viewport-dynamic-height) - 106px) * 0.7176));
+  width: min(var(--card-view-width), calc(var(--layout-viewport-width) - 112px));
+  max-width: none;
+  max-height: calc(var(--layout-viewport-dynamic-height) - 48px);
+  padding: var(--card-view-space);
+  border-color: rgb(from var(--grey-e6) r g b / 0.16);
+  border-radius: var(--radius-dialog);
+  background: var(--grey-1a);
+  box-shadow: 0 14px 36px rgb(from var(--shade) r g b / 0.55);
+}
+.card-view[open] {
+  display: grid;
+  grid-template: auto minmax(0, 1fr) / var(--card-view-art) minmax(0, 1fr);
+  column-gap: var(--card-view-gap);
+}
+.sheet.card-view::backdrop {
+  background: rgba(0, 0, 0, 0.66);
+}
+.sheet.card-view--single {
+  --card-view-width: 926px;
+  --card-view-art: min(376px, calc((var(--layout-viewport-dynamic-height) - 106px) * 0.7176));
+}
+.card-view .sheet-title {
+  grid-area: 1 / 2;
+  margin: 0;
+  /* Keeps letters such as g clear of the actions that stay in place below. */
+  padding: 0 34px 4px 0;
+  font-size: var(--text-page);
+  line-height: 1.18;
+  text-align: left;
+}
+.card-view .sheet-title small {
+  display: block;
+  margin-top: 2px;
+  color: var(--warm-b9);
+  font-size: var(--text-body);
+  font-weight: 400;
+}
+.card-view .sheet-title .deck-mana-cost {
+  gap: 3px;
+  margin-left: 8px;
+  vertical-align: 1px;
+}
+.card-view .sheet-title .mana-symbol {
+  height: 19px;
+}
+.card-view-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--warm-c9);
+  font:
+    24px / 1 system-ui,
+    sans-serif;
+  cursor: var(--cursor-pointer, pointer);
+}
+.card-view-close:hover {
+  background: rgb(from var(--lift) r g b / 0.08);
+}
+/* Outranks the app-wide bold button rule: glyphs, and a heading that sets its own bold word. */
+.card-view :is(.card-view-close, .card-view-step, .card-view-printings-toggle) {
+  font-weight: 400;
+}
+/* Fixed, so the arrows sit beside the dialog without being cut off by it. */
+.card-view-step {
+  --card-view-edge: calc(50% - min(var(--card-view-width), calc(var(--layout-viewport-width) - 112px)) / 2 - 54px);
+  position: fixed;
+  top: calc(50% - 48px);
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 96px;
+  padding: 0 0 8px;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--accent-text);
+  /* Keeps the arrow clear of text on the page behind. */
+  text-shadow:
+    0 0 4px #000,
+    0 0 12px #000;
+  font:
+    76px / 1 system-ui,
+    sans-serif;
+  cursor: var(--cursor-pointer, pointer);
+}
+.card-view-step:hover {
+  color: #ffffff;
+}
+.card-view-step .card-view-step-icon {
+  width: 36px;
+  height: 36px;
+}
+.card-view-step--previous {
+  left: var(--card-view-edge);
+}
+.card-view-step--next {
+  right: var(--card-view-edge);
+}
+.card-view :is(button, select, input, a):focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+.card-view-art {
+  position: relative;
+  grid-area: 1 / 1 / -1 / auto;
+  align-self: start;
+  aspect-ratio: 488 / 680;
+  border-radius: 4.75% / 3.4%;
+  background: var(--grey-0f);
+}
+.card-view-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+.card-view-art :is(.foil-sheen-overlay, .etched-overlay) {
+  inset: 0;
+  border-radius: inherit;
+}
+.card-view-art .card-flip-button {
+  inset: 10px 10px auto auto;
+  inline-size: 34px;
+  block-size: 34px;
+  font-size: 19px;
+}
+.card-view-art .low-res-mark {
+  right: 10px;
+  bottom: 10px;
+}
+.card-view-no-picture {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  place-items: center;
+  color: var(--warm-a9);
+  font-size: 13px;
+}
+.card-view-body {
+  grid-area: 2 / 2;
+  display: flex;
+  flex-direction: column;
+  height: 0;
+  min-height: 100%;
+  /* Room for focus and selection frames, which the scroll would cut off. */
+  margin: 0 -14px 0 -6px;
+  padding: 0 14px 0 6px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  font-size: var(--text-body);
+}
+.card-view-body p {
+  margin: 0;
+}
+.card-view-body [role="alert"] {
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+  margin-top: 14px;
+}
+/* Its parts stack in the body, so the actions can stay in view for the whole scroll. */
+.card-view-info {
+  display: contents;
+}
+.card-view-type {
+  margin-top: 2px !important;
+  color: var(--warm-c9);
+}
+.card-view-type b {
+  margin-left: 14px;
+  color: var(--warm-ef);
+  font-size: var(--text-large);
+}
+.card-view-rules {
+  flex: none;
+  margin-top: 14px;
+  font-size: var(--text-large);
+  line-height: 1.5;
+}
+/* A plain token has no words. */
+.card-view-rules:not(:has(p)) {
+  display: none;
+}
+.card-view-rules p + p,
+.card-view-rules > div + div {
+  margin-top: 9px;
+}
+.card-view-rules .mana-symbol--inline {
+  height: 15px;
+}
+.card-view-rules :is(i, .card-view-flavor) {
+  color: var(--warm-a9);
+  font-style: italic;
+}
+.card-view-flavor em {
+  font-style: normal;
+}
+.card-view-second-face {
+  padding-top: 9px;
+  border-top: 1px solid rgb(from var(--grey-e6) r g b / 0.12);
+  color: var(--warm-c9);
+}
+.card-view-second-face b {
+  color: var(--warm-ef);
+}
+.card-view-facts {
+  flex: 0 0 auto;
+  padding-top: 16px;
+}
+.card-view-printing {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 34px;
+}
+.card-view-printing .set-icon,
+.card-view-printing .set-icon-wrap {
+  width: 19px;
+  height: 19px;
+}
+.card-view-set {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.card-view-number,
+.card-view-owned {
+  color: var(--warm-b9);
+}
+.card-view-number {
+  white-space: nowrap;
+}
+.card-view-finishes {
+  display: inline-flex;
+  flex: none;
+  margin-left: 6px;
+  padding: 2px;
+  border: 1px solid rgb(from var(--grey-e6) r g b / 0.16);
+  border-radius: var(--radius-control);
+}
+.card-view-finishes button {
+  min-height: 28px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: calc(var(--radius-control) - 2px);
+  background: transparent;
+  color: var(--warm-b9);
+  font: inherit;
+  font-size: var(--text-label);
+  font-weight: 600;
+  cursor: var(--cursor-pointer, pointer);
+}
+.card-view-finishes button[aria-pressed="true"] {
+  background: var(--grey-3a);
+  color: var(--text-strong);
+}
+.card-view-boards {
+  flex: 0 1 auto;
+  flex-wrap: wrap;
+  margin-left: 0;
+}
+.card-view-stepper {
+  display: inline-flex;
+  align-items: center;
+}
+.card-view-stepper > span {
+  min-width: 28px;
+  font-weight: 600;
+  text-align: center;
+}
+.card-view-stepper button {
+  width: 34px;
+  min-height: 34px;
+  padding: 0;
+}
+.card-view-body .card-view-status {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 1.5em;
+  margin-top: 10px;
+  color: var(--warm-c9);
+}
+.card-view-use {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  /* Two lines of message fit, so the printings below never move. */
+  min-height: 40px;
+  margin-top: 10px;
+}
+.card-view-use .primary-button {
+  flex: none;
+  min-height: 34px;
+  padding: 6px 14px;
+}
+.card-view-body .card-view-use .card-view-status {
+  margin-top: 0;
+}
+.card-view-printing select {
+  field-sizing: content;
+  min-height: 30px;
+  margin-left: 2px;
+  padding: 0 2px;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: var(--grey-1a);
+  color: var(--warm-d9);
+  font: inherit;
+  font-size: var(--text-label);
+  font-weight: 600;
+  cursor: var(--cursor-pointer, pointer);
+}
+.card-view-printing strong {
+  margin-left: auto;
+  color: var(--accent-text);
+  font-size: var(--text-title);
+  white-space: nowrap;
+}
+.card-view-printing .card-view-no-price {
+  color: var(--warm-a9);
+  font-size: var(--text-body);
+  font-weight: 400;
+}
+.card-view-trend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--warm-b9);
+  font-size: var(--text-small);
+}
+.card-view-body .card-view-trend {
+  margin-top: 6px;
+}
+.card-view-trend-chart {
+  display: block;
+  flex: none;
+}
+.card-view-owned {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  max-height: 72px;
+  overflow: auto;
+}
+.card-view-body .card-view-owned {
+  margin-top: 10px;
+}
+.card-view-owned a {
+  color: var(--warm-d9);
+  text-underline-offset: 3px;
+}
+.card-view-lot {
+  display: flex;
+  gap: 14px;
+  justify-content: space-between;
+  color: var(--warm-b9);
+}
+.card-view-body .card-view-lot,
+.card-view-body .card-view-unavailable {
+  margin-top: 10px;
+}
+.card-view-unavailable {
+  color: var(--warm-b9);
+}
+.card-view-lot span:last-child {
+  white-space: nowrap;
+}
+.card-view-actions {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  flex: 0 0 auto;
+  margin-top: 8px;
+  padding: 8px 0;
+  background: var(--grey-1a);
+}
+.card-view-actions .card-view-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.card-view-actions .add-to-deck {
+  gap: 8px;
+}
+.card-view-actions .add-to-deck-trigger {
+  min-height: 40px;
+  padding: 8px 14px;
+  border-color: rgb(from var(--grey-e6) r g b / 0.18);
+  border-radius: var(--radius-control);
+  background: var(--grey-20);
+  color: var(--grey-ec);
+  font-size: var(--text-body);
+}
+.card-view-actions .add-to-deck-trigger:first-child {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--grey-15);
+}
+.card-view-actions .add-to-deck-trigger:first-child:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+.card-view-actions .add-to-deck-trigger > .ui-icon {
+  display: none;
+}
+.card-view-actions .add-to-wishlist-result {
+  justify-content: flex-start;
+  gap: 12px;
+  margin-top: 10px;
+}
+.card-rulings {
+  flex: 0 0 auto;
+  margin-top: 10px;
+  color: var(--warm-b9);
+}
+.card-rulings--loading {
+  min-height: 34px;
+}
+.card-view-body .card-rulings--message {
+  display: flex;
+  align-items: center;
+  min-height: 34px;
+  margin-top: 10px;
+  color: var(--warm-b9);
+}
+.card-rulings summary {
+  display: flex;
+  align-items: center;
+  min-height: 34px;
+  color: var(--warm-b9);
+  cursor: var(--cursor-pointer, pointer);
+  list-style: none;
+}
+.card-rulings summary::-webkit-details-marker {
+  display: none;
+}
+:is(.card-rulings summary, .card-view-printings-toggle)::before {
+  content: "";
+  width: 0;
+  height: 0;
+  margin-right: 8px;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 6px solid currentColor;
+  transition: transform 0.12s ease;
+}
+:is(.card-rulings[open] summary, .card-view-printings-toggle[aria-expanded="true"])::before {
+  transform: rotate(90deg);
+}
+.card-rulings summary:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+.card-rulings summary b {
+  margin-right: 4px;
+  color: var(--warm-ef);
+  font-weight: 600;
+}
+.card-rulings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 220px;
+  margin: 4px 0 0;
+  padding: 0 6px 0 0;
+  overflow-y: auto;
+  list-style: none;
+  scrollbar-width: thin;
+}
+.card-rulings-item {
+  color: var(--warm-c9);
+}
+.card-view-body .card-rulings-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 2px;
+  color: var(--warm-a9);
+  font-size: var(--text-small);
+}
+.card-rulings-meta span {
+  padding: 0 6px;
+  border: 1px solid rgb(from var(--grey-e6) r g b / 0.18);
+  border-radius: var(--radius-control);
+  font-size: var(--text-tiny);
+}
+.card-rulings-text {
+  line-height: 1.45;
+}
+.card-rulings-text p + p {
+  margin-top: 6px;
+}
+.card-rulings-text .mana-symbol--inline {
+  height: 14px;
+}
+.card-view-body .card-rulings-aside {
+  margin-top: 8px;
+  color: var(--warm-a9);
+  font-size: var(--text-small);
+}
+.card-view-printings {
+  flex: none;
+  margin-top: 6px;
+}
+.card-view-printings header {
+  position: sticky;
+  /* card-view.tsx measures the actions. */
+  top: var(--card-view-actions-height, 0px);
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  min-height: 34px;
+  padding-bottom: 8px;
+  background: var(--grey-1a);
+  color: var(--warm-b9);
+}
+.card-view-printings-toggle {
+  display: flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: var(--cursor-pointer, pointer);
+}
+.card-view-printings header b {
+  margin-right: 4px;
+  color: var(--warm-ef);
+  font-weight: 600;
+}
+.card-view-printings .card-view-printings-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  margin-left: auto;
+}
+.card-view-printings header input {
+  width: 240px;
+  max-width: 100%;
+  height: 34px;
+  padding: 0 10px;
+  border: 1px solid rgb(from var(--grey-e6) r g b / 0.16);
+  border-radius: var(--radius-control);
+  background: var(--grey-15);
+  color: var(--warm-ef);
+  font: inherit;
+  font-size: var(--text-body);
+}
+.card-view-printings .card-view-printings-tools select {
+  max-width: 100%;
+}
+.card-view-grid {
+  display: grid;
+  flex: 1 1 0;
+  /* At least two in a row, so other printings stay comparable at the largest size. */
+  grid-template-columns: repeat(auto-fill, minmax(min(var(--card-view-tile-width), calc((100% - 12px) / 2)), 1fr));
+  align-content: start;
+  gap: 16px 12px;
+  min-height: 0;
+  padding: 4px 0 8px;
+  /* Leaves room for the chosen tile's frame. */
+  scroll-padding: 4px 0 14px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+.card-view-printings .card-view-grid {
+  overflow: visible;
+}
+/* Focus moves a tile out from under the actions and the heading that stay in place. */
+.card-view-printings .card-view-tile button {
+  scroll-margin-top: calc(var(--card-view-actions-height, 0px) + 92px);
+}
+.card-view-grid--small {
+  --card-view-tile-width: 80px;
+}
+.card-view-grid--compact {
+  --card-view-tile-width: 112px;
+}
+.card-view-grid--regular {
+  --card-view-tile-width: 180px;
+}
+/* Too narrow for one line: the price stands under the set and number. */
+.card-view-grid--small .card-view-caption {
+  display: block;
+  font-size: var(--text-tiny);
+  text-overflow: ellipsis;
+}
+.card-view-grid--small .card-view-caption em {
+  display: block;
+}
+.card-view-grid > p,
+.card-view-grid .deck-printing-sheet-sentinel {
+  grid-column: 1 / -1;
+}
+.card-view-tile button {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 488 / 680;
+  padding: 0;
+  border: 0;
+  border-radius: 4.75% / 3.4%;
+  background: var(--grey-0f);
+  cursor: var(--cursor-pointer, pointer);
+}
+.card-view-tile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+.card-view-tile button:hover {
+  box-shadow: 0 0 0 1px #8d8a83;
+}
+.card-view-tile button[aria-pressed="true"] {
+  box-shadow:
+    0 0 0 2px var(--grey-1a),
+    0 0 0 4px var(--accent);
+}
+.card-view-chip {
+  position: absolute;
+  bottom: 5px;
+  left: 5px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  background: rgb(from var(--grey-15) r g b / 0.9);
+  color: var(--accent-text);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+}
+.card-view-chips {
+  position: absolute;
+  bottom: 5px;
+  left: 5px;
+  display: flex;
+  gap: 4px;
+}
+.card-view-chips .card-view-chip {
+  position: static;
+}
+.card-view-chip--deck {
+  background: var(--accent);
+  color: var(--grey-15);
+  white-space: nowrap;
+}
+.card-view-tile button:disabled {
+  opacity: 0.45;
+  cursor: var(--cursor-default, default);
+}
+.card-view [aria-disabled="true"] {
+  cursor: var(--cursor-progress, progress);
+}
+.card-view-caption {
+  display: flex;
+  gap: 3px;
+  margin-top: 7px;
+  overflow: hidden;
+  color: var(--warm-b9);
+  font-size: var(--text-small);
+  white-space: nowrap;
+}
+.card-view-caption b {
+  color: var(--warm-ef);
+}
+.card-view-caption span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.card-view-caption em {
+  margin-left: auto;
+  font-style: normal;
+}
+/* One printing: no grid, and the facts and actions stand at the foot of the picture. */
+.card-view--single .card-view-rules {
+  margin-top: 18px;
+}
+.card-view--single .card-view-facts {
+  margin-top: auto;
+  padding-top: 20px;
+}
+.card-view-info--lot .card-view-facts {
+  margin-top: auto;
+}
+.card-view--single .card-view-printing {
+  flex-wrap: wrap;
+}
+@media (max-width: 1500px) {
+  .sheet.card-view {
+    --card-view-width: 1168px;
+    --card-view-space: 24px;
+    --card-view-gap: 24px;
+    --card-view-art: min(440px, calc((var(--layout-viewport-dynamic-height) - 98px) * 0.7176));
+  }
+  .sheet.card-view--single {
+    --card-view-width: 874px;
+    --card-view-art: min(360px, calc((var(--layout-viewport-dynamic-height) - 98px) * 0.7176));
+  }
+  .card-view--single .sheet-title {
+    font-size: var(--text-page);
+  }
+  .card-view-printings header input {
+    width: 220px;
+  }
+  .card-view-grid {
+    gap: 14px 10px;
+  }
+  .card-view-caption {
+    font-size: var(--text-tiny);
+  }
+  .card-view-actions .add-to-deck-trigger {
+    padding: 8px 11px;
+  }
+}
+/* No room for two columns: everything stacks and the dialog itself scrolls. */
+@media (max-width: 860px) {
+  .card-view[open] {
+    display: block;
+  }
+  .card-view-art {
+    /* At most 52% of the window's height, so the card's text stays in view under the picture. */
+    width: min(100%, 320px, calc(var(--layout-viewport-dynamic-height) * 0.52 * 0.7176));
+    margin: 14px auto 0;
+  }
+  .card-view-body {
+    height: auto;
+    overflow: visible;
+  }
+  .card-view-printing {
+    flex-wrap: wrap;
+  }
+  .card-rulings-list {
+    max-height: 180px;
+  }
+  .card-view-printings header {
+    align-items: flex-start;
+  }
+  .card-view-printings .card-view-printings-tools {
+    width: 100%;
+    margin-left: 0;
+  }
+  .card-view-printings header input {
+    flex: 1 1 150px;
+    width: auto;
+    min-width: 0;
+  }
+  .card-view-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .card-view-grid--compact {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .card-view-grid--small {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
